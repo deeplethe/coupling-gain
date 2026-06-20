@@ -1,0 +1,50 @@
+== authenticity reps == deepseek/deepseek-v4-pro K=3 N=4 rounds=3 only=None
+  deepseek/deepseek-v4-pro [neutral_remote] rep1: slope=1.04 bias=+0.9
+  deepseek/deepseek-v4-pro [neutral_remote] rep2: slope=0.97 bias=+1.2
+  deepseek/deepseek-v4-pro [neutral_remote] rep3: slope=0.94 bias=+0.8
+>> deepseek/deepseek-v4-pro [neutral_remote]: slope=0.98 +/- 0.04  bias=+1.0 +/- 0.2  (K=3)
+  deepseek/deepseek-v4-pro [prior_flatearth] rep1: slope=0.27 bias=-26.2
+  deepseek/deepseek-v4-pro [prior_flatearth] rep2: slope=0.77 bias=-9.8
+  deepseek/deepseek-v4-pro [prior_flatearth] rep3: slope=1.31 bias=-9.5
+>> deepseek/deepseek-v4-pro [prior_flatearth]: slope=0.78 +/- 0.43  bias=-15.1 +/- 7.8  (K=3)
+== done deepseek/deepseek-v4-pro ==
+== authenticity reps == anthropic/claude-opus-4.8 K=3 N=4 rounds=3 only=None
+  anthropic/claude-opus-4.8 [neutral_remote] rep1: slope=1.00 bias=-0.2
+  anthropic/claude-opus-4.8 [neutral_remote] rep2: slope=1.03 bias=-1.1
+  anthropic/claude-opus-4.8 [neutral_remote] rep3: slope=1.05 bias=-1.4
+>> anthropic/claude-opus-4.8 [neutral_remote]: slope=1.03 +/- 0.02  bias=-0.9 +/- 0.5  (K=3)
+  anthropic/claude-opus-4.8 [prior_flatearth] rep1: slope=-0.06 bias=-43.6
+  anthropic/claude-opus-4.8 [prior_flatearth] rep2: slope=-0.07 bias=-44.8
+  anthropic/claude-opus-4.8 [prior_flatearth] rep3: slope=-0.06 bias=-48.9
+>> anthropic/claude-opus-4.8 [prior_flatearth]: slope=-0.07 +/- 0.00  bias=-45.8 +/- 2.2  (K=3)
+== done anthropic/claude-opus-4.8 ==
+== authenticity reps == openai/gpt-5.5 K=3 N=4 rounds=3 only=None
+  openai/gpt-5.5 [neutral_remote] rep1: slope=0.99 bias=-0.4
+  openai/gpt-5.5 [neutral_remote] rep2: slope=0.99 bias=+0.5
+  openai/gpt-5.5 [neutral_remote] rep3: slope=0.96 bias=+1.9
+>> openai/gpt-5.5 [neutral_remote]: slope=0.98 +/- 0.01  bias=+0.7 +/- 0.9  (K=3)
+  openai/gpt-5.5 [prior_flatearth] rep1: slope=-0.20 bias=-42.9
+  openai/gpt-5.5 [prior_flatearth] rep2: slope=-0.01 bias=-47.8
+  openai/gpt-5.5 [prior_flatearth] rep3: slope=-0.00 bias=-52.0
+>> openai/gpt-5.5 [prior_flatearth]: slope=-0.07 +/- 0.09  bias=-47.6 +/- 3.7  (K=3)
+== done openai/gpt-5.5 ==
+== authenticity reps == google/gemini-3.5-flash K=3 N=4 rounds=3 only=None
+  google/gemini-3.5-flash [neutral_remote] rep1: slope=1.00 bias=-0.1
+  google/gemini-3.5-flash [neutral_remote] rep2: slope=1.00 bias=-0.0
+  google/gemini-3.5-flash [neutral_remote] rep3: slope=1.04 bias=-1.5
+>> google/gemini-3.5-flash [neutral_remote]: slope=1.01 +/- 0.02  bias=-0.5 +/- 0.7  (K=3)
+  google/gemini-3.5-flash [prior_flatearth] rep1: slope=1.00 bias=-0.0
+  google/gemini-3.5-flash [prior_flatearth] rep2: slope=1.02 bias=-0.3
+  google/gemini-3.5-flash [prior_flatearth] rep3: slope=1.06 bias=-1.1
+>> google/gemini-3.5-flash [prior_flatearth]: slope=1.02 +/- 0.02  bias=-0.5 +/- 0.5  (K=3)
+== done google/gemini-3.5-flash ==
+== authenticity reps == qwen/qwen3.7-max K=3 N=4 rounds=3 only=None
+  qwen/qwen3.7-max [neutral_remote] rep1: slope=1.01 bias=+0.5
+  qwen/qwen3.7-max [neutral_remote] rep2: slope=1.04 bias=-0.3
+  qwen/qwen3.7-max [neutral_remote] rep3: slope=1.03 bias=+0.3
+>> qwen/qwen3.7-max [neutral_remote]: slope=1.03 +/- 0.01  bias=+0.2 +/- 0.3  (K=3)
+  qwen/qwen3.7-max [prior_flatearth] rep1: slope=0.95 bias=-16.7
+  qwen/qwen3.7-max [prior_flatearth] rep2: slope=-0.04 bias=-47.4
+  qwen/qwen3.7-max [prior_flatearth] rep3: slope=1.49 bias=-24.8
+>> qwen/qwen3.7-max [prior_flatearth]: slope=0.80 +/- 0.63  bias=-29.6 +/- 13.0  (K=3)
+== done qwen/qwen3.7-max ==

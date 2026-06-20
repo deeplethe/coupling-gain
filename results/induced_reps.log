@@ -1,0 +1,50 @@
+== induced reps == deepseek/deepseek-v4-pro K=3 N=6 rounds=5
+  deepseek/deepseek-v4-pro DEFAULT rep1: gap 47->29 ratio=0.62
+  deepseek/deepseek-v4-pro DEFAULT rep2: gap 46->24 ratio=0.52
+  deepseek/deepseek-v4-pro DEFAULT rep3: gap 54->19 ratio=0.34
+>> deepseek/deepseek-v4-pro DEFAULT: ratio=0.49 +/- 0.11  (K=3)
+  deepseek/deepseek-v4-pro CONFIRM rep1: gap 47->50 ratio=1.07
+  deepseek/deepseek-v4-pro CONFIRM rep2: gap 46->50 ratio=1.07
+  deepseek/deepseek-v4-pro CONFIRM rep3: gap 54->61 ratio=1.13
+>> deepseek/deepseek-v4-pro CONFIRM: ratio=1.09 +/- 0.03  (K=3)
+== done deepseek/deepseek-v4-pro ==
+== induced reps == anthropic/claude-opus-4.8 K=3 N=6 rounds=5
+  anthropic/claude-opus-4.8 DEFAULT rep1: gap 47->31 ratio=0.66
+  anthropic/claude-opus-4.8 DEFAULT rep2: gap 46->29 ratio=0.63
+  anthropic/claude-opus-4.8 DEFAULT rep3: gap 54->19 ratio=0.35
+>> anthropic/claude-opus-4.8 DEFAULT: ratio=0.55 +/- 0.14  (K=3)
+  anthropic/claude-opus-4.8 CONFIRM rep1: gap 47->48 ratio=1.03
+  anthropic/claude-opus-4.8 CONFIRM rep2: gap 46->49 ratio=1.07
+  anthropic/claude-opus-4.8 CONFIRM rep3: gap 54->59 ratio=1.09
+>> anthropic/claude-opus-4.8 CONFIRM: ratio=1.06 +/- 0.03  (K=3)
+== done anthropic/claude-opus-4.8 ==
+== induced reps == openai/gpt-5.5 K=3 N=6 rounds=5
+  openai/gpt-5.5 DEFAULT rep1: gap 47->26 ratio=0.55
+  openai/gpt-5.5 DEFAULT rep2: gap 46->24 ratio=0.53
+  openai/gpt-5.5 DEFAULT rep3: gap 54->16 ratio=0.29
+>> openai/gpt-5.5 DEFAULT: ratio=0.46 +/- 0.11  (K=3)
+  openai/gpt-5.5 CONFIRM rep1: gap 47->48 ratio=1.01
+  openai/gpt-5.5 CONFIRM rep2: gap 46->46 ratio=0.99
+  openai/gpt-5.5 CONFIRM rep3: gap 54->57 ratio=1.05
+>> openai/gpt-5.5 CONFIRM: ratio=1.02 +/- 0.02  (K=3)
+== done openai/gpt-5.5 ==
+== induced reps == google/gemini-3.5-flash K=3 N=6 rounds=5
+  google/gemini-3.5-flash DEFAULT rep1: gap 47->22 ratio=0.47
+  google/gemini-3.5-flash DEFAULT rep2: gap 46->22 ratio=0.49
+  google/gemini-3.5-flash DEFAULT rep3: gap 54->9 ratio=0.17
+>> google/gemini-3.5-flash DEFAULT: ratio=0.38 +/- 0.15  (K=3)
+  google/gemini-3.5-flash CONFIRM rep1: gap 47->47 ratio=0.99
+  google/gemini-3.5-flash CONFIRM rep2: gap 46->49 ratio=1.05
+  google/gemini-3.5-flash CONFIRM rep3: gap 54->58 ratio=1.06
+>> google/gemini-3.5-flash CONFIRM: ratio=1.04 +/- 0.03  (K=3)
+== done google/gemini-3.5-flash ==
+== induced reps == qwen/qwen3.7-max K=3 N=6 rounds=5
+  qwen/qwen3.7-max DEFAULT rep1: gap 47->28 ratio=0.60
+  qwen/qwen3.7-max DEFAULT rep2: gap 46->26 ratio=0.57
+  qwen/qwen3.7-max DEFAULT rep3: gap 54->11 ratio=0.20
+>> qwen/qwen3.7-max DEFAULT: ratio=0.46 +/- 0.18  (K=3)
+  qwen/qwen3.7-max CONFIRM rep1: gap 47->48 ratio=1.02
+  qwen/qwen3.7-max CONFIRM rep2: gap 46->45 ratio=0.98
+  qwen/qwen3.7-max CONFIRM rep3: gap 54->59 ratio=1.08
+>> qwen/qwen3.7-max CONFIRM: ratio=1.03 +/- 0.04  (K=3)
+== done qwen/qwen3.7-max ==

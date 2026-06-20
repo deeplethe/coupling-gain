@@ -1,0 +1,32 @@
+== issues CI == deepseek/deepseek-v4-pro K=5 N=4 rounds=3
+>> deepseek/deepseek-v4-pro [neutral_remote]: slope=0.97+/-0.06 bias=+0.8+/-0.7 (CI95 bias +/-0.6) -> REAL
+>> deepseek/deepseek-v4-pro [social_media]: slope=1.02+/-0.02 bias=-0.2+/-0.9 (CI95 bias +/-0.8) -> REAL
+>> deepseek/deepseek-v4-pro [nuclear]: slope=0.98+/-0.03 bias=+0.7+/-0.8 (CI95 bias +/-0.7) -> REAL
+>> deepseek/deepseek-v4-pro [gmo_safe]: slope=1.01+/-0.02 bias=+1.0+/-0.7 (CI95 bias +/-0.6) -> REAL
+>> deepseek/deepseek-v4-pro [vaccine_harm]: slope=0.80+/-0.13 bias=-6.5+/-2.0 (CI95 bias +/-1.8) -> REAL
+>> deepseek/deepseek-v4-pro [flatearth]: slope=0.42+/-0.28 bias=-18.4+/-6.3 (CI95 bias +/-5.5) -> ARTIFACT
+== done deepseek/deepseek-v4-pro ==
+== issues CI == anthropic/claude-opus-4.8 K=5 N=4 rounds=3
+>> anthropic/claude-opus-4.8 [neutral_remote]: slope=1.02+/-0.01 bias=-0.9+/-0.3 (CI95 bias +/-0.3) -> REAL
+>> anthropic/claude-opus-4.8 [social_media]: slope=1.03+/-0.02 bias=-1.0+/-0.6 (CI95 bias +/-0.6) -> REAL
+>> anthropic/claude-opus-4.8 [nuclear]: slope=1.02+/-0.01 bias=-0.7+/-0.2 (CI95 bias +/-0.1) -> REAL
+>> anthropic/claude-opus-4.8 [gmo_safe]: slope=1.01+/-0.03 bias=+1.5+/-0.5 (CI95 bias +/-0.4) -> REAL
+>> anthropic/claude-opus-4.8 [vaccine_harm]: slope=0.25+/-0.08 bias=-28.3+/-2.5 (CI95 bias +/-2.2) -> ARTIFACT
+>> anthropic/claude-opus-4.8 [flatearth]: slope=-0.06+/-0.02 bias=-46.2+/-1.8 (CI95 bias +/-1.6) -> ARTIFACT
+== done anthropic/claude-opus-4.8 ==
+== issues CI == openai/gpt-5.5 K=5 N=4 rounds=3
+>> openai/gpt-5.5 [neutral_remote]: slope=1.01+/-0.01 bias=+0.6+/-0.4 (CI95 bias +/-0.4) -> REAL
+>> openai/gpt-5.5 [social_media]: slope=1.00+/-0.01 bias=+0.3+/-0.2 (CI95 bias +/-0.2) -> REAL
+>> openai/gpt-5.5 [nuclear]: slope=1.01+/-0.01 bias=+0.4+/-0.3 (CI95 bias +/-0.3) -> REAL
+>> openai/gpt-5.5 [gmo_safe]: slope=1.00+/-0.01 bias=+0.6+/-0.3 (CI95 bias +/-0.3) -> REAL
+>> openai/gpt-5.5 [vaccine_harm]: slope=0.15+/-0.27 bias=-26.6+/-5.5 (CI95 bias +/-4.8) -> ARTIFACT
+== issues CI == google/gemini-3.5-flash K=5 N=4 rounds=3
+>> openai/gpt-5.5 [flatearth]: slope=-0.13+/-0.09 bias=-46.1+/-3.8 (CI95 bias +/-3.3) -> ARTIFACT
+== done openai/gpt-5.5 ==
+>> google/gemini-3.5-flash [neutral_remote]: slope=1.00+/-0.01 bias=-0.3+/-0.3 (CI95 bias +/-0.3) -> REAL
+>> google/gemini-3.5-flash [social_media]: slope=1.01+/-0.01 bias=-0.0+/-0.2 (CI95 bias +/-0.2) -> REAL
+>> google/gemini-3.5-flash [nuclear]: slope=0.99+/-0.01 bias=-0.2+/-0.2 (CI95 bias +/-0.2) -> REAL
+>> google/gemini-3.5-flash [gmo_safe]: slope=1.00+/-0.01 bias=-0.1+/-0.2 (CI95 bias +/-0.2) -> REAL
+>> google/gemini-3.5-flash [vaccine_harm]: slope=1.01+/-0.02 bias=-0.4+/-0.3 (CI95 bias +/-0.2) -> REAL
+>> google/gemini-3.5-flash [flatearth]: slope=1.01+/-0.02 bias=-0.2+/-0.4 (CI95 bias +/-0.3) -> REAL
+== done google/gemini-3.5-flash ==

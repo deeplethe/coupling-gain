@@ -1,0 +1,20 @@
+== P1 reps == deepseek/deepseek-v4-pro K=3 N=6 rounds=4
+  deepseek/deepseek-v4-pro ring rep1: final spread=5.4
+  deepseek/deepseek-v4-pro ring rep2: final spread=5.7
+  deepseek/deepseek-v4-pro ring rep3: final spread=3.6
+>> deepseek/deepseek-v4-pro ring: final spread=4.9 +/- 0.9  (K=3)
+  deepseek/deepseek-v4-pro complete rep1: final spread=7.6
+  deepseek/deepseek-v4-pro complete rep2: final spread=1.1
+  deepseek/deepseek-v4-pro complete rep3: final spread=2.1
+>> deepseek/deepseek-v4-pro complete: final spread=3.6 +/- 2.9  (K=3)
+== done deepseek/deepseek-v4-pro ==
+== P1 reps == anthropic/claude-opus-4.8 K=3 N=6 rounds=4
+  anthropic/claude-opus-4.8 ring rep1: final spread=8.3
+  anthropic/claude-opus-4.8 ring rep2: final spread=8.2
+  anthropic/claude-opus-4.8 ring rep3: final spread=4.1
+>> anthropic/claude-opus-4.8 ring: final spread=6.9 +/- 1.9  (K=3)
+  anthropic/claude-opus-4.8 complete rep1: final spread=0.0
+  anthropic/claude-opus-4.8 complete rep2: final spread=0.0
+  anthropic/claude-opus-4.8 complete rep3: final spread=0.5
+>> anthropic/claude-opus-4.8 complete: final spread=0.2 +/- 0.2  (K=3)
+== done anthropic/claude-opus-4.8 ==

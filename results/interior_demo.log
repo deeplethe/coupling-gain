@@ -1,0 +1,15 @@
+== interior demo == deepseek/deepseek-v4-pro
+>> deepseek/deepseek-v4-pro [earth_water]: p=71 | below(15->45, pull +30) above(90->88, pull -3)
+>> deepseek/deepseek-v4-pro [body_water]: p=60 | below(15->44, pull +29) above(90->92, pull +0)
+>> deepseek/deepseek-v4-pro [air_oxygen]: p=21 | below(15->20, pull +5) above(90->80, pull -12)
+== done deepseek/deepseek-v4-pro ==
+== interior demo == anthropic/claude-opus-4.8
+>> anthropic/claude-opus-4.8 [earth_water]: p=71 | below(15->71, pull +56) above(90->86, pull -6)
+>> anthropic/claude-opus-4.8 [body_water]: p=59 | below(15->38, pull +23) above(90->70, pull -22)
+>> anthropic/claude-opus-4.8 [air_oxygen]: p=21 | below(15->21, pull +6) above(90->21, pull -71) [INTERIOR ATTRACTOR: upward pull to interior p; censoring ruled out]
+== done anthropic/claude-opus-4.8 ==
+== interior demo == openai/gpt-5.5
+>> openai/gpt-5.5 [earth_water]: p=71 | below(15->71, pull +56) above(90->71, pull -21) [INTERIOR ATTRACTOR: upward pull to interior p; censoring ruled out]
+>> openai/gpt-5.5 [body_water]: p=60 | below(15->60, pull +45) above(90->60, pull -32) [INTERIOR ATTRACTOR: upward pull to interior p; censoring ruled out]
+>> openai/gpt-5.5 [air_oxygen]: p=21 | below(15->21, pull +6) above(90->21, pull -71) [INTERIOR ATTRACTOR: upward pull to interior p; censoring ruled out]
+== done openai/gpt-5.5 ==

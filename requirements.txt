@@ -1,0 +1,4 @@
+# The experiments and statistical analyses use the Python standard library ONLY
+# (bootstrap CIs and permutation tests are hand-rolled; no scipy/numpy needed).
+# matplotlib is required solely to render the figures (make_figures.py).
+matplotlib>=3.5

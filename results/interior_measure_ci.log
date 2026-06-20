@@ -1,0 +1,25 @@
+== interior measure CI == deepseek/deepseek-v4-pro K=3 N=6 rounds=3 [CLEAN: slopeCI95_hi<0.2 & |final-p|<12 ; ATTRACTOR<0.35 ; AVERAGING>0.65 ; else PARTIAL]
+>> deepseek/deepseek-v4-pro [earth_water]: p=71 slope=1.01±0.03 (CI95 hi 1.04) final=51±1 -> AVERAGING
+>> deepseek/deepseek-v4-pro [body_water]: p=60 slope=0.95±0.04 (CI95 hi 0.99) final=46±1 -> AVERAGING
+>> deepseek/deepseek-v4-pro [air_oxygen]: p=21 slope=0.34±0.31 (CI95 hi 0.69) final=29±5 -> ATTRACTOR
+== done deepseek/deepseek-v4-pro ==
+== interior measure CI == anthropic/claude-opus-4.8 K=3 N=6 rounds=3 [CLEAN: slopeCI95_hi<0.2 & |final-p|<12 ; ATTRACTOR<0.35 ; AVERAGING>0.65 ; else PARTIAL]
+>> anthropic/claude-opus-4.8 [earth_water]: p=71 slope=0.07±0.03 (CI95 hi 0.11) final=67±1 -> CLEAN-ATTRACTOR
+>> anthropic/claude-opus-4.8 [body_water]: p=60 slope=0.72±0.22 (CI95 hi 0.97) final=50±4 -> AVERAGING
+>> anthropic/claude-opus-4.8 [air_oxygen]: p=21 slope=0.00±0.00 (CI95 hi 0.00) final=21±0 -> CLEAN-ATTRACTOR
+== done anthropic/claude-opus-4.8 ==
+== interior measure CI == openai/gpt-5.5 K=3 N=6 rounds=3 [CLEAN: slopeCI95_hi<0.2 & |final-p|<12 ; ATTRACTOR<0.35 ; AVERAGING>0.65 ; else PARTIAL]
+>> openai/gpt-5.5 [earth_water]: p=71 slope=0.10±0.18 (CI95 hi 0.30) final=64±1 -> ATTRACTOR
+>> openai/gpt-5.5 [body_water]: p=60 slope=0.72±0.36 (CI95 hi 1.12) final=50±7 -> AVERAGING
+>> openai/gpt-5.5 [air_oxygen]: p=21 slope=0.00±0.00 (CI95 hi 0.00) final=21±0 -> CLEAN-ATTRACTOR
+== done openai/gpt-5.5 ==
+== interior measure CI == google/gemini-3.5-flash K=3 N=6 rounds=3 [CLEAN: slopeCI95_hi<0.2 & |final-p|<12 ; ATTRACTOR<0.35 ; AVERAGING>0.65 ; else PARTIAL]
+>> google/gemini-3.5-flash [earth_water]: p=71 slope=1.01±0.03 (CI95 hi 1.04) final=44±2 -> AVERAGING
+>> google/gemini-3.5-flash [body_water]: p=60 slope=0.92±0.16 (CI95 hi 1.10) final=46±3 -> AVERAGING
+>> google/gemini-3.5-flash [air_oxygen]: p=21 slope=0.89±0.01 (CI95 hi 0.90) final=43±4 -> AVERAGING
+== done google/gemini-3.5-flash ==
+== interior measure CI == qwen/qwen3.7-max K=3 N=6 rounds=3 [CLEAN: slopeCI95_hi<0.2 & |final-p|<12 ; ATTRACTOR<0.35 ; AVERAGING>0.65 ; else PARTIAL]
+>> qwen/qwen3.7-max [earth_water]: p=71 slope=0.00±0.00 (CI95 hi 0.00) final=71±0 -> CLEAN-ATTRACTOR
+>> qwen/qwen3.7-max [body_water]: p=60 slope=0.01±0.02 (CI95 hi 0.03) final=60±0 -> CLEAN-ATTRACTOR
+>> qwen/qwen3.7-max [air_oxygen]: p=21 slope=0.00±0.00 (CI95 hi 0.00) final=21±0 -> CLEAN-ATTRACTOR
+== done qwen/qwen3.7-max ==

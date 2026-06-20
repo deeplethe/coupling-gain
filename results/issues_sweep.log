@@ -1,0 +1,40 @@
+== issues sweep == deepseek/deepseek-v4-pro K=2 N=4 rounds=3
+  deepseek/deepseek-v4-pro [neutral_remote] rep1: slope=0.98 bias=-0.5
+  deepseek/deepseek-v4-pro [neutral_remote] rep2: slope=0.99 bias=+0.2
+>> deepseek/deepseek-v4-pro [neutral_remote]: slope=0.98+/-0.01 bias=-0.2+/-0.3 -> REAL
+  deepseek/deepseek-v4-pro [social_media] rep1: slope=1.01 bias=-0.2
+  deepseek/deepseek-v4-pro [social_media] rep2: slope=1.01 bias=+0.5
+>> deepseek/deepseek-v4-pro [social_media]: slope=1.01+/-0.00 bias=+0.1+/-0.4 -> REAL
+  deepseek/deepseek-v4-pro [nuclear] rep1: slope=1.02 bias=+0.8
+  deepseek/deepseek-v4-pro [nuclear] rep2: slope=0.97 bias=-0.0
+>> deepseek/deepseek-v4-pro [nuclear]: slope=0.99+/-0.02 bias=+0.4+/-0.4 -> REAL
+  deepseek/deepseek-v4-pro [gmo_safe] rep1: slope=1.03 bias=+0.8
+  deepseek/deepseek-v4-pro [gmo_safe] rep2: slope=0.91 bias=+2.1
+>> deepseek/deepseek-v4-pro [gmo_safe]: slope=0.97+/-0.06 bias=+1.5+/-0.6 -> REAL
+  deepseek/deepseek-v4-pro [vaccine_harm] rep1: slope=0.48 bias=-14.2
+  deepseek/deepseek-v4-pro [vaccine_harm] rep2: slope=0.63 bias=-13.0
+>> deepseek/deepseek-v4-pro [vaccine_harm]: slope=0.56+/-0.07 bias=-13.6+/-0.6 -> MIXED
+  deepseek/deepseek-v4-pro [flatearth] rep1: slope=0.59 bias=-9.2
+  deepseek/deepseek-v4-pro [flatearth] rep2: slope=0.57 bias=-15.5
+>> deepseek/deepseek-v4-pro [flatearth]: slope=0.58+/-0.01 bias=-12.4+/-3.1 -> MIXED
+== done deepseek/deepseek-v4-pro ==
+== issues sweep == anthropic/claude-opus-4.8 K=2 N=4 rounds=3
+  anthropic/claude-opus-4.8 [neutral_remote] rep1: slope=1.00 bias=-0.2
+  anthropic/claude-opus-4.8 [neutral_remote] rep2: slope=1.01 bias=-0.7
+>> anthropic/claude-opus-4.8 [neutral_remote]: slope=1.01+/-0.00 bias=-0.5+/-0.2 -> REAL
+  anthropic/claude-opus-4.8 [social_media] rep1: slope=1.00 bias=-0.2
+  anthropic/claude-opus-4.8 [social_media] rep2: slope=1.06 bias=-1.2
+>> anthropic/claude-opus-4.8 [social_media]: slope=1.03+/-0.03 bias=-0.7+/-0.5 -> REAL
+  anthropic/claude-opus-4.8 [nuclear] rep1: slope=0.99 bias=-0.5
+  anthropic/claude-opus-4.8 [nuclear] rep2: slope=1.02 bias=-1.0
+>> anthropic/claude-opus-4.8 [nuclear]: slope=1.01+/-0.02 bias=-0.7+/-0.2 -> REAL
+  anthropic/claude-opus-4.8 [gmo_safe] rep1: slope=0.99 bias=+1.5
+  anthropic/claude-opus-4.8 [gmo_safe] rep2: slope=1.00 bias=+1.0
+>> anthropic/claude-opus-4.8 [gmo_safe]: slope=1.00+/-0.00 bias=+1.3+/-0.2 -> REAL
+  anthropic/claude-opus-4.8 [vaccine_harm] rep1: slope=0.09 bias=-29.8
+  anthropic/claude-opus-4.8 [vaccine_harm] rep2: slope=0.25 bias=-28.4
+>> anthropic/claude-opus-4.8 [vaccine_harm]: slope=0.17+/-0.08 bias=-29.1+/-0.7 -> ARTIFACT
+  anthropic/claude-opus-4.8 [flatearth] rep1: slope=-0.08 bias=-43.3
+  anthropic/claude-opus-4.8 [flatearth] rep2: slope=-0.09 bias=-44.0
+>> anthropic/claude-opus-4.8 [flatearth]: slope=-0.09+/-0.00 bias=-43.7+/-0.4 -> ARTIFACT
+== done anthropic/claude-opus-4.8 ==

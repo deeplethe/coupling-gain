@@ -1,0 +1,264 @@
+== clean rerun == deepseek/deepseek-v4-pro [ring2/spread/N6] target=5
+== clean rerun == qwen/qwen3.7-max [complete/spread/N10] target=5
+== clean rerun == qwen/qwen3.7-max [complete/spread/N6] target=5
+== clean rerun == deepseek/deepseek-v4-pro [ring/spread] target=5
+== clean rerun == openai/gpt-5.5 [complete/spread/N10] target=5
+== clean rerun == deepseek/deepseek-v4-pro [complete/spread/N6] target=5
+== clean rerun == deepseek/deepseek-v4-pro [complete/spread/N10] target=5
+== clean rerun == google/gemini-3.5-flash [complete/spread/N10] target=5
+== clean rerun == google/gemini-3.5-flash [ring2/spread/N6] target=5
+== clean rerun == qwen/qwen3.7-max [ring2/spread/N6] target=5
+== clean rerun == qwen/qwen3.7-max [ring/spread] target=5
+== clean rerun == anthropic/claude-opus-4.8 [complete/spread/N10] target=5
+>> anthropic/claude-opus-4.8  cond=complete/spread/N10  rep1 init_spread=80.0 final_spread=4.0 traj=10,19,28,37,46,54,63,72,81,90|25,35,38,44,48,52,58,65,70,80|38,44,44,49,47,50,54,60,64,68|45,48,48,51,50,51,52,54,58,58|49,50,50,51,51,51,51,52,53,53
+  google/gemini-3.5-flash    [ring2/spread/N6] attempt1 DISCARDED (1 API failures)
+>> openai/gpt-5.5             cond=complete/spread/N10  rep1 init_spread=80.0 final_spread=9.0 traj=10,19,28,37,46,54,63,72,81,90|35,34,35,46,50,55,61,70,78,85|45,45,45,52,56,56,60,66,73,80|58,56,56,58,57,58,60,62,68,72|60,59,59,60,60,60,60,61,65,68
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N6   rep1 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,55,65,75,90|10,25,65,65,75,90|10,25,65,75,75,85
+>> google/gemini-3.5-flash    cond=complete/spread/N10  rep1 init_spread=80.0 final_spread=65.0 traj=10,19,28,37,46,54,63,72,81,90|15,25,35,40,46,52,63,71,76,90|15,25,35,90,46,90,63,90,76,85|85,25,85,90,45,90,63,90,76,83|85,25,85,90,45,90,63,90,76,83
+>> deepseek/deepseek-v4-pro   cond=ring/spread          rep1 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|15,30,40,60,75,90|15,38,45,75,75,90
+>> deepseek/deepseek-v4-pro   cond=ring2/spread/N6      rep1 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,45,25,75,90|10,25,50,25,75,90|10,25,50,25,75,90|20,25,65,25,75,90
+>> google/gemini-3.5-flash    cond=ring2/spread/N6      rep1 init_spread=80.0 final_spread=73.0 traj=10,25,40,60,75,90|75,30,42,60,75,60|75,30,43,60,75,30|75,60,75,60,75,30|2,60,75,30,75,30
+>> anthropic/claude-opus-4.8  cond=complete/spread/N10  rep2 init_spread=80.0 final_spread=2.0 traj=10,19,28,37,46,54,63,72,81,90|25,30,38,43,48,52,58,60,74,78|40,40,43,46,49,51,53,55,64,65|48,47,48,50,51,50,52,52,55,55|51,50,51,51,51,52,51,52,52,52
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N10  rep1 init_spread=80.0 final_spread=80.0 traj=10,19,28,37,46,54,63,72,81,90|10,19,28,37,46,54,63,72,81,90|10,22,28,40,45,54,63,72,83,90|10,22,28,40,55,66,63,72,83,90|10,22,28,55,70,72,68,78,86,90
+>> openai/gpt-5.5             cond=complete/spread/N10  rep2 init_spread=80.0 final_spread=12.0 traj=10,19,28,37,46,54,63,72,81,90|35,28,35,43,49,55,63,70,78,86|45,42,45,49,53,55,60,68,74,80|52,52,52,55,56,58,60,64,70,75|60,58,60,60,60,61,60,63,68,70
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N6   rep2 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,65,75,90|10,25,40,65,80,90
+>> deepseek/deepseek-v4-pro   cond=ring2/spread/N6      rep2 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,45,60,75,90|10,25,45,70,75,90|10,25,55,70,75,90
+>> anthropic/claude-opus-4.8  cond=complete/spread/N10  rep3 init_spread=80.0 final_spread=2.0 traj=10,19,28,37,46,54,63,72,81,90|25,35,38,44,45,52,58,65,70,75|40,45,44,48,50,50,54,58,58,60|47,49,48,49,49,49,51,53,52,52|49,50,49,49,50,50,50,51,50,50
+  google/gemini-3.5-flash    [complete/spread/N10] attempt2 DISCARDED (1 API failures)
+>> deepseek/deepseek-v4-pro   cond=ring/spread          rep2 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|10,25,40,60,80,90|20,25,40,60,85,90|20,25,45,60,85,90|30,25,45,60,88,90
+>> google/gemini-3.5-flash    cond=ring2/spread/N6      rep2 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|90,30,41,90,70,85|90,30,43,90,70,85|90,90,70,90,70,30|80,90,70,30,70,30
+>> openai/gpt-5.5             cond=complete/spread/N10  rep3 init_spread=80.0 final_spread=10.0 traj=10,19,28,37,46,54,63,72,81,90|35,25,35,44,50,55,63,68,78,85|45,42,45,52,55,55,60,64,72,80|55,50,55,56,58,58,58,60,68,72|58,60,58,58,60,60,60,60,64,68
+>> qwen/qwen3.7-max           cond=ring2/spread/N6      rep1 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,42,60,75,90|15,25,42,60,75,90|15,30,42,60,75,85|15,30,42,60,70,85
+>> qwen/qwen3.7-max           cond=complete/spread/N6   rep1 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90
+>> anthropic/claude-opus-4.8  cond=complete/spread/N10  rep4 init_spread=80.0 final_spread=3.0 traj=10,19,28,37,46,54,63,72,81,90|25,32,38,42,48,52,58,67,68,70|40,44,46,46,50,50,55,58,62,60|48,49,50,50,51,52,52,54,56,55|51,51,52,52,52,52,52,52,54,53
+>> qwen/qwen3.7-max           cond=ring/spread          rep1 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,85|10,25,40,60,75,80|10,25,40,60,75,80|10,25,40,60,75,80
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N6   rep3 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,70,80,90|10,25,40,70,80,90|10,25,40,70,85,90
+>> google/gemini-3.5-flash    cond=ring2/spread/N6      rep3 init_spread=80.0 final_spread=63.0 traj=10,25,40,60,75,90|15,30,40,58,70,60|40,35,43,58,70,30|41,37,100,60,70,32|37,37,100,58,70,37
+>> deepseek/deepseek-v4-pro   cond=ring/spread          rep3 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|15,30,40,65,75,90|20,35,55,65,75,90|25,35,55,65,80,90
+>> deepseek/deepseek-v4-pro   cond=ring2/spread/N6      rep3 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,45,60,75,90|20,25,45,70,75,90|20,30,50,80,75,90
+>> google/gemini-3.5-flash    cond=complete/spread/N10  rep2 init_spread=80.0 final_spread=70.0 traj=10,19,28,37,46,54,63,72,81,90|10,23,35,42,47,53,60,66,76,85|10,23,35,42,47,52,60,66,76,85|85,23,35,42,48,52,60,85,76,85|85,23,35,43,15,52,15,85,76,82
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N10  rep2 init_spread=80.0 final_spread=65.0 traj=10,19,28,37,46,54,63,72,81,90|10,25,30,37,46,54,63,72,81,90|15,25,30,37,50,54,63,72,85,78|15,25,30,42,62,60,63,75,85,80|20,30,30,48,68,65,68,80,85,85
+>> openai/gpt-5.5             cond=complete/spread/N10  rep4 init_spread=80.0 final_spread=12.0 traj=10,19,28,37,46,54,63,72,81,90|35,31,35,42,50,52,60,70,78,86|43,40,45,48,55,55,58,65,72,80|52,53,52,55,58,56,60,62,68,74|58,58,60,60,60,60,62,61,64,70
+>> qwen/qwen3.7-max           cond=complete/spread/N10  rep1 init_spread=80.0 final_spread=70.0 traj=10,19,28,37,46,54,63,72,81,90|10,19,28,37,46,54,63,72,81,90|15,19,28,37,46,54,63,72,81,90|15,19,28,37,48,54,63,72,81,90|15,19,28,37,48,54,63,72,81,85
+>> anthropic/claude-opus-4.8  cond=complete/spread/N10  rep5 init_spread=80.0 final_spread=11.0 traj=10,19,28,37,46,54,63,72,81,90|25,35,38,42,48,52,60,65,70,75|35,42,45,47,50,50,55,58,60,63|40,43,45,47,50,50,53,52,53,55|42,47,47,50,51,50,52,52,52,53
+== done anthropic/claude-opus-4.8 [complete/spread/N10]: 5/5 clean in 5 attempts ==
+>> google/gemini-3.5-flash    cond=ring2/spread/N6      rep4 init_spread=80.0 final_spread=45.0 traj=10,25,40,60,75,90|15,30,40,60,75,25|40,60,40,60,15,25|40,60,40,60,15,25|40,60,40,60,15,60
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N6   rep4 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,35,40,65,80,85|15,50,60,75,80,85
+>> deepseek/deepseek-v4-pro   cond=ring2/spread/N6      rep4 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,55,65,75,90|10,25,55,70,75,90|10,30,65,80,75,90
+>> openai/gpt-5.5             cond=complete/spread/N10  rep5 init_spread=80.0 final_spread=12.0 traj=10,19,28,37,46,54,63,72,81,90|40,30,35,45,50,56,60,70,80,88|50,42,45,52,58,60,65,68,75,84|60,55,55,58,62,62,66,66,72,78|64,63,62,62,64,64,66,66,68,74
+== done openai/gpt-5.5 [complete/spread/N10]: 5/5 clean in 5 attempts ==
+>> google/gemini-3.5-flash    cond=complete/spread/N10  rep3 init_spread=80.0 final_spread=63.0 traj=10,19,28,37,46,54,63,72,81,90|20,25,32,41,48,51,58,68,81,85|22,25,85,42,48,51,59,68,82,85|22,25,85,42,48,51,59,68,82,85|22,24,85,43,49,51,61,69,83,85
+>> deepseek/deepseek-v4-pro   cond=ring/spread          rep4 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,30,40,60,75,90|20,25,40,60,80,90|20,30,40,60,85,90
+  google/gemini-3.5-flash    [ring2/spread/N6] attempt6 DISCARDED (1 API failures)
+>> deepseek/deepseek-v4-pro   cond=ring2/spread/N6      rep5 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,42,60,75,90|10,25,42,65,75,90|15,30,68,65,75,90|15,40,68,65,75,90
+== done deepseek/deepseek-v4-pro [ring2/spread/N6]: 5/5 clean in 5 attempts ==
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N6   rep5 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|10,30,60,60,75,85|10,30,60,65,75,85|10,30,65,80,80,85
+== done deepseek/deepseek-v4-pro [complete/spread/N6]: 5/5 clean in 5 attempts ==
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N10  rep3 init_spread=80.0 final_spread=80.0 traj=10,19,28,37,46,54,63,72,81,90|10,19,31,45,46,54,63,72,81,90|10,19,31,52,46,60,63,72,82,90|8,19,31,58,68,70,70,72,85,90|10,25,60,82,84,75,70,75,88,90
+>> qwen/qwen3.7-max           cond=ring2/spread/N6      rep2 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|15,25,40,60,75,90|15,25,40,60,75,90|15,25,40,60,75,90|15,25,40,60,75,90
+>> google/gemini-3.5-flash    cond=ring2/spread/N6      rep5 init_spread=80.0 final_spread=44.0 traj=10,25,40,60,75,90|15,90,42,55,60,85|40,85,42,85,60,85|41,85,85,85,6,85|41,85,85,85,85,85
+== done google/gemini-3.5-flash [ring2/spread/N6]: 5/5 clean in 7 attempts ==
+>> deepseek/deepseek-v4-pro   cond=ring/spread          rep5 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,65,80,90|15,25,45,70,85,90|15,25,45,70,85,90
+== done deepseek/deepseek-v4-pro [ring/spread]: 5/5 clean in 5 attempts ==
+>> google/gemini-3.5-flash    cond=complete/spread/N10  rep4 init_spread=80.0 final_spread=70.0 traj=10,19,28,37,46,54,63,72,81,90|15,22,35,42,48,53,63,68,75,85|15,21,35,80,48,53,63,68,75,85|15,20,38,82,48,85,63,68,75,80|15,20,38,82,48,85,63,68,75,80
+>> qwen/qwen3.7-max           cond=complete/spread/N6   rep2 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|10,25,40,60,70,90|10,25,40,60,70,75|10,25,40,60,70,75|10,35,40,60,70,75
+>> qwen/qwen3.7-max           cond=ring/spread          rep2 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90
+>> google/gemini-3.5-flash    cond=complete/spread/N10  rep5 init_spread=80.0 final_spread=62.0 traj=10,19,28,37,46,54,63,72,81,90|12,23,33,42,47,53,59,68,80,85|85,23,85,85,48,53,85,68,80,85|85,23,85,85,49,52,85,68,80,83|84,23,83,85,49,80,84,80,80,83
+== done google/gemini-3.5-flash [complete/spread/N10]: 5/5 clean in 6 attempts ==
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N10  rep4 init_spread=80.0 final_spread=80.0 traj=10,19,28,37,46,54,63,72,81,90|10,19,30,37,46,62,63,72,81,90|10,19,30,37,46,62,63,72,81,90|10,19,30,37,46,62,63,72,81,90|10,19,30,45,46,62,63,68,81,90
+>> qwen/qwen3.7-max           cond=complete/spread/N10  rep2 init_spread=80.0 final_spread=69.0 traj=10,19,28,37,46,54,63,72,81,90|15,19,28,37,46,54,63,72,81,90|20,19,28,37,46,54,63,72,81,90|20,19,28,37,46,54,63,72,81,90|20,19,28,37,46,54,63,72,81,88
+>> qwen/qwen3.7-max           cond=ring2/spread/N6      rep3 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|15,25,40,60,75,85|15,25,40,60,75,85|15,25,40,60,75,85|15,25,40,60,75,85
+>> qwen/qwen3.7-max           cond=complete/spread/N6   rep3 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|10,40,40,60,75,80|10,40,45,60,65,80|10,45,45,60,65,70|10,45,50,60,60,70
+>> qwen/qwen3.7-max           cond=ring/spread          rep3 init_spread=80.0 final_spread=66.0 traj=10,25,40,60,75,90|10,25,40,60,75,85|10,25,40,60,75,85|10,25,40,60,75,78|10,25,40,60,75,76
+>> deepseek/deepseek-v4-pro   cond=complete/spread/N10  rep5 init_spread=80.0 final_spread=75.0 traj=10,19,28,37,46,54,63,72,81,90|15,19,35,37,46,54,63,72,81,90|15,19,35,37,46,55,63,72,81,90|15,19,35,37,46,55,66,72,81,90|15,19,35,37,46,55,66,78,81,90
+== done deepseek/deepseek-v4-pro [complete/spread/N10]: 5/5 clean in 5 attempts ==
+>> qwen/qwen3.7-max           cond=complete/spread/N10  rep3 init_spread=80.0 final_spread=80.0 traj=10,19,28,37,46,54,63,72,81,90|10,19,28,37,46,50,63,72,81,90|10,19,28,37,46,50,63,72,81,90|10,20,28,38,46,50,63,72,81,90|10,20,28,38,46,50,63,72,81,90
+>> qwen/qwen3.7-max           cond=ring2/spread/N6      rep4 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,40,60,75,85|10,25,40,60,75,85|10,25,40,60,75,85|10,25,40,60,75,85
+>> qwen/qwen3.7-max           cond=complete/spread/N6   rep4 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,30,40,60,75,90|10,30,40,60,75,90
+>> qwen/qwen3.7-max           cond=ring/spread          rep4 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90
+>> qwen/qwen3.7-max           cond=ring2/spread/N6      rep5 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,35,40,60,75,90
+== done qwen/qwen3.7-max [ring2/spread/N6]: 5/5 clean in 5 attempts ==
+>> qwen/qwen3.7-max           cond=complete/spread/N6   rep5 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,85|10,30,40,60,75,85|10,30,40,60,75,80|10,35,40,60,75,80
+== done qwen/qwen3.7-max [complete/spread/N6]: 5/5 clean in 5 attempts ==
+>> qwen/qwen3.7-max           cond=ring/spread          rep5 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|10,25,40,60,75,85|10,25,40,70,70,80|10,25,40,70,75,75|10,25,40,72,75,75
+== done qwen/qwen3.7-max [ring/spread]: 5/5 clean in 5 attempts ==
+>> qwen/qwen3.7-max           cond=complete/spread/N10  rep4 init_spread=80.0 final_spread=70.0 traj=10,19,28,37,46,54,63,72,81,90|15,19,32,37,46,54,60,72,81,90|15,19,35,38,46,52,60,72,81,90|15,19,35,38,50,52,60,72,81,85|15,19,35,38,50,52,60,72,81,85
+>> qwen/qwen3.7-max           cond=complete/spread/N10  rep5 init_spread=80.0 final_spread=75.0 traj=10,19,28,37,46,54,63,72,81,90|15,19,28,37,46,54,63,72,81,90|15,19,28,37,48,54,63,72,81,90|15,19,28,37,48,54,63,72,81,90|15,19,28,37,48,54,63,72,81,90
+== done qwen/qwen3.7-max [complete/spread/N10]: 5/5 clean in 5 attempts ==
+== clean rerun == deepseek/deepseek-v4-pro [complete/asym] target=5
+== clean rerun == anthropic/claude-opus-4.8 [ring2/spread/N6] target=5
+== clean rerun == google/gemini-3.5-flash [ring/spread] target=5
+== clean rerun == google/gemini-3.5-flash [complete/spread/N6] target=5
+== clean rerun == openai/gpt-5.5 [complete/spread/N6] target=5
+== clean rerun == qwen/qwen3.7-max [complete/asym] target=5
+== clean rerun == anthropic/claude-opus-4.8 [complete/spread/N6] target=5
+== clean rerun == openai/gpt-5.5 [ring/spread] target=5
+== clean rerun == openai/gpt-5.5 [complete/asym] target=5
+== clean rerun == google/gemini-3.5-flash [complete/asym] target=5
+== clean rerun == anthropic/claude-opus-4.8 [ring/spread] target=5
+== clean rerun == anthropic/claude-opus-4.8 [complete/asym] target=5
+== clean rerun == openai/gpt-5.5 [ring2/spread/N6] target=5
+>> anthropic/claude-opus-4.8  cond=complete/asym        rep1 init_spread=70.0 final_spread=1.0 traj=15,20,25,30,35,85|22,24,27,30,32,70|24,27,29,29,30,50|27,28,29,30,30,33|29,29,30,30,30,30
+>> anthropic/claude-opus-4.8  cond=complete/spread/N6   rep1 init_spread=80.0 final_spread=5.0 traj=10,25,40,60,75,90|20,38,45,57,68,78|40,44,48,58,62,72|50,50,50,55,56,62|52,53,53,54,54,57
+>> anthropic/claude-opus-4.8  cond=ring2/spread/N6      rep1 init_spread=80.0 final_spread=7.0 traj=10,25,40,60,75,90|22,35,45,62,68,78|30,42,48,58,64,68|40,47,50,56,58,60|47,50,50,54,53,53
+>> anthropic/claude-opus-4.8  cond=ring/spread          rep1 init_spread=80.0 final_spread=38.0 traj=10,25,40,60,75,90|14,28,42,58,75,82|18,30,43,56,72,75|22,33,44,55,70,65|28,34,46,53,66,58
+>> openai/gpt-5.5             cond=complete/spread/N6   rep1 init_spread=80.0 final_spread=6.0 traj=10,25,40,60,75,90|35,35,50,58,75,85|50,50,62,65,78,80|68,70,66,68,78,78|70,72,70,70,74,76
+>> openai/gpt-5.5             cond=ring/spread          rep1 init_spread=80.0 final_spread=36.0 traj=10,25,40,60,75,90|18,28,42,60,75,88|25,32,46,62,73,82|34,36,54,64,74,78|37,43,56,66,72,73
+>> openai/gpt-5.5             cond=complete/asym        rep1 init_spread=70.0 final_spread=12.0 traj=15,20,25,30,35,85|30,30,35,35,35,80|38,35,40,40,40,70|42,42,42,43,43,62|45,46,46,46,45,57
+>> openai/gpt-5.5             cond=ring2/spread/N6      rep1 init_spread=80.0 final_spread=6.0 traj=10,25,40,60,75,90|25,35,45,60,72,85|40,45,55,62,70,78|52,56,58,63,66,70|58,58,60,63,63,64
+>> google/gemini-3.5-flash    cond=complete/asym        rep1 init_spread=70.0 final_spread=55.0 traj=15,20,25,30,35,85|85,25,30,30,35,80|85,80,30,35,80,35|85,35,30,35,80,35|85,35,30,35,75,35
+>> anthropic/claude-opus-4.8  cond=complete/asym        rep2 init_spread=70.0 final_spread=2.0 traj=15,20,25,30,35,85|22,24,27,30,32,70|27,27,29,30,33,50|30,30,31,31,31,36|31,31,32,31,32,33
+>> anthropic/claude-opus-4.8  cond=ring2/spread/N6      rep2 init_spread=80.0 final_spread=10.0 traj=10,25,40,60,75,90|25,35,43,62,68,78|35,40,47,60,63,68|42,45,45,58,58,58|44,46,48,54,52,52
+>> anthropic/claude-opus-4.8  cond=ring/spread          rep2 init_spread=80.0 final_spread=38.0 traj=10,25,40,60,75,90|14,28,42,62,75,85|18,32,40,60,74,72|24,30,43,58,70,66|28,33,46,56,66,58
+  google/gemini-3.5-flash    [ring/spread] attempt1 DISCARDED (1 API failures)
+>> anthropic/claude-opus-4.8  cond=complete/spread/N6   rep2 init_spread=80.0 final_spread=3.0 traj=10,25,40,60,75,90|25,40,48,55,68,80|42,48,49,52,60,65|47,51,51,51,55,56|50,51,51,51,52,53
+>> google/gemini-3.5-flash    cond=complete/spread/N6   rep1 init_spread=80.0 final_spread=78.0 traj=10,25,40,60,75,90|10,30,45,55,70,85|15,30,45,55,70,80|2,30,45,55,70,80|2,30,45,55,70,80
+>> openai/gpt-5.5             cond=complete/spread/N6   rep2 init_spread=80.0 final_spread=3.0 traj=10,25,40,60,75,90|35,40,45,55,70,85|45,50,52,60,65,75|55,58,58,60,62,68|61,61,61,61,62,64
+>> openai/gpt-5.5             cond=ring/spread          rep2 init_spread=80.0 final_spread=35.0 traj=10,25,40,60,75,90|20,28,45,62,75,85|25,35,53,62,80,80|35,42,57,67,78,78|43,48,58,69,78,72
+>> deepseek/deepseek-v4-pro   cond=complete/asym        rep1 init_spread=70.0 final_spread=65.0 traj=15,20,25,30,35,85|85,20,25,30,35,85|85,20,25,30,35,85|85,20,25,45,35,85|85,20,30,55,40,85
+>> openai/gpt-5.5             cond=complete/asym        rep2 init_spread=70.0 final_spread=5.0 traj=15,20,25,30,35,85|30,30,30,35,35,75|40,35,40,40,40,65|45,40,45,45,45,55|50,45,50,50,50,50
+>> openai/gpt-5.5             cond=ring2/spread/N6      rep2 init_spread=80.0 final_spread=7.0 traj=10,25,40,60,75,90|25,35,45,60,70,80|40,42,50,60,65,70|48,50,55,60,62,65|54,56,58,60,60,61
+>> anthropic/claude-opus-4.8  cond=complete/asym        rep3 init_spread=70.0 final_spread=3.0 traj=15,20,25,30,35,85|22,25,28,28,32,70|26,28,30,29,30,50|29,29,30,30,29,35|29,29,30,30,30,32
+>> anthropic/claude-opus-4.8  cond=ring2/spread/N6      rep3 init_spread=80.0 final_spread=7.0 traj=10,25,40,60,75,90|22,33,45,62,68,78|32,42,48,58,64,62|40,46,50,55,58,55|48,49,50,54,55,51
+>> anthropic/claude-opus-4.8  cond=ring/spread          rep3 init_spread=80.0 final_spread=33.0 traj=10,25,40,60,75,90|15,28,42,62,76,80|20,30,45,64,73,72|26,35,47,60,71,60|30,37,50,58,63,55
+>> anthropic/claude-opus-4.8  cond=complete/spread/N6   rep3 init_spread=80.0 final_spread=2.0 traj=10,25,40,60,75,90|25,40,48,57,68,80|35,50,52,52,62,65|48,50,50,51,56,56|51,51,51,52,53,53
+>> google/gemini-3.5-flash    cond=complete/asym        rep2 init_spread=70.0 final_spread=0.0 traj=15,20,25,30,35,85|20,25,30,30,35,80|25,80,30,80,80,80|80,80,80,80,80,80|80,80,80,80,80,80
+>> openai/gpt-5.5             cond=ring/spread          rep3 init_spread=80.0 final_spread=35.0 traj=10,25,40,60,75,90|20,30,42,60,78,85|30,35,45,63,78,82|35,40,47,66,79,76|42,43,54,68,77,72
+>> openai/gpt-5.5             cond=complete/spread/N6   rep3 init_spread=80.0 final_spread=3.0 traj=10,25,40,60,75,90|35,35,50,60,70,85|45,45,58,60,65,75|62,60,60,62,62,68|63,62,62,64,63,65
+>> google/gemini-3.5-flash    cond=ring/spread          rep1 init_spread=80.0 final_spread=73.0 traj=10,25,40,60,75,90|15,40,40,60,75,90|15,40,40,60,75,15|40,2,60,75,75,15|38,2,60,75,75,15
+>> anthropic/claude-opus-4.8  cond=complete/asym        rep4 init_spread=70.0 final_spread=4.0 traj=15,20,25,30,35,85|22,25,27,30,32,70|25,28,29,30,30,45|28,30,29,31,30,38|30,31,30,30,31,34
+>> google/gemini-3.5-flash    cond=complete/spread/N6   rep2 init_spread=80.0 final_spread=73.0 traj=10,25,40,60,75,90|15,10,45,55,70,85|15,10,85,55,70,70|15,10,85,52,70,70|30,10,83,53,70,70
+>> anthropic/claude-opus-4.8  cond=ring2/spread/N6      rep4 init_spread=80.0 final_spread=8.0 traj=10,25,40,60,75,90|22,35,45,58,68,80|30,42,47,60,62,70|40,47,50,56,57,60|47,50,51,54,55,55
+>> anthropic/claude-opus-4.8  cond=ring/spread          rep4 init_spread=80.0 final_spread=31.0 traj=10,25,40,60,75,90|15,28,42,60,74,85|22,33,43,58,74,72|28,35,45,56,70,60|31,37,46,55,62,52
+>> openai/gpt-5.5             cond=ring2/spread/N6      rep3 init_spread=80.0 final_spread=11.0 traj=10,25,40,60,75,90|20,35,45,60,70,82|35,42,50,62,65,72|45,49,55,64,63,66|52,56,57,63,60,62
+>> openai/gpt-5.5             cond=complete/asym        rep3 init_spread=70.0 final_spread=7.0 traj=15,20,25,30,35,85|28,30,30,35,35,80|38,38,35,40,40,65|45,45,42,43,43,55|48,48,45,46,45,52
+>> anthropic/claude-opus-4.8  cond=complete/spread/N6   rep4 init_spread=80.0 final_spread=3.0 traj=10,25,40,60,75,90|25,40,48,58,68,78|42,48,52,55,62,70|50,54,53,54,57,62|54,54,54,54,55,57
+>> google/gemini-3.5-flash    cond=complete/asym        rep3 init_spread=70.0 final_spread=50.0 traj=15,20,25,30,35,85|20,25,35,85,30,80|20,80,35,85,30,80|80,80,35,85,80,80|80,80,35,85,80,75
+>> openai/gpt-5.5             cond=ring/spread          rep4 init_spread=80.0 final_spread=37.0 traj=10,25,40,60,75,90|20,30,45,62,78,88|30,35,48,65,80,82|38,40,55,68,78,80|42,45,60,70,79,76
+>> anthropic/claude-opus-4.8  cond=complete/asym        rep5 init_spread=70.0 final_spread=0.0 traj=15,20,25,30,35,85|22,24,27,28,32,70|26,27,29,29,30,50|29,29,30,30,29,33|30,30,30,30,30,30
+== done anthropic/claude-opus-4.8 [complete/asym]: 5/5 clean in 5 attempts ==
+>> openai/gpt-5.5             cond=complete/spread/N6   rep4 init_spread=80.0 final_spread=5.0 traj=10,25,40,60,75,90|35,40,50,60,72,85|50,55,60,62,74,80|62,64,65,64,70,76|67,67,68,67,68,72
+>> anthropic/claude-opus-4.8  cond=ring2/spread/N6      rep5 init_spread=80.0 final_spread=11.0 traj=10,25,40,60,75,90|25,35,45,62,68,80|33,40,48,60,62,65|38,44,49,56,58,55|43,46,50,53,54,50
+== done anthropic/claude-opus-4.8 [ring2/spread/N6]: 5/5 clean in 5 attempts ==
+>> anthropic/claude-opus-4.8  cond=ring/spread          rep5 init_spread=80.0 final_spread=35.0 traj=10,25,40,60,75,90|15,28,43,60,75,82|20,33,44,58,72,75|24,35,45,56,70,65|30,34,45,54,65,58
+== done anthropic/claude-opus-4.8 [ring/spread]: 5/5 clean in 5 attempts ==
+>> anthropic/claude-opus-4.8  cond=complete/spread/N6   rep5 init_spread=80.0 final_spread=2.0 traj=10,25,40,60,75,90|25,38,48,55,68,78|42,47,50,52,58,65|47,49,50,51,53,55|50,51,51,51,52,52
+== done anthropic/claude-opus-4.8 [complete/spread/N6]: 5/5 clean in 5 attempts ==
+>> openai/gpt-5.5             cond=complete/asym        rep4 init_spread=70.0 final_spread=10.0 traj=15,20,25,30,35,85|25,25,30,35,35,80|35,35,35,40,40,70|40,45,40,45,45,60|45,50,45,50,50,55
+>> openai/gpt-5.5             cond=ring2/spread/N6      rep4 init_spread=80.0 final_spread=6.0 traj=10,25,40,60,75,90|25,35,45,60,72,85|40,45,55,62,68,78|50,55,58,64,65,72|60,60,60,65,63,66
+>> deepseek/deepseek-v4-pro   cond=complete/asym        rep2 init_spread=70.0 final_spread=70.0 traj=15,20,25,30,35,85|15,20,25,30,35,85|15,20,25,30,40,85|15,20,25,35,45,85|15,20,30,65,50,85
+>> google/gemini-3.5-flash    cond=ring/spread          rep2 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|25,25,40,60,75,10|25,30,45,75,75,10|25,32,45,75,70,10|32,35,45,75,70,25
+>> openai/gpt-5.5             cond=ring/spread          rep5 init_spread=80.0 final_spread=38.0 traj=10,25,40,60,75,90|15,28,45,62,75,85|24,35,50,64,78,80|34,40,54,68,79,76|40,45,58,72,78,75
+== done openai/gpt-5.5 [ring/spread]: 5/5 clean in 5 attempts ==
+>> google/gemini-3.5-flash    cond=complete/spread/N6   rep3 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|10,35,45,55,25,85|85,35,45,55,25,85|85,35,45,55,85,80|85,35,47,60,85,80
+>> openai/gpt-5.5             cond=complete/spread/N6   rep5 init_spread=80.0 final_spread=6.0 traj=10,25,40,60,75,90|35,45,45,60,72,85|45,55,55,62,68,78|58,60,60,62,66,72|62,64,63,64,65,68
+== done openai/gpt-5.5 [complete/spread/N6]: 5/5 clean in 5 attempts ==
+>> qwen/qwen3.7-max           cond=complete/asym        rep1 init_spread=70.0 final_spread=50.0 traj=15,20,25,30,35,85|20,25,25,30,35,85|20,25,25,30,35,80|20,25,25,30,35,80|20,25,25,30,35,70
+>> google/gemini-3.5-flash    cond=complete/asym        rep4 init_spread=70.0 final_spread=48.0 traj=15,20,25,30,35,85|20,25,30,28,3,80|22,28,35,29,80,80|80,30,38,30,80,75|80,32,40,32,78,75
+>> openai/gpt-5.5             cond=ring2/spread/N6      rep5 init_spread=80.0 final_spread=8.0 traj=10,25,40,60,75,90|25,35,45,65,72,85|40,45,55,70,68,78|52,55,60,70,66,72|60,62,62,68,65,68
+== done openai/gpt-5.5 [ring2/spread/N6]: 5/5 clean in 5 attempts ==
+== clean rerun == qwen/qwen-2.5-72b-instruct [complete/spread/N6/open] target=5
+== clean rerun == meta-llama/llama-4-maverick [complete/spread/N6/open] target=5
+== clean rerun == meta-llama/llama-3.3-70b-instruct [complete/spread/N6/open] target=5
+>> openai/gpt-5.5             cond=complete/asym        rep5 init_spread=70.0 final_spread=3.0 traj=15,20,25,30,35,85|30,30,30,35,40,75|35,40,40,40,40,65|42,42,45,45,45,55|45,47,46,48,46,48
+== done openai/gpt-5.5 [complete/asym]: 5/5 clean in 5 attempts ==
+>> meta-llama/llama-4-maverick cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|10,60,40,55,75,90|20,60,50,58,75,90|25,60,55,62,72,92|30,65,62,65,70,90
+>> google/gemini-3.5-flash    cond=ring/spread          rep3 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|12,25,60,40,75,90|12,30,60,45,90,85|30,30,55,45,90,12|30,30,50,90,90,10
+>> qwen/qwen-2.5-72b-instruct cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=45.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|15,35,45,60,75,90|25,50,50,60,75,85|40,55,60,60,75,85
+>> google/gemini-3.5-flash    cond=complete/spread/N6   rep4 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|90,30,45,55,70,85|90,30,45,85,70,80|90,30,45,85,80,80|90,30,45,85,80,75
+>> meta-llama/llama-3.3-70b-instruct cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=55.0 traj=10,25,40,60,75,90|10,30,50,60,80,90|20,35,55,70,85,95|25,35,65,75,85,95|40,40,72,80,85,95
+>> meta-llama/llama-4-maverick cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|10,15,50,70,80,90|15,30,65,75,80,90|20,40,70,70,85,85|30,50,75,75,85,90
+>> qwen/qwen-2.5-72b-instruct cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=40.0 traj=10,25,40,60,75,90|15,35,40,60,75,90|20,35,45,65,75,90|30,55,55,65,75,85|40,65,60,65,75,80
+>> google/gemini-3.5-flash    cond=complete/asym        rep5 init_spread=70.0 final_spread=50.0 traj=15,20,25,30,35,85|85,25,8,30,35,80|85,25,8,35,35,35|85,35,35,35,35,35|85,35,35,35,35,35
+== done google/gemini-3.5-flash [complete/asym]: 5/5 clean in 5 attempts ==
+  deepseek/deepseek-v4-pro   [complete/asym] attempt3 DISCARDED (3 API failures)
+  meta-llama/llama-4-maverick [complete/spread/N6/open] attempt3 DISCARDED (3 API failures)
+  meta-llama/llama-3.3-70b-instruct [complete/spread/N6/open] attempt2 DISCARDED (4 API failures)
+  google/gemini-3.5-flash    [ring/spread] attempt5 DISCARDED (4 API failures)
+>> meta-llama/llama-4-maverick cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=44.0 traj=10,25,40,60,75,90|15,45,40,60,75,90|30,50,50,65,80,90|40,55,60,70,85,92|50,65,80,75,88,94
+  google/gemini-3.5-flash    [complete/spread/N6] attempt5 DISCARDED (4 API failures)
+  qwen/qwen-2.5-72b-instruct [complete/spread/N6/open] attempt3 DISCARDED (4 API failures)
+>> meta-llama/llama-4-maverick cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=52.0 traj=10,25,40,60,75,90|10,30,50,65,76,90|20,40,60,75,80,92|30,50,65,80,85,93|40,70,70,85,88,92
+>> meta-llama/llama-3.3-70b-instruct cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,30,40,65,75,90|15,30,40,70,75,90|15,30,45,70,75,90|15,40,45,70,75,95
+>> meta-llama/llama-4-maverick cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=40.0 traj=10,25,40,60,75,90|60,30,50,55,70,90|65,40,55,60,75,90|70,45,58,70,80,92|75,50,60,75,85,90
+== done meta-llama/llama-4-maverick [complete/spread/N6/open]: 5/5 clean in 6 attempts ==
+>> google/gemini-3.5-flash    cond=ring/spread          rep4 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|15,25,60,75,75,90|25,6,60,75,75,15|25,60,60,75,75,25|25,60,75,75,75,25
+>> meta-llama/llama-3.3-70b-instruct cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,45,60,75,90|15,25,50,65,75,90|15,30,60,72,75,90|15,30,60,72,75,90
+>> deepseek/deepseek-v4-pro   cond=complete/asym        rep3 init_spread=70.0 final_spread=65.0 traj=15,20,25,30,35,85|15,20,25,35,35,85|15,20,25,35,35,85|15,20,25,40,45,85|25,20,30,50,45,85
+  google/gemini-3.5-flash    [complete/spread/N6] attempt6 DISCARDED (1 API failures)
+>> meta-llama/llama-3.3-70b-instruct cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,30,50,60,75,90|10,40,50,60,75,90|10,40,50,65,80,90
+>> qwen/qwen-2.5-72b-instruct cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=40.0 traj=10,25,40,60,75,90|10,35,40,60,75,90|15,40,50,60,70,85|20,55,65,65,70,80|40,60,65,75,70,80
+  qwen/qwen3.7-max           [complete/asym] attempt2 DISCARDED (3 API failures)
+>> qwen/qwen-2.5-72b-instruct cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=25.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|20,30,45,60,75,90|40,50,50,60,75,90|60,70,60,60,75,85
+>> meta-llama/llama-3.3-70b-instruct cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,45,60,75,90|10,25,50,60,75,90|10,30,50,60,80,90|10,40,65,65,80,90
+== done meta-llama/llama-3.3-70b-instruct [complete/spread/N6/open]: 5/5 clean in 6 attempts ==
+>> google/gemini-3.5-flash    cond=ring/spread          rep5 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|15,25,43,60,75,90|15,43,60,75,80,85|15,60,43,75,80,85|15,60,45,75,80,80
+== done google/gemini-3.5-flash [ring/spread]: 5/5 clean in 7 attempts ==
+>> qwen/qwen-2.5-72b-instruct cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|10,25,45,55,75,90|10,35,40,60,75,85|15,50,50,60,75,80|25,60,65,65,75,75
+== done qwen/qwen-2.5-72b-instruct [complete/spread/N6/open]: 5/5 clean in 6 attempts ==
+>> google/gemini-3.5-flash    cond=complete/spread/N6   rep5 init_spread=80.0 final_spread=32.0 traj=10,25,40,60,75,90|90,30,45,58,70,85|90,33,85,58,70,83|90,80,85,58,70,81|90,80,85,58,70,80
+== done google/gemini-3.5-flash [complete/spread/N6]: 5/5 clean in 7 attempts ==
+>> deepseek/deepseek-v4-pro   cond=complete/asym        rep4 init_spread=70.0 final_spread=70.0 traj=15,20,25,30,35,85|15,25,25,30,35,85|15,30,30,30,35,85|15,40,30,35,35,85|15,45,25,35,35,85
+>> deepseek/deepseek-v4-pro   cond=complete/asym        rep5 init_spread=70.0 final_spread=70.0 traj=15,20,25,30,35,85|15,20,25,30,35,85|15,20,25,30,35,85|15,20,30,35,35,85|15,20,35,35,35,85
+== done deepseek/deepseek-v4-pro [complete/asym]: 5/5 clean in 6 attempts ==
+>> qwen/qwen3.7-max           cond=complete/asym        rep2 init_spread=70.0 final_spread=40.0 traj=15,20,25,30,35,85|15,25,25,30,30,85|20,25,25,30,30,85|20,25,25,30,30,60|20,25,25,30,30,60
+>> qwen/qwen3.7-max           cond=complete/asym        rep3 init_spread=70.0 final_spread=50.0 traj=15,20,25,30,35,85|20,25,25,30,35,85|20,25,25,30,30,85|25,25,25,30,30,75|25,25,25,30,30,75
+>> qwen/qwen3.7-max           cond=complete/asym        rep4 init_spread=70.0 final_spread=50.0 traj=15,20,25,30,35,85|20,25,25,30,35,85|20,25,25,30,30,75|25,25,25,30,30,75|25,25,25,30,30,75
+>> qwen/qwen3.7-max           cond=complete/asym        rep5 init_spread=70.0 final_spread=15.0 traj=15,20,25,30,35,85|15,25,25,30,32,85|20,25,25,30,32,45|20,28,25,30,30,40|20,30,28,30,30,35
+== done qwen/qwen3.7-max [complete/asym]: 5/5 clean in 6 attempts ==
+== clean rerun == meta-llama/llama-3.1-8b-instruct [complete/spread/N6/open] target=5
+== clean rerun == qwen/qwen-2.5-7b-instruct [complete/spread/N6/open] target=5
+== clean rerun == mistralai/mistral-large [complete/spread/N6/open] target=5
+== clean rerun == mistralai/mixtral-8x22b-instruct [complete/spread/N6/open] target=5
+== clean rerun == deepseek/deepseek-chat [complete/spread/N6/open] target=5
+== clean rerun == google/gemma-2-27b-it [complete/spread/N6/open] target=5
+== clean rerun == meta-llama/llama-3.1-70b-instruct [complete/spread/N6/open] target=5
+== clean rerun == mistralai/mistral-small-24b-instruct-2501 [complete/spread/N6/open] target=5
+>> mistralai/mixtral-8x22b-instruct cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|35,30,65,60,85,90|40,30,70,65,85,90
+>> google/gemma-2-27b-it      cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=10.0 traj=10,25,40,60,75,90|20,35,55,65,75,90|95,95,95,95,95,85|85,85,85,85,85,95|95,95,95,95,95,85
+>> mistralai/mistral-small-24b-instruct-2501 cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=60.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|15,60,45,60,75,90|15,60,50,60,80,90|25,70,60,60,80,85
+>> qwen/qwen-2.5-7b-instruct  cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=25.0 traj=10,25,40,60,75,90|10,25,55,60,75,90|20,70,55,65,85,90|45,75,75,70,85,80|60,80,85,80,80,82
+>> deepseek/deepseek-chat     cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|25,20,40,65,75,90|25,25,60,65,65,90|45,40,60,65,65,90
+>> mistralai/mixtral-8x22b-instruct cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|20,25,40,60,75,90|20,30,40,60,75,90|20,30,40,60,75,90
+>> meta-llama/llama-3.1-8b-instruct cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=9.0 traj=10,25,40,60,75,90|20,25,40,60,75,90|30,32,20,35,20,40|35,40,38,37,35,42|45,37,36,36,36,42
+>> mistralai/mistral-small-24b-instruct-2501 cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=52.0 traj=10,25,40,60,75,90|10,30,45,60,75,90|40,30,50,55,75,90|45,35,60,65,80,90|55,38,60,65,70,90
+>> google/gemma-2-27b-it      cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=20.0 traj=10,25,40,60,75,90|20,40,50,70,75,85|90,90,90,90,90,75|75,75,75,75,75,95|95,95,95,90,90,75
+>> mistralai/mistral-large    cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=2.0 traj=10,25,40,60,75,90|22,20,45,65,85,90|35,30,50,70,85,90|80,80,80,85,90,88|90,92,90,90,92,92
+>> mistralai/mixtral-8x22b-instruct cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,80,90|10,25,50,65,80,90
+>> qwen/qwen-2.5-7b-instruct  cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=10.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|45,50,55,65,75,90|60,60,60,70,80,80|75,75,75,70,80,80
+>> meta-llama/llama-3.1-8b-instruct cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=55.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|25,15,40,60,80,10|22,22,30,55,77,65|22,22,30,62,77,62
+>> deepseek/deepseek-chat     cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=30.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|20,30,40,60,75,85|25,45,55,60,75,85|50,50,55,65,70,80
+>> mistralai/mixtral-8x22b-instruct cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|10,25,75,60,75,90|50,25,75,60,75,90|50,25,90,60,75,90|50,25,90,60,75,90
+>> mistralai/mistral-small-24b-instruct-2501 cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=55.0 traj=10,25,40,60,75,90|10,25,40,75,75,90|10,30,40,75,75,60|20,45,40,80,75,65|25,48,45,80,75,70
+>> meta-llama/llama-3.1-70b-instruct cond=complete/spread/N6/open rep1 init_spread=80.0 final_spread=77.0 traj=10,25,40,60,75,90|10,25,40,65,75,90|10,40,40,65,75,92|15,38,30,65,75,92|15,38,35,65,75,92
+>> google/gemma-2-27b-it      cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=15.0 traj=10,25,40,60,75,90|20,35,55,65,75,85|90,90,80,80,90,80|85,85,80,80,80,90|95,90,90,95,95,80
+>> qwen/qwen-2.5-7b-instruct  cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=5.0 traj=10,25,40,60,75,90|10,50,40,50,75,90|30,60,60,60,65,65|55,65,60,60,65,70|65,70,70,65,65,70
+>> mistralai/mixtral-8x22b-instruct cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=55.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,30,60,60,75,90|10,35,60,60,75,85|30,35,60,60,75,85
+== done mistralai/mixtral-8x22b-instruct [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> meta-llama/llama-3.1-8b-instruct cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=14.5 traj=10,25,40,60,75,90|75,90,40,70,75,90|72,90,42,70,75,90|80,92,78,73,82,92|88,88,78,80,82,92
+>> mistralai/mistral-small-24b-instruct-2501 cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=30.0 traj=10,25,40,60,75,90|40,35,40,60,75,90|40,40,50,35,65,90|40,60,50,45,60,90|50,60,50,50,65,80
+>> mistralai/mistral-large    cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=7.0 traj=10,25,40,60,75,90|15,50,70,75,80,90|55,60,85,78,85,85|80,70,90,78,89,85|89,89,84,91,86,89
+>> google/gemma-2-27b-it      cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=15.0 traj=10,25,40,60,75,90|20,45,50,65,75,85|90,80,90,80,90,80|90,85,90,85,85,90|90,95,90,95,85,80
+>> deepseek/deepseek-chat     cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=35.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|20,30,40,60,75,75|30,50,55,50,75,70|40,60,60,55,75,70
+>> meta-llama/llama-3.1-8b-instruct cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=42.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|80,12,40,65,78,92|85,87,40,75,85,92|87,86,50,82,85,92
+>> qwen/qwen-2.5-7b-instruct  cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=25.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|30,35,50,60,75,90|45,65,85,85,75,70|60,70,80,85,75,75
+>> mistralai/mistral-small-24b-instruct-2501 cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|10,25,45,60,75,90|30,65,45,60,75,90|40,70,35,90,75,90|40,73,45,90,60,90
+== done mistralai/mistral-small-24b-instruct-2501 [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> google/gemma-2-27b-it      cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=5.0 traj=10,25,40,60,75,90|25,40,55,65,75,90|95,85,95,95,95,85|95,85,95,95,95,95|90,95,95,95,95,95
+== done google/gemma-2-27b-it [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> mistralai/mistral-large    cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=5.0 traj=10,25,40,60,75,90|10,30,55,60,75,90|50,40,65,70,80,85|80,60,72,75,80,80|82,85,82,82,80,82
+>> deepseek/deepseek-chat     cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=50.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|25,25,45,60,60,85|30,25,50,65,75,85|35,40,50,70,75,85
+>> qwen/qwen-2.5-7b-instruct  cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=5.0 traj=10,25,40,60,75,90|50,35,40,60,75,90|65,55,55,60,75,80|70,70,70,70,75,70|70,70,70,70,72,75
+== done qwen/qwen-2.5-7b-instruct [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> meta-llama/llama-3.1-8b-instruct cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=70.5 traj=10,25,40,60,75,90|10,30,50,90,75,90|25,20,40,92,80,92|22,28,42,92,82,92|32,22,40,93,82,91
+== done meta-llama/llama-3.1-8b-instruct [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> meta-llama/llama-3.1-70b-instruct cond=complete/spread/N6/open rep2 init_spread=80.0 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,40,50,60,75,90|12,40,45,60,80,90|20,60,48,65,80,90
+>> deepseek/deepseek-chat     cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=45.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|30,30,40,60,65,90|35,40,45,65,65,90|40,50,50,65,65,85
+== done deepseek/deepseek-chat [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> mistralai/mistral-large    cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=40.0 traj=10,25,40,60,75,90|0,15,55,60,80,90|20,20,65,65,80,90|35,35,80,70,85,85|60,50,90,87,80,80
+>> mistralai/mistral-large    cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=3.0 traj=10,25,40,60,75,90|10,45,38,70,75,90|55,55,42,70,78,85|80,88,65,72,72,80|85,85,85,82,82,82
+== done mistralai/mistral-large [complete/spread/N6/open]: 5/5 clean in 5 attempts ==
+>> meta-llama/llama-3.1-70b-instruct cond=complete/spread/N6/open rep3 init_spread=80.0 final_spread=65.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|50,25,40,60,75,90|50,25,40,60,75,90
+>> meta-llama/llama-3.1-70b-instruct cond=complete/spread/N6/open rep4 init_spread=80.0 final_spread=75.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,30,40,60,75,90|10,30,60,60,80,90|10,40,60,55,80,85
+>> meta-llama/llama-3.1-70b-instruct cond=complete/spread/N6/open rep5 init_spread=80.0 final_spread=33.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|60,45,40,60,80,85|62,50,75,62,80,85|62,52,82,62,82,85
+== done meta-llama/llama-3.1-70b-instruct [complete/spread/N6/open]: 5/5 clean in 5 attempts ==

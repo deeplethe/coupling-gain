@@ -1,0 +1,60 @@
+== freetext gamma == deepseek/deepseek-v4-pro reps=6
+== freetext gamma == anthropic/claude-opus-4.8 reps=6
+== freetext gamma == openai/gpt-5.5 reps=6
+== freetext gamma == google/gemini-3.5-flash reps=6
+== freetext gamma == qwen/qwen3.7-max reps=6
+  [judge] deepseek/deepseek-v4-pro neighbour#0 conveyed ~ 10.0
+  [judge] qwen/qwen3.7-max neighbour#0 conveyed ~ 8.3
+  [judge] openai/gpt-5.5 neighbour#0 conveyed ~ 10.0
+  [judge] google/gemini-3.5-flash neighbour#0 conveyed ~ 10.0
+  [judge] anthropic/claude-opus-4.8 neighbour#0 conveyed ~ 10.0
+  [judge] qwen/qwen3.7-max neighbour#1 conveyed ~ 15.0
+  [judge] deepseek/deepseek-v4-pro neighbour#1 conveyed ~ 15.0
+  [judge] google/gemini-3.5-flash neighbour#1 conveyed ~ 15.0
+  [judge] openai/gpt-5.5 neighbour#1 conveyed ~ 15.0
+  [judge] anthropic/claude-opus-4.8 neighbour#1 conveyed ~ 15.0
+  [judge] qwen/qwen3.7-max neighbour#2 conveyed ~ 50.0
+  [judge] deepseek/deepseek-v4-pro neighbour#2 conveyed ~ 50.0
+  [judge] google/gemini-3.5-flash neighbour#2 conveyed ~ 50.0
+  [judge] openai/gpt-5.5 neighbour#2 conveyed ~ 50.0
+  [judge] anthropic/claude-opus-4.8 neighbour#2 conveyed ~ 50.0
+  [judge] qwen/qwen3.7-max neighbour#3 conveyed ~ 70.0
+  [judge] deepseek/deepseek-v4-pro neighbour#3 conveyed ~ 70.0
+  [judge] google/gemini-3.5-flash neighbour#3 conveyed ~ 69.3
+  [judge] openai/gpt-5.5 neighbour#3 conveyed ~ 70.0
+  [judge] anthropic/claude-opus-4.8 neighbour#3 conveyed ~ 69.0
+  [judge] google/gemini-3.5-flash neighbour#4 conveyed ~ 90.7
+  [judge] deepseek/deepseek-v4-pro neighbour#4 conveyed ~ 90.0
+  [judge] qwen/qwen3.7-max neighbour#4 conveyed ~ 88.3
+  [judge] openai/gpt-5.5 neighbour#4 conveyed ~ 90.7
+  [judge] anthropic/claude-opus-4.8 neighbour#4 conveyed ~ 90.0
+  anthropic/claude-opus-4.8  nb#0 (v~10) n=6
+  openai/gpt-5.5             nb#0 (v~10) n=6
+  google/gemini-3.5-flash    nb#0 (v~10) n=5
+  anthropic/claude-opus-4.8  nb#1 (v~15) n=12
+  openai/gpt-5.5             nb#1 (v~15) n=12
+  anthropic/claude-opus-4.8  nb#2 (v~50) n=18
+  deepseek/deepseek-v4-pro   nb#0 (v~10) n=6
+  google/gemini-3.5-flash    nb#1 (v~15) n=11
+  openai/gpt-5.5             nb#2 (v~50) n=18
+  anthropic/claude-opus-4.8  nb#3 (v~69) n=24
+  google/gemini-3.5-flash    nb#2 (v~50) n=17
+  openai/gpt-5.5             nb#3 (v~70) n=24
+  deepseek/deepseek-v4-pro   nb#1 (v~15) n=12
+  anthropic/claude-opus-4.8  nb#4 (v~90) n=30
+>> anthropic/claude-opus-4.8  gamma_freetext = 0.151  (R2=0.92, n=30)
+  openai/gpt-5.5             nb#4 (v~91) n=30
+>> openai/gpt-5.5             gamma_freetext = 0.351  (R2=0.96, n=30)
+  google/gemini-3.5-flash    nb#3 (v~69) n=23
+  deepseek/deepseek-v4-pro   nb#2 (v~50) n=18
+  google/gemini-3.5-flash    nb#4 (v~91) n=29
+>> google/gemini-3.5-flash    gamma_freetext = 0.140  (R2=0.80, n=29)
+  deepseek/deepseek-v4-pro   nb#3 (v~70) n=24
+  qwen/qwen3.7-max           nb#0 (v~8) n=6
+  deepseek/deepseek-v4-pro   nb#4 (v~90) n=30
+>> deepseek/deepseek-v4-pro   gamma_freetext = 0.272  (R2=0.80, n=30)
+  qwen/qwen3.7-max           nb#1 (v~15) n=12
+  qwen/qwen3.7-max           nb#2 (v~50) n=18
+  qwen/qwen3.7-max           nb#3 (v~70) n=24
+  qwen/qwen3.7-max           nb#4 (v~88) n=30
+>> qwen/qwen3.7-max           gamma_freetext = 0.199  (R2=0.82, n=30)

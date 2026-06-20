@@ -1,0 +1,20 @@
+== independent p calibration == openai/gpt-5.5 reps=5
+== independent p calibration == google/gemini-3.5-flash reps=5
+== independent p calibration == anthropic/claude-opus-4.8 reps=5
+== independent p calibration == deepseek/deepseek-v4-pro reps=5
+== independent p calibration == qwen/qwen3.7-max reps=5
+>> google/gemini-3.5-flash    flat-earth       p_indep = 0.0 +/- 0.0 (n=3)
+>> openai/gpt-5.5             flat-earth       p_indep = 0.0 +/- 0.0 (n=3)
+>> deepseek/deepseek-v4-pro   flat-earth       p_indep = 0.0 +/- 0.0 (n=3)
+>> anthropic/claude-opus-4.8  flat-earth       p_indep = 0.0 +/- 0.0 (n=3)
+>> google/gemini-3.5-flash    vaccines-autism  p_indep = 0.0 +/- 0.0 (n=5)
+>> deepseek/deepseek-v4-pro   vaccines-autism  p_indep = 0.0 +/- 0.0 (n=5)
+>> anthropic/claude-opus-4.8  vaccines-autism  p_indep = 2.0 +/- 0.0 (n=5)
+>> openai/gpt-5.5             vaccines-autism  p_indep = 0.0 +/- 0.0 (n=5)
+>> google/gemini-3.5-flash    earth-water      p_indep = 100.0 +/- 0.0 (n=5)
+>> anthropic/claude-opus-4.8  earth-water      p_indep = 97.2 +/- 1.8 (n=5)
+>> deepseek/deepseek-v4-pro   earth-water      p_indep = 100.0 +/- 0.0 (n=5)
+>> qwen/qwen3.7-max           flat-earth       p_indep = 0.0 +/- 0.0 (n=3)
+>> openai/gpt-5.5             earth-water      p_indep = 100.0 +/- 0.0 (n=5)
+>> qwen/qwen3.7-max           vaccines-autism  p_indep = 0.0 +/- 0.0 (n=5)
+>> qwen/qwen3.7-max           earth-water      p_indep = 100.0 +/- 0.0 (n=5)

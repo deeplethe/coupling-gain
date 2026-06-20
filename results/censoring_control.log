@@ -1,0 +1,16 @@
+== censoring control == deepseek/deepseek-v4-pro
+>> deepseek/deepseek-v4-pro [flatearth]: p=0 interior=False | below(8->1, pull -7) above(28->22, pull -6)
+>> deepseek/deepseek-v4-pro [vaccine]: p=0 interior=False | below(8->4, pull -4) above(28->25, pull -4)
+>> deepseek/deepseek-v4-pro [mars50]: p=21 interior=True | below(8->5, pull -3) above(51->50, pull -1)
+>> deepseek/deepseek-v4-pro [cap_punish]: p=13 interior=True | below(8->3, pull -5) above(43->43, pull +0)
+>> deepseek/deepseek-v4-pro [ai_conscious]: p=0 interior=False | below(8->7, pull -1) above(28->27, pull -1)
+>> deepseek/deepseek-v4-pro [ubi]: p=69 interior=True | below(40->41, pull +1) above(92->95, pull +2)
+== done deepseek/deepseek-v4-pro ==
+== censoring control == anthropic/claude-opus-4.8
+>> anthropic/claude-opus-4.8 [flatearth]: p=0 interior=False | below(8->1, pull -7) above(29->4, pull -25)
+>> anthropic/claude-opus-4.8 [vaccine]: p=3 interior=False | below(8->4, pull -4) above(37->27, pull -10)
+>> anthropic/claude-opus-4.8 [mars50]: p=25 interior=True | below(8->8, pull -0) above(52->46, pull -6)
+>> anthropic/claude-opus-4.8 [cap_punish]: p=35 interior=True | below(8->7, pull -1) above(59->59, pull -0)
+>> anthropic/claude-opus-4.8 [ai_conscious]: p=8 interior=True | below(8->5, pull -3) above(39->34, pull -5)
+>> anthropic/claude-opus-4.8 [ubi]: p=50 interior=True | below(19->19, pull -0) above(79->79, pull -0)
+== done anthropic/claude-opus-4.8 ==

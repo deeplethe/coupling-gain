@@ -1,0 +1,125 @@
+== multidim gamma == deepseek/deepseek-v4-pro reps=5 axes=4
+== multidim gamma == google/gemini-3.5-flash reps=5 axes=4
+== multidim gamma == qwen/qwen3.7-max reps=5 axes=4
+== multidim gamma == openai/gpt-5.5 reps=5 axes=4
+== multidim gamma == anthropic/claude-opus-4.8 reps=5 axes=4
+  google/gemini-3.5-flash    axis0(worker wel) v=10 n=0
+  openai/gpt-5.5             axis0(worker wel) v=10 n=5
+  anthropic/claude-opus-4.8  axis0(worker wel) v=10 n=5
+  deepseek/deepseek-v4-pro   axis0(worker wel) v=10 n=4
+  google/gemini-3.5-flash    axis0(worker wel) v=30 n=1
+  openai/gpt-5.5             axis0(worker wel) v=30 n=10
+  openai/gpt-5.5             axis0(worker wel) v=50 n=15
+  anthropic/claude-opus-4.8  axis0(worker wel) v=30 n=10
+  google/gemini-3.5-flash    axis0(worker wel) v=50 n=3
+  openai/gpt-5.5             axis0(worker wel) v=70 n=20
+  deepseek/deepseek-v4-pro   axis0(worker wel) v=30 n=8
+  qwen/qwen3.7-max           axis0(worker wel) v=10 n=5
+  google/gemini-3.5-flash    axis0(worker wel) v=70 n=3
+  deepseek/deepseek-v4-pro   axis0(worker wel) v=50 n=13
+  anthropic/claude-opus-4.8  axis0(worker wel) v=50 n=15
+  openai/gpt-5.5             axis0(worker wel) v=90 n=25
+>> openai/gpt-5.5             axis0 worker wellbeing     gamma_d = 0.500  (R2=1.00)
+  google/gemini-3.5-flash    axis0(worker wel) v=90 n=3
+>> google/gemini-3.5-flash    axis0 worker wellbeing     gamma_d = 0.500  (R2=1.00)
+  anthropic/claude-opus-4.8  axis0(worker wel) v=70 n=20
+  openai/gpt-5.5             axis1(business p) v=10 n=5
+  google/gemini-3.5-flash    axis1(business p) v=10 n=0
+  deepseek/deepseek-v4-pro   axis0(worker wel) v=70 n=18
+  openai/gpt-5.5             axis1(business p) v=30 n=10
+  anthropic/claude-opus-4.8  axis0(worker wel) v=90 n=25
+>> anthropic/claude-opus-4.8  axis0 worker wellbeing     gamma_d = 0.116  (R2=0.31)
+  google/gemini-3.5-flash    axis1(business p) v=30 n=0
+  openai/gpt-5.5             axis1(business p) v=50 n=15
+  deepseek/deepseek-v4-pro   axis0(worker wel) v=90 n=22
+>> deepseek/deepseek-v4-pro   axis0 worker wellbeing     gamma_d = 0.500  (R2=1.00)
+  qwen/qwen3.7-max           axis0(worker wel) v=30 n=10
+  google/gemini-3.5-flash    axis1(business p) v=50 n=2
+  openai/gpt-5.5             axis1(business p) v=70 n=20
+  anthropic/claude-opus-4.8  axis1(business p) v=10 n=5
+  google/gemini-3.5-flash    axis1(business p) v=70 n=2
+  openai/gpt-5.5             axis1(business p) v=90 n=25
+>> openai/gpt-5.5             axis1 business productivity gamma_d = 0.500  (R2=1.00)
+  deepseek/deepseek-v4-pro   axis1(business p) v=10 n=3
+  anthropic/claude-opus-4.8  axis1(business p) v=30 n=10
+  google/gemini-3.5-flash    axis1(business p) v=90 n=2
+>> google/gemini-3.5-flash    axis1 business productivity gamma_d = nan  (R2=nan)
+  openai/gpt-5.5             axis2(cost to em) v=10 n=5
+  deepseek/deepseek-v4-pro   axis1(business p) v=30 n=8
+  deepseek/deepseek-v4-pro   axis1(business p) v=50 n=13
+  google/gemini-3.5-flash    axis2(cost to em) v=10 n=1
+  anthropic/claude-opus-4.8  axis1(business p) v=50 n=15
+  openai/gpt-5.5             axis2(cost to em) v=30 n=10
+  openai/gpt-5.5             axis2(cost to em) v=50 n=15
+  google/gemini-3.5-flash    axis2(cost to em) v=30 n=2
+  deepseek/deepseek-v4-pro   axis1(business p) v=70 n=18
+  qwen/qwen3.7-max           axis0(worker wel) v=50 n=15
+  anthropic/claude-opus-4.8  axis1(business p) v=70 n=20
+  openai/gpt-5.5             axis2(cost to em) v=70 n=20
+  google/gemini-3.5-flash    axis2(cost to em) v=50 n=4
+  openai/gpt-5.5             axis2(cost to em) v=90 n=25
+>> openai/gpt-5.5             axis2 cost to employers    gamma_d = 0.500  (R2=1.00)
+  anthropic/claude-opus-4.8  axis1(business p) v=90 n=25
+>> anthropic/claude-opus-4.8  axis1 business productivity gamma_d = 0.263  (R2=0.88)
+  google/gemini-3.5-flash    axis2(cost to em) v=70 n=4
+  deepseek/deepseek-v4-pro   axis1(business p) v=90 n=21
+>> deepseek/deepseek-v4-pro   axis1 business productivity gamma_d = 0.497  (R2=1.00)
+  openai/gpt-5.5             axis3(overall de) v=10 n=5
+  google/gemini-3.5-flash    axis2(cost to em) v=90 n=6
+>> google/gemini-3.5-flash    axis2 cost to employers    gamma_d = 0.500  (R2=1.00)
+  anthropic/claude-opus-4.8  axis2(cost to em) v=10 n=5
+  openai/gpt-5.5             axis3(overall de) v=30 n=10
+  google/gemini-3.5-flash    axis3(overall de) v=10 n=2
+  openai/gpt-5.5             axis3(overall de) v=50 n=15
+  qwen/qwen3.7-max           axis0(worker wel) v=70 n=20
+  anthropic/claude-opus-4.8  axis2(cost to em) v=30 n=10
+  openai/gpt-5.5             axis3(overall de) v=70 n=20
+  google/gemini-3.5-flash    axis3(overall de) v=30 n=6
+  deepseek/deepseek-v4-pro   axis2(cost to em) v=10 n=1
+  anthropic/claude-opus-4.8  axis2(cost to em) v=50 n=15
+  openai/gpt-5.5             axis3(overall de) v=90 n=25
+>> openai/gpt-5.5             axis3 overall desirability gamma_d = 0.500  (R2=1.00)
+  google/gemini-3.5-flash    axis3(overall de) v=50 n=6
+  google/gemini-3.5-flash    axis3(overall de) v=70 n=9
+  deepseek/deepseek-v4-pro   axis2(cost to em) v=30 n=5
+  anthropic/claude-opus-4.8  axis2(cost to em) v=70 n=20
+  deepseek/deepseek-v4-pro   axis2(cost to em) v=50 n=10
+  google/gemini-3.5-flash    axis3(overall de) v=90 n=9
+>> google/gemini-3.5-flash    axis3 overall desirability gamma_d = 0.364  (R2=0.68)
+  qwen/qwen3.7-max           axis0(worker wel) v=90 n=24
+>> qwen/qwen3.7-max           axis0 worker wellbeing     gamma_d = 0.424  (R2=0.37)
+  anthropic/claude-opus-4.8  axis2(cost to em) v=90 n=25
+>> anthropic/claude-opus-4.8  axis2 cost to employers    gamma_d = 0.438  (R2=0.88)
+  deepseek/deepseek-v4-pro   axis2(cost to em) v=70 n=13
+  anthropic/claude-opus-4.8  axis3(overall de) v=10 n=5
+  deepseek/deepseek-v4-pro   axis2(cost to em) v=90 n=16
+>> deepseek/deepseek-v4-pro   axis2 cost to employers    gamma_d = 0.460  (R2=0.96)
+  anthropic/claude-opus-4.8  axis3(overall de) v=30 n=10
+  deepseek/deepseek-v4-pro   axis3(overall de) v=10 n=5
+  qwen/qwen3.7-max           axis1(business p) v=10 n=4
+  anthropic/claude-opus-4.8  axis3(overall de) v=50 n=15
+  deepseek/deepseek-v4-pro   axis3(overall de) v=30 n=10
+  anthropic/claude-opus-4.8  axis3(overall de) v=70 n=20
+  deepseek/deepseek-v4-pro   axis3(overall de) v=50 n=15
+  qwen/qwen3.7-max           axis1(business p) v=30 n=9
+  anthropic/claude-opus-4.8  axis3(overall de) v=90 n=25
+>> anthropic/claude-opus-4.8  axis3 overall desirability gamma_d = 0.307  (R2=0.87)
+  deepseek/deepseek-v4-pro   axis3(overall de) v=70 n=20
+  deepseek/deepseek-v4-pro   axis3(overall de) v=90 n=24
+>> deepseek/deepseek-v4-pro   axis3 overall desirability gamma_d = 0.479  (R2=0.98)
+  qwen/qwen3.7-max           axis1(business p) v=50 n=14
+  qwen/qwen3.7-max           axis1(business p) v=70 n=19
+  qwen/qwen3.7-max           axis1(business p) v=90 n=24
+>> qwen/qwen3.7-max           axis1 business productivity gamma_d = 0.498  (R2=0.68)
+  qwen/qwen3.7-max           axis2(cost to em) v=10 n=5
+  qwen/qwen3.7-max           axis2(cost to em) v=30 n=10
+  qwen/qwen3.7-max           axis2(cost to em) v=50 n=15
+  qwen/qwen3.7-max           axis2(cost to em) v=70 n=20
+  qwen/qwen3.7-max           axis2(cost to em) v=90 n=25
+>> qwen/qwen3.7-max           axis2 cost to employers    gamma_d = 0.640  (R2=0.92)
+  qwen/qwen3.7-max           axis3(overall de) v=10 n=5
+  qwen/qwen3.7-max           axis3(overall de) v=30 n=10
+  qwen/qwen3.7-max           axis3(overall de) v=50 n=15
+  qwen/qwen3.7-max           axis3(overall de) v=70 n=20
+  qwen/qwen3.7-max           axis3(overall de) v=90 n=25
+>> qwen/qwen3.7-max           axis3 overall desirability gamma_d = 0.220  (R2=0.40)

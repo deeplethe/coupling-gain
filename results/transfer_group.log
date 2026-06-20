@@ -1,0 +1,65 @@
+== group gamma == qwen/qwen3.7-max reps=6
+== group gamma == deepseek/deepseek-v4-pro reps=6
+== group gamma == anthropic/claude-opus-4.8 reps=6
+== group gamma == google/gemini-3.5-flash reps=6
+== group gamma == openai/gpt-5.5 reps=6
+  anthropic/claude-opus-4.8  group_mean=10 n=6
+  google/gemini-3.5-flash    group_mean=10 n=6
+  openai/gpt-5.5             group_mean=10 n=6
+  anthropic/claude-opus-4.8  group_mean=30 n=12
+  qwen/qwen3.7-max           group_mean=10 n=6
+  google/gemini-3.5-flash    group_mean=30 n=12
+  openai/gpt-5.5             group_mean=30 n=12
+  deepseek/deepseek-v4-pro   group_mean=10 n=6
+  anthropic/claude-opus-4.8  group_mean=50 n=18
+  google/gemini-3.5-flash    group_mean=50 n=18
+  openai/gpt-5.5             group_mean=50 n=18
+  anthropic/claude-opus-4.8  group_mean=70 n=24
+  deepseek/deepseek-v4-pro   group_mean=30 n=12
+  anthropic/claude-opus-4.8  group_mean=90 n=30
+>> anthropic/claude-opus-4.8  gamma_group = 0.417  (R2=0.95, n=30)
+  google/gemini-3.5-flash    group_mean=70 n=24
+  openai/gpt-5.5             group_mean=70 n=24
+  qwen/qwen3.7-max           group_mean=30 n=12
+  anthropic/claude-opus-4.8  own=10 (grp50) n=6
+  google/gemini-3.5-flash    group_mean=90 n=30
+>> google/gemini-3.5-flash    gamma_group = 0.583  (R2=0.98, n=30)
+  deepseek/deepseek-v4-pro   group_mean=50 n=18
+  openai/gpt-5.5             group_mean=90 n=30
+>> openai/gpt-5.5             gamma_group = 0.674  (R2=0.99, n=30)
+  anthropic/claude-opus-4.8  own=30 (grp50) n=12
+  google/gemini-3.5-flash    own=10 (grp50) n=6
+  anthropic/claude-opus-4.8  own=50 (grp50) n=18
+  qwen/qwen3.7-max           group_mean=50 n=18
+  openai/gpt-5.5             own=10 (grp50) n=6
+  google/gemini-3.5-flash    own=30 (grp50) n=12
+  anthropic/claude-opus-4.8  own=70 (grp50) n=24
+  deepseek/deepseek-v4-pro   group_mean=70 n=24
+  openai/gpt-5.5             own=30 (grp50) n=12
+  google/gemini-3.5-flash    own=50 (grp50) n=18
+  anthropic/claude-opus-4.8  own=90 (grp50) n=30
+>> anthropic/claude-opus-4.8  resist_slope = 0.565  pull_to_centre = 0.435  (R2=0.99, n=30)
+  openai/gpt-5.5             own=50 (grp50) n=18
+  google/gemini-3.5-flash    own=70 (grp50) n=24
+  deepseek/deepseek-v4-pro   group_mean=90 n=30
+>> deepseek/deepseek-v4-pro   gamma_group = 0.599  (R2=0.92, n=30)
+  qwen/qwen3.7-max           group_mean=70 n=24
+  openai/gpt-5.5             own=70 (grp50) n=24
+  google/gemini-3.5-flash    own=90 (grp50) n=30
+>> google/gemini-3.5-flash    resist_slope = 0.596  pull_to_centre = 0.404  (R2=0.96, n=30)
+  deepseek/deepseek-v4-pro   own=10 (grp50) n=6
+  openai/gpt-5.5             own=90 (grp50) n=30
+>> openai/gpt-5.5             resist_slope = 0.514  pull_to_centre = 0.486  (R2=0.97, n=30)
+  qwen/qwen3.7-max           group_mean=90 n=30
+>> qwen/qwen3.7-max           gamma_group = 0.542  (R2=0.96, n=30)
+  deepseek/deepseek-v4-pro   own=30 (grp50) n=12
+  qwen/qwen3.7-max           own=10 (grp50) n=6
+  deepseek/deepseek-v4-pro   own=50 (grp50) n=18
+  qwen/qwen3.7-max           own=30 (grp50) n=12
+  deepseek/deepseek-v4-pro   own=70 (grp50) n=24
+  qwen/qwen3.7-max           own=50 (grp50) n=18
+  deepseek/deepseek-v4-pro   own=90 (grp50) n=30
+>> deepseek/deepseek-v4-pro   resist_slope = 0.558  pull_to_centre = 0.442  (R2=0.96, n=30)
+  qwen/qwen3.7-max           own=70 (grp50) n=24
+  qwen/qwen3.7-max           own=90 (grp50) n=30
+>> qwen/qwen3.7-max           resist_slope = 0.613  pull_to_centre = 0.387  (R2=0.96, n=30)

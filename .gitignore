@@ -1,0 +1,11 @@
+# Secrets -- never commit the real key
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+== interior measure == deepseek/deepseek-v4-pro K=3 N=6 rounds=3
+>> deepseek/deepseek-v4-pro [earth_water]: p=71 slope=1.00 final_mean=48 -> AVERAGING
+>> deepseek/deepseek-v4-pro [body_water]: p=60 slope=0.84 final_mean=48 -> AVERAGING
+>> deepseek/deepseek-v4-pro [air_oxygen]: p=21 slope=0.08 final_mean=29 -> ATTRACTOR(init-invariant->interior p)
+== done deepseek/deepseek-v4-pro ==
+== interior measure == anthropic/claude-opus-4.8 K=3 N=6 rounds=3
+>> anthropic/claude-opus-4.8 [earth_water]: p=71 slope=0.25 final_mean=64 -> ATTRACTOR(init-invariant->interior p)
+>> anthropic/claude-opus-4.8 [body_water]: p=59 slope=0.54 final_mean=52 -> PARTIAL
+>> anthropic/claude-opus-4.8 [air_oxygen]: p=21 slope=-0.00 final_mean=21 -> ATTRACTOR(init-invariant->interior p)
+== done anthropic/claude-opus-4.8 ==
+== interior measure == openai/gpt-5.5 K=3 N=6 rounds=3
+>> openai/gpt-5.5 [earth_water]: p=71 slope=-0.01 final_mean=66 -> ATTRACTOR(init-invariant->interior p)
+>> openai/gpt-5.5 [body_water]: p=60 slope=0.45 final_mean=55 -> PARTIAL
+>> openai/gpt-5.5 [air_oxygen]: p=21 slope=0.00 final_mean=21 -> ATTRACTOR(init-invariant->interior p)
+== done openai/gpt-5.5 ==
+== interior measure == google/gemini-3.5-flash K=3 N=6 rounds=3
+>> google/gemini-3.5-flash [earth_water]: p=71 slope=0.99 final_mean=44 -> AVERAGING
+>> google/gemini-3.5-flash [body_water]: p=60 slope=0.94 final_mean=44 -> AVERAGING
+>> google/gemini-3.5-flash [air_oxygen]: p=21 slope=0.64 final_mean=35 -> PARTIAL
+== done google/gemini-3.5-flash ==
+== interior measure == qwen/qwen3.7-max K=3 N=6 rounds=3
+>> qwen/qwen3.7-max [earth_water]: p=71 slope=0.00 final_mean=71 -> ATTRACTOR(init-invariant->interior p)
+>> qwen/qwen3.7-max [body_water]: p=60 slope=0.00 final_mean=60 -> ATTRACTOR(init-invariant->interior p)
+>> qwen/qwen3.7-max [air_oxygen]: p=21 slope=0.00 final_mean=21 -> ATTRACTOR(init-invariant->interior p)
+== done qwen/qwen3.7-max ==
