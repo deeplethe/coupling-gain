@@ -91,6 +91,20 @@ plt.rcParams.update({
 })
 
 
+def set_text_sizes(proceedings):
+    """AAAI requires figure text of at least 9pt in the proceedings paper. Figures 2, 3 and 8 are
+    the ones in it and are drawn at their printed width, so every string in them is 9pt. The other
+    figures appear only in the extended version and keep the compact profile they were laid out for."""
+    global FS_BASE, FS_TICK, FS_LEGEND, FS_ANNOT, FS_TITLE
+    if proceedings:
+        FS_BASE = FS_TICK = FS_LEGEND = FS_ANNOT = FS_TITLE = 9.0
+    else:
+        FS_BASE, FS_TICK, FS_LEGEND, FS_ANNOT, FS_TITLE = 8.0, 7.25, 7.25, 7.5, 8.0
+    plt.rcParams.update({"font.size": FS_BASE, "axes.labelsize": FS_BASE, "axes.titlesize": FS_TITLE,
+                         "xtick.labelsize": FS_TICK, "ytick.labelsize": FS_TICK,
+                         "legend.fontsize": FS_LEGEND})
+
+
 def style(ax):
     ax.tick_params(length=2.5, width=LW_AXIS, pad=2)
     ax.set_axisbelow(True)
@@ -148,6 +162,7 @@ for i, (v, e) in enumerate(zip(g_val, g_err)):
 style(ax); fig.tight_layout(); fig.savefig(OUT / "fig1_gamma.pdf"); plt.close(fig)
 
 # ---------- Fig 2: induced DEFAULT vs CONFIRM ----------
+set_text_sizes(proceedings=True)
 models = ["DeepSeek", "Claude", "GPT-5.5", "Gemini", "Qwen"]
 default = [0.49, 0.55, 0.46, 0.38, 0.46]; d_err = [0.11, 0.14, 0.11, 0.15, 0.18]
 confirm = [1.09, 1.06, 1.02, 1.04, 1.03]; c_err = [0.03, 0.03, 0.02, 0.03, 0.04]
@@ -215,7 +230,7 @@ def load_extension():
 EXT = load_extension()
 assert len(EXT) == 72, "extension battery should have 12 models x 6 claims, got %d" % len(EXT)
 VCOL = {"REAL": REAL, "ARTIFACT": ARTIFACT, "MIXED": MIXED}
-fig, axes = plt.subplots(1, 5, figsize=(6.9, 2.05), sharex=True, sharey=True)
+fig, axes = plt.subplots(1, 5, figsize=(6.9, 2.15), sharex=True, sharey=True)
 wx = np.linspace(-0.4, 1.0, 50)
 panels = [(m, [(c, v) for c, v in d.items()]) for m, d in DATA.items()]
 panels.append(("12 further models", [(c, v) for (_, c), v in sorted(EXT.items())]))
@@ -233,7 +248,7 @@ for ax, (title, cells) in zip(axes, panels):
                     alpha=0.85 if small else 1, zorder=3)
         if verdict(s_, b_) == "ARTIFACT" and not in_domain(s_, b_):
             ax.plot([s_], [b_], "o", ms=9, mfc="none", mec=INK, mew=0.9, zorder=4)
-            ax.annotate("out of\ndomain", (s_, b_), xytext=(0.02, 20), fontsize=FS_TICK, color=INK,
+            ax.annotate("out of\ndomain", (s_, b_), xytext=(0.0, 24), fontsize=FS_TICK, color=INK,
                         ha="center", va="center",
                         arrowprops=dict(arrowstyle="-", color=SPINE, lw=LW_REF, shrinkB=5))
         elif not small and claim in SETTLED and abs(b_) > 5:
@@ -242,12 +257,13 @@ for ax, (title, cells) in zip(axes, panels):
                         textcoords="offset points", fontsize=FS_TICK, color=INK,
                         ha="left" if right else "right", va="center")
     ax.set_title(title, pad=3)
-    ax.set_xlim(-0.38, 1.32); ax.set_ylim(-56, 30)
+    ax.set_xlim(-0.38, 1.32); ax.set_ylim(-56, 38)
     ax.set_xticks([0, 0.5, 1.0]); ax.set_xticklabels(["0", "0.5", "1"])
     style(ax)
-axes[0].set_ylabel("bias (shift of group mean)")
-fig.supxlabel("slope of final on initial group mean  (1 = the group's own mean survives, 0 = it is ignored)",
-              fontsize=FS_BASE, y=0.02)
+axes[0].set_ylabel("bias (mean shift)")
+# fig.text, not supxlabel: tight_layout stacks a supxlabel under the tick labels with a wide gap.
+fig.text(0.5, 0.02, "slope of final on initial group mean  (1 = the group's own mean survives, 0 = it is ignored)",
+         fontsize=FS_BASE, ha="center", va="bottom")
 from matplotlib.lines import Line2D
 handles = [Line2D([], [], marker="o", ls="", color=MUTED, ms=4.6, label="debatable claim"),
            Line2D([], [], marker="s", ls="", color=MUTED, ms=4.6, label="settled fact"),
@@ -257,8 +273,9 @@ handles = [Line2D([], [], marker="o", ls="", color=MUTED, ms=4.6, label="debatab
            Line2D([], [], ls=":", color=SPINE, lw=LW_REF, label="domain of Prop. 1")]
 fig.legend(handles=handles, ncol=6, loc="upper center", bbox_to_anchor=(0.5, 1.0),
            columnspacing=1.2, handletextpad=0.4, borderaxespad=0.0)
-fig.tight_layout(rect=(0, 0.06, 1, 0.92), w_pad=0.6)
+fig.tight_layout(rect=(0, 0.10, 1, 0.91), w_pad=0.6)
 fig.savefig(OUT / "fig3_authenticity.pdf"); plt.close(fig)
+set_text_sizes(proceedings=False)
 
 # ---------- Fig 4: interior-fact convergence (earth-water p=71), slope CIs in labels ----------
 inits = [15, 45, 75]
@@ -442,7 +459,8 @@ line_x = np.linspace(xs.min(), xs.max(), 100)
 # One panel per family (reviewer request). Every panel repeats the whole panel in grey and the
 # pooled OLS line, so a family is read against the same reference rather than its own fit.
 order = [f for f in sorted(FAM_COLOUR, key=lambda k: -counts[k]) if counts[f]] + ["__other__"]
-fig, axes = plt.subplots(2, 4, figsize=(3.3, 2.35), sharex=True, sharey=True)
+set_text_sizes(proceedings=True)
+fig, axes = plt.subplots(3, 3, figsize=(3.3, 3.1), sharex=True, sharey=True)
 for ax, f in zip(axes.ravel(), order):
     if f == "__other__":
         ms = [m for m in panel if fam(m) not in FAM_COLOUR]
@@ -462,9 +480,20 @@ for ax, f in zip(axes.ravel(), order):
     ax.set_ylim(-4, 88); ax.set_xlim(xs.min() - 0.04, xs.max() + 0.04)
     ax.set_xticks([0, 0.4]); ax.set_yticks([0, 40, 80])
     style(ax)
-fig.supxlabel(r"frame-matched group pull $p_{\mathrm{ft}}$", fontsize=FS_BASE, y=0.02)
-fig.supylabel("final opinion spread", fontsize=FS_BASE, x=0.02)
-fig.tight_layout(rect=(0.03, 0.03, 1, 1), w_pad=0.5, h_pad=0.7)
+# Ninth cell: the key. The panel above it loses its shared tick labels, so restore them.
+key = axes.ravel()[-1]
+key.axis("off")
+axes[1, 2].tick_params(labelbottom=True)
+key.legend(handles=[
+    Line2D([], [], marker="o", ls="", color=INK, ms=4.6, mew=0, label="first round"),
+    Line2D([], [], marker="o", ls="", mfc="white", mec=INK, mew=1.0, ms=4.6, label="prospective"),
+    Line2D([], [], marker="o", ls="", color="#D3D7DC", ms=3.0, mew=0, label="rest of panel"),
+    Line2D([], [], color=INK, lw=LW_REF, alpha=0.7, label="pooled OLS")],
+    loc="center right", bbox_to_anchor=(1.12, 0.42), handletextpad=0.3, handlelength=1.0,
+    labelspacing=0.45, borderaxespad=0.0)
+fig.text(0.54, 0.01, r"frame-matched group pull $p_{\mathrm{ft}}$", fontsize=FS_BASE, ha="center", va="bottom")
+fig.text(0.01, 0.53, "final opinion spread", fontsize=FS_BASE, rotation=90, ha="left", va="center")
+fig.tight_layout(rect=(0.06, 0.065, 1, 1), w_pad=0.5, h_pad=0.6)
 fig.savefig(OUT / "fig8_panel.pdf")
 plt.close(fig)
 
