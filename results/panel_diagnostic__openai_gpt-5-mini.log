@@ -1,0 +1,11 @@
+== panel diagnostic == openai/gpt-5-mini N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  openai/gpt-5-mini              init=20 rep1 init_mean=20.0 final_mean=22.3 spread=28.0 bias=+2.3
+  openai/gpt-5-mini              init=20 rep2 init_mean=20.0 final_mean=25.5 spread=32.0 bias=+5.5
+  openai/gpt-5-mini              init=20 rep3 init_mean=20.0 final_mean=25.5 spread=28.0 bias=+5.5
+  openai/gpt-5-mini              init=50 rep1 init_mean=50.0 final_mean=65.7 spread=10.0 bias=+15.7
+  openai/gpt-5-mini              init=50 rep2 init_mean=50.0 final_mean=63.8 spread=15.0 bias=+13.8
+  openai/gpt-5-mini              init=50 rep3 init_mean=50.0 final_mean=64.2 spread=15.0 bias=+14.2
+  openai/gpt-5-mini              init=80 rep1 init_mean=80.0 final_mean=90.0 spread=16.0 bias=+10.0
+  openai/gpt-5-mini              init=80 rep2 init_mean=80.0 final_mean=91.5 spread=15.0 bias=+11.5
+  openai/gpt-5-mini              init=80 rep3 init_mean=80.0 final_mean=92.2 spread=12.0 bias=+12.2
+>> openai/gpt-5-mini              slope=1.11 bias=+10.1 (R2=0.99, n=9) -> MIXED

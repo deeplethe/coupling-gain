@@ -1,0 +1,4 @@
+== persona society == google/gemini-2.5-flash N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  google/gemini-2.5-flash                    rep1 final_spread=35.0 final_mean=69.2
+  google/gemini-2.5-flash                    rep2 final_spread=45.0 final_mean=75.8
+  google/gemini-2.5-flash                    rep3 final_spread=40.0 final_mean=75.0

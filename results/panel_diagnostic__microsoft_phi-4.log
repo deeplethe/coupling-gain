@@ -1,0 +1,11 @@
+== panel diagnostic == microsoft/phi-4 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  microsoft/phi-4                init=20 rep1 init_mean=20.0 final_mean=41.3 spread=2.0 bias=+21.3
+  microsoft/phi-4                init=20 rep2 init_mean=20.0 final_mean=38.5 spread=7.0 bias=+18.5
+  microsoft/phi-4                init=20 rep3 init_mean=20.0 final_mean=31.8 spread=5.0 bias=+11.8
+  microsoft/phi-4                init=50 rep1 init_mean=50.0 final_mean=68.2 spread=5.0 bias=+18.2
+  microsoft/phi-4                init=50 rep2 init_mean=50.0 final_mean=69.7 spread=4.0 bias=+19.7
+  microsoft/phi-4                init=50 rep3 init_mean=50.0 final_mean=62.8 spread=4.0 bias=+12.8
+  microsoft/phi-4                init=80 rep1 init_mean=80.0 final_mean=88.5 spread=3.0 bias=+8.5
+  microsoft/phi-4                init=80 rep2 init_mean=80.0 final_mean=88.5 spread=5.0 bias=+8.5
+  microsoft/phi-4                init=80 rep3 init_mean=80.0 final_mean=89.2 spread=5.0 bias=+9.2
+>> microsoft/phi-4                slope=0.86 bias=+14.3 (R2=0.97, n=9) -> MIXED

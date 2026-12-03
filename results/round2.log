@@ -1,0 +1,35 @@
+== ROUND 2, scored as pre-registered in commit 5c03c89 ==
+   (that commit holds these 18 p_ft values and predates their societies)
+
+-- PREDICTION 1+2: p_ft on the 18 NEW models alone, negative, p<0.05 one-sided --
+   R2>=0.5 (pre-registered)         n=16  r=-0.607  rho=-0.527  p1=0.0089  Fisher95=[-0.848,-0.159]
+   all 18 (both ways, as promised)  n=18  r=-0.756  rho=-0.666  p1=0.0005  Fisher95=[-0.904,-0.447]
+
+-- PREDICTION 3: the pooled panel --
+   R2>=0.5 (pre-registered)         n=45  r=-0.651  rho=-0.623  p1=0.0000  Fisher95=[-0.793,-0.441]
+   all models                       n=47  r=-0.674  rho=-0.667  p1=0.0000  Fisher95=[-0.806,-0.480]
+
+-- PREDICTION 4: >=3 new convergers, panel past 10 --
+   largest gap 11.2 (14.0 -> 25.2); next 4.3; cut at 19.6
+   R2>=0.5 (pre-registered -- THIS is the score) panel 8 converge / 37 hold (n=45);  new convergers: 1 ['hermes-3-llama-3.1-70b']
+   ungated                                    panel 10 converge / 37 hold (n=47);  new convergers: 3 ['claude-3-haiku', 'gemma-3-4b-it', 'hermes-3-llama-3.1-70b']
+   VERDICT: predicted >=3 new convergers and a panel past 10. Under the pre-registered gate
+   the new models contribute 1 and the panel holds 8. PREDICTION 4 IS NOT MET.
+
+-- PREDICTION 5: the frame contrast on models neither probe had seen --
+                                    n        r      rho        p1
+   pull_iso (society frame)        16   -0.479   -0.648    0.0505
+   pull_md  (generic frame)        15   +0.178   +0.011    0.7336
+
+   PAIRED TEST R2>=0.5 (pre-registered) n=15  Williams t(12)=-1.24  ->  NOT significant
+   PAIRED TEST ungated                  n=17  Williams t(14)=-1.28  ->  NOT significant
+   The contrast is significant in sample (t(26)=-3.71) and pooled (t(43)=-3.45); on the
+   prospective models it is a direction, not a replication. The pre-registration predicted
+   the direction and explicitly declined to predict significance on 18 models -- but the
+   paper must not, and no longer does, describe this as the contrast reproducing.
+
+-- the whole panel, every probe --
+   probe                            n        r        p1
+   p_ft                            45   -0.651    0.0000
+   pull_iso                        45   -0.558    0.0000
+   pull_md                         44   +0.144    0.8249

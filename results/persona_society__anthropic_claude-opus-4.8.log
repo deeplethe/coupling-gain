@@ -1,0 +1,4 @@
+== persona society == anthropic/claude-opus-4.8 N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  anthropic/claude-opus-4.8                  rep1 final_spread=3.0 final_mean=54.0
+  anthropic/claude-opus-4.8                  rep2 final_spread=10.0 final_mean=53.2
+  anthropic/claude-opus-4.8                  rep3 final_spread=10.0 final_mean=55.7

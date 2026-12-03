@@ -8,7 +8,8 @@ import random
 random.seed(20260620)
 
 gam = {}
-for fn in ["results/gamma_reps.log", "results/open_gamma.log", "results/open_gamma2.log"]:
+for fn in ["results/gamma_reps.log", "results/open_gamma.log", "results/open_gamma2.log",
+           "results/open_gamma3.log"]:
     try:
         for line in open(fn, encoding="utf-8", errors="replace"):
             m = re.search(r">>\s+(\S+)\s+gamma\s*=\s*(-?\d+\.\d+)", line)

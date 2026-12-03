@@ -1,0 +1,4 @@
+== persona society == openai/gpt-5.5 N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  openai/gpt-5.5                             rep1 final_spread=4.0 final_mean=67.2
+  openai/gpt-5.5                             rep2 final_spread=2.0 final_mean=72.3
+  openai/gpt-5.5                             rep3 final_spread=6.0 final_mean=72.0

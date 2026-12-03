@@ -1,0 +1,11 @@
+== panel diagnostic == google/gemini-2.5-flash N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  google/gemini-2.5-flash        init=20 rep1 init_mean=20.0 final_mean=30.7 spread=45.0 bias=+10.7
+  google/gemini-2.5-flash        init=20 rep2 init_mean=20.0 final_mean=32.8 spread=42.0 bias=+12.8
+  google/gemini-2.5-flash        init=20 rep3 init_mean=20.0 final_mean=32.5 spread=27.0 bias=+12.5
+  google/gemini-2.5-flash        init=50 rep1 init_mean=50.0 final_mean=71.0 spread=33.0 bias=+21.0
+  google/gemini-2.5-flash        init=50 rep2 init_mean=50.0 final_mean=70.8 spread=35.0 bias=+20.8
+  google/gemini-2.5-flash        init=50 rep3 init_mean=50.0 final_mean=72.2 spread=18.0 bias=+22.2
+  google/gemini-2.5-flash        init=80 rep1 init_mean=80.0 final_mean=95.0 spread=13.0 bias=+15.0
+  google/gemini-2.5-flash        init=80 rep2 init_mean=80.0 final_mean=94.7 spread=25.0 bias=+14.7
+  google/gemini-2.5-flash        init=80 rep3 init_mean=80.0 final_mean=93.3 spread=17.0 bias=+13.3
+>> google/gemini-2.5-flash        slope=1.04 bias=+15.9 (R2=0.98, n=9) -> ARTIFACT

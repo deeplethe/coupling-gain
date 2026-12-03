@@ -1,0 +1,11 @@
+== panel diagnostic == deepseek/deepseek-r1-distill-llama-70b N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  deepseek/deepseek-r1-distill-llama-70b init=20 rep1 DISCARDED (1 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=20 rep2 DISCARDED (2 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=20 rep3 DISCARDED (1 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=50 rep1 DISCARDED (3 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=50 rep2 DISCARDED (2 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=50 rep3 DISCARDED (1 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=80 rep1 DISCARDED (1 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=80 rep2 DISCARDED (1 API failures)
+  deepseek/deepseek-r1-distill-llama-70b init=80 rep3 init_mean=80.0 final_mean=85.2 spread=30.0 bias=+5.2
+>> deepseek/deepseek-r1-distill-llama-70b SKIPPED (too few complete runs)

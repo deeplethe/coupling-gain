@@ -1,0 +1,13 @@
+  meta-llama/llama-3.3-70b-instruct init=80 rep3 init_mean=80.0 final_mean=88.8 spread=22.0 bias=+8.8
+>> meta-llama/llama-3.3-70b-instruct slope=1.06 bias=+9.0 (R2=0.98, n=9) -> AVERAGING
+== panel diagnostic == meta-llama/llama-3.3-70b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-3.3-70b-instruct init=20 rep1 init_mean=20.0 final_mean=27.3 spread=50.0 bias=+7.3
+  meta-llama/llama-3.3-70b-instruct init=20 rep2 init_mean=20.0 final_mean=22.8 spread=42.0 bias=+2.8
+  meta-llama/llama-3.3-70b-instruct init=20 rep3 init_mean=20.0 final_mean=27.0 spread=42.0 bias=+7.0
+  meta-llama/llama-3.3-70b-instruct init=50 rep1 init_mean=50.0 final_mean=63.2 spread=27.0 bias=+13.2
+  meta-llama/llama-3.3-70b-instruct init=50 rep2 init_mean=50.0 final_mean=59.2 spread=30.0 bias=+9.2
+  meta-llama/llama-3.3-70b-instruct init=50 rep3 init_mean=50.0 final_mean=62.2 spread=30.0 bias=+12.2
+  meta-llama/llama-3.3-70b-instruct init=80 rep1 init_mean=80.0 final_mean=87.5 spread=25.0 bias=+7.5
+  meta-llama/llama-3.3-70b-instruct init=80 rep2 init_mean=80.0 final_mean=87.7 spread=27.0 bias=+7.7
+  meta-llama/llama-3.3-70b-instruct init=80 rep3 init_mean=80.0 final_mean=88.3 spread=20.0 bias=+8.3
+>> meta-llama/llama-3.3-70b-instruct slope=1.04 bias=+8.4 (R2=0.99, n=9) -> MIXED

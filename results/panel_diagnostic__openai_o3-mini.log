@@ -1,0 +1,18 @@
+== panel diagnostic == openai/o3-mini N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  openai/o3-mini                 init=20 rep1 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=20 rep1 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=20 rep2 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=20 rep2 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=20 rep3 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=20 rep3 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=50 rep1 init_mean=50.0 final_mean=51.7 spread=40.0 bias=+1.7
+  openai/o3-mini                 init=50 rep2 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=50 rep2 init_mean=50.0 final_mean=50.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=50 rep3 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=50 rep3 init_mean=50.0 final_mean=50.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=80 rep1 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=80 rep1 init_mean=80.0 final_mean=80.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=80 rep2 FROZEN, fails=0 -> genuine hold, kept
+  openai/o3-mini                 init=80 rep2 init_mean=80.0 final_mean=80.0 spread=40.0 bias=+0.0
+  openai/o3-mini                 init=80 rep3 init_mean=80.0 final_mean=80.8 spread=35.0 bias=+0.8
+>> openai/o3-mini                 slope=1.00 bias=+0.3 (R2=1.00, n=9) -> REAL

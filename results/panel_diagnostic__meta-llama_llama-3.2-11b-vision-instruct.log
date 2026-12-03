@@ -1,0 +1,11 @@
+== panel diagnostic == meta-llama/llama-3.2-11b-vision-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-3.2-11b-vision-instruct init=20 rep1 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=20 rep2 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=20 rep3 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=50 rep1 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=50 rep2 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=50 rep3 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=80 rep1 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=80 rep2 DISCARDED (24 API failures)
+  meta-llama/llama-3.2-11b-vision-instruct init=80 rep3 DISCARDED (24 API failures)
+>> meta-llama/llama-3.2-11b-vision-instruct SKIPPED (too few complete runs)

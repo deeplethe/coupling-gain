@@ -1,0 +1,11 @@
+== panel diagnostic == google/gemma-3-12b-it N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  google/gemma-3-12b-it          init=20 rep1 init_mean=20.0 final_mean=40.8 spread=41.0 bias=+20.8
+  google/gemma-3-12b-it          init=20 rep2 init_mean=20.0 final_mean=37.3 spread=19.0 bias=+17.3
+  google/gemma-3-12b-it          init=20 rep3 init_mean=20.0 final_mean=26.0 spread=34.0 bias=+6.0
+  google/gemma-3-12b-it          init=50 rep1 init_mean=50.0 final_mean=70.3 spread=10.0 bias=+20.3
+  google/gemma-3-12b-it          init=50 rep2 init_mean=50.0 final_mean=74.5 spread=3.0 bias=+24.5
+  google/gemma-3-12b-it          init=50 rep3 init_mean=50.0 final_mean=66.3 spread=2.0 bias=+16.3
+  google/gemma-3-12b-it          init=80 rep1 init_mean=80.0 final_mean=96.3 spread=12.0 bias=+16.3
+  google/gemma-3-12b-it          init=80 rep2 init_mean=80.0 final_mean=98.2 spread=1.0 bias=+18.2
+  google/gemma-3-12b-it          init=80 rep3 init_mean=80.0 final_mean=96.0 spread=14.0 bias=+16.0
+>> google/gemma-3-12b-it          slope=1.04 bias=+17.3 (R2=0.97, n=9) -> ARTIFACT

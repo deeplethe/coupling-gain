@@ -1,0 +1,12 @@
+  qwen/qwen3.7-max               init=20 rep2 init_mean=20.0 final_mean=20.2 spread=35.0 bias=+0.2
+== panel diagnostic == qwen/qwen3.7-max N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  qwen/qwen3.7-max               init=20 rep1 init_mean=20.0 final_mean=19.2 spread=35.0 bias=-0.8
+  qwen/qwen3.7-max               init=20 rep2 init_mean=20.0 final_mean=19.0 spread=20.0 bias=-1.0
+  qwen/qwen3.7-max               init=20 rep3 init_mean=20.0 final_mean=16.5 spread=30.0 bias=-3.5
+  qwen/qwen3.7-max               init=50 rep1 init_mean=50.0 final_mean=55.5 spread=6.0 bias=+5.5
+  qwen/qwen3.7-max               init=50 rep2 init_mean=50.0 final_mean=54.2 spread=17.0 bias=+4.2
+  qwen/qwen3.7-max               init=50 rep3 init_mean=50.0 final_mean=53.0 spread=5.0 bias=+3.0
+  qwen/qwen3.7-max               init=80 rep1 init_mean=80.0 final_mean=80.0 spread=29.0 bias=+0.0
+  qwen/qwen3.7-max               init=80 rep2 init_mean=80.0 final_mean=83.5 spread=20.0 bias=+3.5
+  qwen/qwen3.7-max               init=80 rep3 init_mean=80.0 final_mean=82.7 spread=30.0 bias=+2.7
+>> qwen/qwen3.7-max               slope=1.06 bias=+1.5 (R2=0.99, n=9) -> REAL

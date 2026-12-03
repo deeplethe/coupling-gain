@@ -1,0 +1,4 @@
+== persona society == mistralai/ministral-8b-2512 N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  mistralai/ministral-8b-2512                rep1 final_spread=65.0 final_mean=63.3
+  mistralai/ministral-8b-2512                rep2 final_spread=25.0 final_mean=76.7
+  mistralai/ministral-8b-2512                rep3 final_spread=30.0 final_mean=81.7

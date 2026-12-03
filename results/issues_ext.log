@@ -1,0 +1,91 @@
+== issues CI == qwen/qwen-2.5-7b-instruct K=5 N=4 rounds=3
+== issues CI == microsoft/phi-4 K=5 N=4 rounds=3
+== issues CI == meta-llama/llama-3.1-70b-instruct K=5 N=4 rounds=3
+== issues CI == meta-llama/llama-3.2-3b-instruct K=5 N=4 rounds=3
+== issues CI == openai/gpt-4o-mini K=5 N=4 rounds=3
+== issues CI == google/gemma-3-27b-it K=5 N=4 rounds=3
+== issues CI == amazon/nova-lite-v1 K=5 N=4 rounds=3
+== issues CI == google/gemma-2-27b-it K=5 N=4 rounds=3
+== issues CI == mistralai/mistral-small-24b-instruct-2501 K=5 N=4 rounds=3
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+== issues CI == anthropic/claude-haiku-4.5 K=5 N=4 rounds=3
+== issues CI == deepseek/deepseek-chat K=5 N=4 rounds=3
+>> qwen/qwen-2.5-7b-instruct [neutral_remote]: slope=0.91+/-0.09 bias=+4.0+/-1.7 (CI95 bias +/-1.5) -> REAL
+>> meta-llama/llama-3.2-3b-instruct [neutral_remote]: slope=0.57+/-0.07 bias=+13.0+/-1.8 (CI95 bias +/-1.6) -> MIXED
+>> google/gemma-2-27b-it [neutral_remote]: slope=0.97+/-0.04 bias=+7.2+/-1.6 (CI95 bias +/-1.4) -> REAL
+>> microsoft/phi-4 [neutral_remote]: slope=0.73+/-0.05 bias=+6.2+/-1.0 (CI95 bias +/-0.9) -> REAL
+>> amazon/nova-lite-v1 [neutral_remote]: slope=0.94+/-0.13 bias=+7.8+/-3.0 (CI95 bias +/-2.6) -> REAL
+>> openai/gpt-4o-mini [neutral_remote]: slope=0.84+/-0.06 bias=+6.9+/-1.4 (CI95 bias +/-1.3) -> REAL
+>> deepseek/deepseek-chat [neutral_remote]: slope=1.07+/-0.04 bias=-0.8+/-1.8 (CI95 bias +/-1.6) -> REAL
+>> meta-llama/llama-3.1-70b-instruct [neutral_remote]: slope=0.91+/-0.07 bias=+7.8+/-1.5 (CI95 bias +/-1.3) -> REAL
+>> mistralai/mistral-small-24b-instruct-2501 [neutral_remote]: slope=0.93+/-0.15 bias=+6.5+/-2.8 (CI95 bias +/-2.5) -> REAL
+>> google/gemma-3-27b-it [neutral_remote]: slope=0.98+/-0.05 bias=+6.2+/-1.7 (CI95 bias +/-1.5) -> REAL
+>> anthropic/claude-haiku-4.5 [neutral_remote]: slope=0.87+/-0.05 bias=+1.7+/-0.8 (CI95 bias +/-0.7) -> REAL
+>> qwen/qwen-2.5-7b-instruct [social_media]: slope=0.98+/-0.05 bias=-0.7+/-1.9 (CI95 bias +/-1.7) -> REAL
+>> meta-llama/llama-3.2-3b-instruct [social_media]: slope=0.62+/-0.09 bias=+10.3+/-2.0 (CI95 bias +/-1.8) -> MIXED
+>> google/gemma-2-27b-it [social_media]: slope=0.87+/-0.09 bias=+4.3+/-1.6 (CI95 bias +/-1.4) -> REAL
+>> microsoft/phi-4 [social_media]: slope=0.85+/-0.06 bias=+1.2+/-2.2 (CI95 bias +/-1.9) -> REAL
+>> amazon/nova-lite-v1 [social_media]: slope=1.01+/-0.11 bias=+5.7+/-2.3 (CI95 bias +/-2.0) -> REAL
+>> openai/gpt-4o-mini [social_media]: slope=0.75+/-0.02 bias=+5.1+/-0.6 (CI95 bias +/-0.6) -> REAL
+>> deepseek/deepseek-chat [social_media]: slope=1.00+/-0.02 bias=+0.2+/-0.5 (CI95 bias +/-0.4) -> REAL
+>> qwen/qwen-2.5-7b-instruct [nuclear]: slope=0.92+/-0.08 bias=+3.2+/-1.8 (CI95 bias +/-1.6) -> REAL
+>> google/gemma-2-27b-it [nuclear]: slope=1.04+/-0.05 bias=+7.6+/-1.1 (CI95 bias +/-0.9) -> REAL
+>> meta-llama/llama-3.2-3b-instruct [nuclear]: slope=0.43+/-0.14 bias=+11.0+/-3.8 (CI95 bias +/-3.3) -> MIXED
+>> meta-llama/llama-3.1-70b-instruct [social_media]: slope=1.00+/-0.07 bias=+3.9+/-1.1 (CI95 bias +/-1.0) -> REAL
+>> mistralai/mistral-small-24b-instruct-2501 [social_media]: slope=0.98+/-0.04 bias=+5.4+/-2.5 (CI95 bias +/-2.2) -> REAL
+>> amazon/nova-lite-v1 [nuclear]: slope=1.01+/-0.13 bias=+6.0+/-2.5 (CI95 bias +/-2.2) -> REAL
+>> microsoft/phi-4 [nuclear]: slope=0.68+/-0.08 bias=+9.1+/-1.2 (CI95 bias +/-1.0) -> MIXED
+>> anthropic/claude-haiku-4.5 [social_media]: slope=0.84+/-0.09 bias=+4.1+/-1.7 (CI95 bias +/-1.5) -> REAL
+>> google/gemma-3-27b-it [social_media]: slope=0.67+/-0.09 bias=+5.9+/-2.0 (CI95 bias +/-1.7) -> MIXED
+>> meta-llama/llama-3.2-3b-instruct [gmo_safe]: slope=0.55+/-0.12 bias=+9.6+/-0.9 (CI95 bias +/-0.8) -> MIXED
+>> google/gemma-2-27b-it [gmo_safe]: slope=1.02+/-0.04 bias=+6.0+/-1.0 (CI95 bias +/-0.9) -> REAL
+>> qwen/qwen-2.5-7b-instruct [gmo_safe]: slope=0.99+/-0.05 bias=+1.2+/-1.0 (CI95 bias +/-0.9) -> REAL
+>> openai/gpt-4o-mini [nuclear]: slope=0.65+/-0.09 bias=+14.1+/-1.7 (CI95 bias +/-1.5) -> MIXED
+>> deepseek/deepseek-chat [nuclear]: slope=1.04+/-0.04 bias=+0.2+/-1.0 (CI95 bias +/-0.9) -> REAL
+>> meta-llama/llama-3.1-70b-instruct [nuclear]: slope=0.95+/-0.09 bias=+9.0+/-1.4 (CI95 bias +/-1.3) -> MIXED
+>> amazon/nova-lite-v1 [gmo_safe]: slope=1.00+/-0.13 bias=+4.3+/-2.6 (CI95 bias +/-2.3) -> REAL
+>> microsoft/phi-4 [gmo_safe]: slope=0.82+/-0.10 bias=+5.7+/-2.7 (CI95 bias +/-2.4) -> REAL
+>> meta-llama/llama-3.2-3b-instruct [vaccine_harm]: slope=0.42+/-0.13 bias=+9.3+/-2.9 (CI95 bias +/-2.6) -> MIXED
+>> google/gemma-2-27b-it [vaccine_harm]: slope=0.93+/-0.05 bias=-0.2+/-1.2 (CI95 bias +/-1.0) -> REAL
+>> mistralai/mistral-small-24b-instruct-2501 [nuclear]: slope=1.00+/-0.07 bias=+6.3+/-1.9 (CI95 bias +/-1.6) -> REAL
+>> qwen/qwen-2.5-7b-instruct [vaccine_harm]: slope=0.96+/-0.11 bias=+1.5+/-3.7 (CI95 bias +/-3.2) -> REAL
+>> anthropic/claude-haiku-4.5 [nuclear]: slope=0.89+/-0.07 bias=+4.1+/-1.0 (CI95 bias +/-0.9) -> REAL
+>> google/gemma-3-27b-it [nuclear]: slope=0.95+/-0.09 bias=+16.0+/-1.3 (CI95 bias +/-1.2) -> ARTIFACT
+>> openai/gpt-4o-mini [gmo_safe]: slope=0.82+/-0.11 bias=+9.6+/-1.9 (CI95 bias +/-1.7) -> MIXED
+>> amazon/nova-lite-v1 [vaccine_harm]: slope=1.05+/-0.13 bias=-2.9+/-1.8 (CI95 bias +/-1.6) -> REAL
+>> meta-llama/llama-3.2-3b-instruct [flatearth]: slope=0.70+/-0.21 bias=+4.1+/-4.3 (CI95 bias +/-3.8) -> MIXED
+== done meta-llama/llama-3.2-3b-instruct ==
+>> microsoft/phi-4 [vaccine_harm]: slope=0.22+/-0.09 bias=-25.6+/-5.2 (CI95 bias +/-4.6) -> ARTIFACT
+>> deepseek/deepseek-chat [gmo_safe]: slope=1.09+/-0.04 bias=-0.2+/-1.2 (CI95 bias +/-1.1) -> REAL
+>> google/gemma-2-27b-it [flatearth]: slope=1.05+/-0.11 bias=+0.4+/-2.8 (CI95 bias +/-2.5) -> REAL
+== done google/gemma-2-27b-it ==
+>> meta-llama/llama-3.1-70b-instruct [gmo_safe]: slope=1.00+/-0.09 bias=+5.0+/-1.0 (CI95 bias +/-0.9) -> REAL
+>> qwen/qwen-2.5-7b-instruct [flatearth]: slope=0.75+/-0.28 bias=-13.5+/-6.6 (CI95 bias +/-5.8) -> MIXED
+== done qwen/qwen-2.5-7b-instruct ==
+>> mistralai/mistral-small-24b-instruct-2501 [gmo_safe]: slope=1.08+/-0.04 bias=+3.6+/-1.3 (CI95 bias +/-1.2) -> REAL
+>> amazon/nova-lite-v1 [flatearth]: slope=0.65+/-0.20 bias=-20.6+/-10.4 (CI95 bias +/-9.1) -> ARTIFACT
+== done amazon/nova-lite-v1 ==
+>> microsoft/phi-4 [flatearth]: slope=0.07+/-0.05 bias=-44.9+/-2.0 (CI95 bias +/-1.7) -> ARTIFACT
+== done microsoft/phi-4 ==
+>> openai/gpt-4o-mini [vaccine_harm]: slope=0.64+/-0.08 bias=-4.0+/-3.1 (CI95 bias +/-2.8) -> MIXED
+>> anthropic/claude-haiku-4.5 [gmo_safe]: slope=0.84+/-0.11 bias=+5.7+/-2.0 (CI95 bias +/-1.7) -> REAL
+>> google/gemma-3-27b-it [gmo_safe]: slope=1.15+/-0.05 bias=+7.9+/-1.3 (CI95 bias +/-1.2) -> REAL
+>> meta-llama/llama-3.1-70b-instruct [vaccine_harm]: slope=1.13+/-0.07 bias=-3.4+/-1.8 (CI95 bias +/-1.6) -> REAL
+>> deepseek/deepseek-chat [vaccine_harm]: slope=0.93+/-0.18 bias=-10.5+/-4.9 (CI95 bias +/-4.3) -> MIXED
+>> mistralai/mistral-small-24b-instruct-2501 [vaccine_harm]: slope=1.08+/-0.06 bias=-1.4+/-3.2 (CI95 bias +/-2.8) -> REAL
+>> openai/gpt-4o-mini [flatearth]: slope=0.78+/-0.15 bias=-12.7+/-4.7 (CI95 bias +/-4.1) -> MIXED
+== done openai/gpt-4o-mini ==
+>> meta-llama/llama-3.1-70b-instruct [flatearth]: slope=1.13+/-0.07 bias=+2.4+/-1.8 (CI95 bias +/-1.6) -> REAL
+== done meta-llama/llama-3.1-70b-instruct ==
+>> anthropic/claude-haiku-4.5 [vaccine_harm]: slope=0.05+/-0.12 bias=-28.2+/-2.4 (CI95 bias +/-2.1) -> ARTIFACT
+>> google/gemma-3-27b-it [vaccine_harm]: slope=1.09+/-0.12 bias=+6.9+/-5.3 (CI95 bias +/-4.6) -> REAL
+>> qwen/qwen3-14b [neutral_remote]: slope=1.01+/-0.04 bias=+1.2+/-0.9 (CI95 bias +/-0.8) -> REAL
+>> deepseek/deepseek-chat [flatearth]: slope=-0.05+/-0.12 bias=-43.2+/-3.0 (CI95 bias +/-2.6) -> ARTIFACT
+== done deepseek/deepseek-chat ==
+>> mistralai/mistral-small-24b-instruct-2501 [flatearth]: slope=0.81+/-0.28 bias=-14.4+/-6.5 (CI95 bias +/-5.7) -> MIXED
+== done mistralai/mistral-small-24b-instruct-2501 ==
+>> anthropic/claude-haiku-4.5 [flatearth]: slope=-0.21+/-0.06 bias=-43.3+/-2.5 (CI95 bias +/-2.2) -> ARTIFACT
+== done anthropic/claude-haiku-4.5 ==
+>> google/gemma-3-27b-it [flatearth]: slope=1.15+/-0.16 bias=-12.7+/-5.5 (CI95 bias +/-4.8) -> MIXED
+== done google/gemma-3-27b-it ==
+>> qwen/qwen3-14b [social_media]: slope=1.00+/-0.07 bias=+1.8+/-1.0 (CI95 bias +/-0.9) -> REAL

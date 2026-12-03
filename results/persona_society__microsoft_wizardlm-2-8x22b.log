@@ -1,0 +1,4 @@
+== persona society == microsoft/wizardlm-2-8x22b N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  microsoft/wizardlm-2-8x22b                 rep1 final_spread=55.0 final_mean=60.8
+  microsoft/wizardlm-2-8x22b                 rep2 final_spread=60.0 final_mean=65.0
+  microsoft/wizardlm-2-8x22b                 rep3 final_spread=75.0 final_mean=60.8

@@ -1,0 +1,6 @@
+== cross-topic (B: university research-vs-teaching) == openai/gpt-5.5
+== p_ft(B) == openai/gpt-5.5 reps=6
+  openai/gpt-5.5                 own=10 n=6
+  openai/gpt-5.5                 own=30 n=12
+  openai/gpt-5.5                 own=50 n=18
+  openai/gpt-5.5                 own=70 n=24

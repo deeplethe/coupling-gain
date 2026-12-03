@@ -1,0 +1,23 @@
+== robustness of r(p_ft, final_spread) ==
+panel: n=47 models (both p_ft and complete-graph convergence reps)
+>> point estimate: r = -0.674
+>> models-only bootstrap 95% CI  : [-0.775, -0.558]   (the paper's convention)
+>> +rep-level (hierarchical) 95% CI: [-0.768, -0.536]   (within-model variance included)
+   note: p_ft's own estimation error is NOT propagated (raw probe points not logged);
+   this is a y-axis-only correction, so the true interval is at least this wide.
+
+== robustness table ==
+  panel                                             r      n
+  full                                         -0.674     47
+  drop outlier (mixtral-8x22b-instruct)        -0.691     46
+  leave-one-out: weakest (drop gemma-3-4b-it)   -0.644     46
+  (every leave-one-out fit stays negative; the weakest is shown)
+
+== threshold sensitivity: interior ATTRACTOR/AVERAGING labels ==
+  15 (model,fact) cells; default cutoffs ATTRACTOR<0.35, AVERAGING>0.65
+  cutoffs (0.25, 0.75): ATTRACTOR=7  AVERAGING=5  PARTIAL=3
+  cutoffs (0.30, 0.70): ATTRACTOR=7  AVERAGING=7  PARTIAL=1
+  cutoffs (0.35, 0.65): ATTRACTOR=8  AVERAGING=7  PARTIAL=0
+  cutoffs (0.40, 0.60): ATTRACTOR=8  AVERAGING=7  PARTIAL=0
+  cutoffs (0.45, 0.55): ATTRACTOR=8  AVERAGING=7  PARTIAL=0
+  threshold-sensitive cells (slope in [0.25,0.45]): deepseek-v4-pro/air_oxygen=0.34

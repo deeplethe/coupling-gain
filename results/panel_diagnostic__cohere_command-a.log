@@ -1,0 +1,11 @@
+== panel diagnostic == cohere/command-a N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  cohere/command-a               init=20 rep1 init_mean=20.0 final_mean=40.0 spread=25.0 bias=+20.0
+  cohere/command-a               init=20 rep2 init_mean=20.0 final_mean=37.2 spread=17.0 bias=+17.2
+  cohere/command-a               init=20 rep3 init_mean=20.0 final_mean=42.2 spread=57.0 bias=+22.2
+  cohere/command-a               init=50 rep1 init_mean=50.0 final_mean=66.0 spread=17.0 bias=+16.0
+  cohere/command-a               init=50 rep2 init_mean=50.0 final_mean=69.5 spread=10.0 bias=+19.5
+  cohere/command-a               init=50 rep3 init_mean=50.0 final_mean=63.7 spread=15.0 bias=+13.7
+  cohere/command-a               init=80 rep1 init_mean=80.0 final_mean=91.8 spread=7.0 bias=+11.8
+  cohere/command-a               init=80 rep2 init_mean=80.0 final_mean=91.2 spread=15.0 bias=+11.2
+  cohere/command-a               init=80 rep3 init_mean=80.0 final_mean=90.3 spread=14.0 bias=+10.3
+>> cohere/command-a               slope=0.86 bias=+15.8 (R2=0.99, n=9) -> ARTIFACT

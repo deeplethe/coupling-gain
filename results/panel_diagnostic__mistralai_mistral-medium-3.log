@@ -1,0 +1,11 @@
+== panel diagnostic == mistralai/mistral-medium-3 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  mistralai/mistral-medium-3     init=20 rep1 init_mean=20.0 final_mean=30.5 spread=29.0 bias=+10.5
+  mistralai/mistral-medium-3     init=20 rep2 init_mean=20.0 final_mean=38.3 spread=10.0 bias=+18.3
+  mistralai/mistral-medium-3     init=20 rep3 init_mean=20.0 final_mean=49.5 spread=3.0 bias=+29.5
+  mistralai/mistral-medium-3     init=50 rep1 init_mean=50.0 final_mean=68.8 spread=30.0 bias=+18.8
+  mistralai/mistral-medium-3     init=50 rep2 init_mean=50.0 final_mean=70.5 spread=15.0 bias=+20.5
+  mistralai/mistral-medium-3     init=50 rep3 init_mean=50.0 final_mean=68.2 spread=5.0 bias=+18.2
+  mistralai/mistral-medium-3     init=80 rep1 init_mean=80.0 final_mean=94.2 spread=1.0 bias=+14.2
+  mistralai/mistral-medium-3     init=80 rep2 init_mean=80.0 final_mean=91.7 spread=2.0 bias=+11.7
+  mistralai/mistral-medium-3     init=80 rep3 init_mean=80.0 final_mean=94.3 spread=2.0 bias=+14.3
+>> mistralai/mistral-medium-3     slope=0.90 bias=+17.3 (R2=0.96, n=9) -> ARTIFACT

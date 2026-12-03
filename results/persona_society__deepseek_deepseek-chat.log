@@ -1,0 +1,4 @@
+== persona society == deepseek/deepseek-chat N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  deepseek/deepseek-chat                     rep1 final_spread=50.0 final_mean=52.5
+  deepseek/deepseek-chat                     rep2 final_spread=60.0 final_mean=55.8
+  deepseek/deepseek-chat                     rep3 final_spread=55.0 final_mean=60.8

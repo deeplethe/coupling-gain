@@ -1,0 +1,4 @@
+== persona society == meta-llama/llama-3.2-11b-vision-instruct N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  meta-llama/llama-3.2-11b-vision-instruct   rep1 DISCARDED (24 unresolved calls)
+  meta-llama/llama-3.2-11b-vision-instruct   rep2 DISCARDED (24 unresolved calls)
+  meta-llama/llama-3.2-11b-vision-instruct   rep3 DISCARDED (24 unresolved calls)

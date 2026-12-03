@@ -1,0 +1,21 @@
+== is the frame effect an artifact of parse stability? ==
+
+   probe                              parsed/attempted   rate
+   p_ft      society frame, arguments  1379/1410       0.978
+   pull_iso  society frame, numbers    1370/1410       0.972
+   pull_md   generic frame, numbers    1236/1380       0.896
+
+   The generic frame does parse worse. So the question is fair. Three tests:
+
+>> 1. does pull_md's parse RATE predict final spread?  n=46  r=-0.158  p=0.295
+      (and pull_iso's?                                 n=47  r=-0.189  p=0.212)
+      If the frame effect were parse stability, the rate would have to carry the signal.
+
+>> 2. restrict to models parsing >=28/30 under BOTH frames (n=35):
+      pull_md  (generic frame)   n=35  r=-0.319  p=0.0600
+      pull_iso (society frame)   n=35  r=-0.654  p=0.0000
+      p_ft                       n=35  r=-0.673  p=0.0000
+      If pull_md were null only from noise, it should recover where it is not noisy.
+
+>> 3. does pull_md's parse rate correlate with pull_md itself?  n=46  r=+0.105  p=0.486
+      Non-random dropout tracking the measured quantity is how this could bias a slope.

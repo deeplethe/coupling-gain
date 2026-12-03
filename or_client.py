@@ -45,8 +45,6 @@ def chat(messages, model, temperature=0.7, max_tokens=800, retries=3, hard_timeo
     headers = {
         "Authorization": "Bearer " + key,
         "Content-Type": "application/json",
-        "HTTP-Referer": "https://local.research",
-        "X-Title": "social-coupling-gain",
     }
     last = None
     for attempt in range(retries):

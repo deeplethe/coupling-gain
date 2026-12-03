@@ -1,0 +1,4 @@
+== persona society == meta-llama/llama-3.1-70b-instruct N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  meta-llama/llama-3.1-70b-instruct          rep1 final_spread=50.0 final_mean=74.7
+  meta-llama/llama-3.1-70b-instruct          rep2 final_spread=80.0 final_mean=59.0
+  meta-llama/llama-3.1-70b-instruct          rep3 final_spread=67.0 final_mean=60.2

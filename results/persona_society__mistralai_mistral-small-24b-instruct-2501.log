@@ -1,0 +1,4 @@
+== persona society == mistralai/mistral-small-24b-instruct-2501 N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  mistralai/mistral-small-24b-instruct-2501  rep1 final_spread=55.0 final_mean=65.8
+  mistralai/mistral-small-24b-instruct-2501  rep2 final_spread=55.0 final_mean=64.2
+  mistralai/mistral-small-24b-instruct-2501  rep3 final_spread=40.0 final_mean=68.3

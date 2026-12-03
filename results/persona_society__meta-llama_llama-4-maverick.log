@@ -1,0 +1,4 @@
+== persona society == meta-llama/llama-4-maverick N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  meta-llama/llama-4-maverick                rep1 final_spread=30.0 final_mean=75.0
+  meta-llama/llama-4-maverick                rep2 final_spread=40.0 final_mean=75.0
+  meta-llama/llama-4-maverick                rep3 final_spread=57.0 final_mean=67.0

@@ -1,0 +1,4 @@
+== persona society == google/gemma-2-27b-it N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  google/gemma-2-27b-it                      rep1 final_spread=10.0 final_mean=91.7
+  google/gemma-2-27b-it                      rep2 final_spread=0.0 final_mean=85.0
+  google/gemma-2-27b-it                      rep3 final_spread=5.0 final_mean=94.2

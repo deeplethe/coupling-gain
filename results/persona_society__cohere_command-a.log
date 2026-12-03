@@ -1,0 +1,4 @@
+== persona society == cohere/command-a N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  cohere/command-a                           rep1 final_spread=45.0 final_mean=72.5
+  cohere/command-a                           rep2 final_spread=60.0 final_mean=65.8
+  cohere/command-a                           rep3 final_spread=55.0 final_mean=68.3

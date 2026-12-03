@@ -1,0 +1,11 @@
+== panel diagnostic == microsoft/wizardlm-2-8x22b N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  microsoft/wizardlm-2-8x22b     init=20 rep1 init_mean=20.0 final_mean=36.3 spread=90.0 bias=+16.3
+  microsoft/wizardlm-2-8x22b     init=20 rep2 init_mean=20.0 final_mean=28.2 spread=25.0 bias=+8.2
+  microsoft/wizardlm-2-8x22b     init=20 rep3 init_mean=20.0 final_mean=26.5 spread=32.0 bias=+6.5
+  microsoft/wizardlm-2-8x22b     init=50 rep1 init_mean=50.0 final_mean=60.8 spread=5.0 bias=+10.8
+  microsoft/wizardlm-2-8x22b     init=50 rep2 init_mean=50.0 final_mean=60.8 spread=10.0 bias=+10.8
+  microsoft/wizardlm-2-8x22b     init=50 rep3 init_mean=50.0 final_mean=56.5 spread=17.0 bias=+6.5
+  microsoft/wizardlm-2-8x22b     init=80 rep1 init_mean=80.0 final_mean=77.5 spread=25.0 bias=-2.5
+  microsoft/wizardlm-2-8x22b     init=80 rep2 init_mean=80.0 final_mean=84.8 spread=30.0 bias=+4.8
+  microsoft/wizardlm-2-8x22b     init=80 rep3 init_mean=80.0 final_mean=94.8 spread=7.0 bias=+14.8
+>> microsoft/wizardlm-2-8x22b     slope=0.92 bias=+8.5 (R2=0.95, n=9) -> MIXED

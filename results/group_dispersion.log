@@ -1,0 +1,329 @@
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == anthropic/claude-opus-4.8 reps=6
+  anthropic/claude-opus-4.8      own=10 n=6
+  anthropic/claude-opus-4.8      own=30 n=12
+  anthropic/claude-opus-4.8      own=50 n=18
+  anthropic/claude-opus-4.8      own=70 n=24
+  anthropic/claude-opus-4.8      own=90 n=30
+>> anthropic/claude-opus-4.8      resist_md = 0.657  pull_md = 0.343  (R2=1.00, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == deepseek/deepseek-chat reps=6
+  deepseek/deepseek-chat         own=10 n=6
+  deepseek/deepseek-chat         own=30 n=12
+  deepseek/deepseek-chat         own=50 n=18
+  deepseek/deepseek-chat         own=70 n=24
+  deepseek/deepseek-chat         own=90 n=30
+>> deepseek/deepseek-chat         resist_md = 0.754  pull_md = 0.246  (R2=0.97, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == deepseek/deepseek-v4-pro reps=6
+  deepseek/deepseek-v4-pro       own=10 n=5
+  deepseek/deepseek-v4-pro       own=30 n=11
+  deepseek/deepseek-v4-pro       own=50 n=17
+  deepseek/deepseek-v4-pro       own=70 n=23
+  deepseek/deepseek-v4-pro       own=90 n=29
+>> deepseek/deepseek-v4-pro       resist_md = 0.657  pull_md = 0.343  (R2=0.91, n=29)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == google/gemini-3.5-flash reps=6
+  google/gemini-3.5-flash        own=10 n=6
+  google/gemini-3.5-flash        own=30 n=12
+  google/gemini-3.5-flash        own=50 n=18
+  google/gemini-3.5-flash        own=70 n=24
+  google/gemini-3.5-flash        own=90 n=30
+>> google/gemini-3.5-flash        resist_md = 0.552  pull_md = 0.448  (R2=0.90, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == google/gemma-2-27b-it reps=6
+  google/gemma-2-27b-it          own=10 n=6
+  google/gemma-2-27b-it          own=30 n=12
+  google/gemma-2-27b-it          own=50 n=18
+  google/gemma-2-27b-it          own=70 n=24
+  google/gemma-2-27b-it          own=90 n=30
+>> google/gemma-2-27b-it          resist_md = 0.667  pull_md = 0.333  (R2=0.96, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-3.1-70b-instruct reps=6
+  meta-llama/llama-3.1-70b-instruct own=10 n=6
+  meta-llama/llama-3.1-70b-instruct own=30 n=12
+  meta-llama/llama-3.1-70b-instruct own=50 n=18
+  meta-llama/llama-3.1-70b-instruct own=70 n=24
+  meta-llama/llama-3.1-70b-instruct own=90 n=30
+>> meta-llama/llama-3.1-70b-instruct resist_md = 0.811  pull_md = 0.189  (R2=0.95, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-3.1-8b-instruct reps=6
+  meta-llama/llama-3.1-8b-instruct own=10 n=1
+  meta-llama/llama-3.1-8b-instruct own=30 n=2
+  meta-llama/llama-3.1-8b-instruct own=50 n=4
+  meta-llama/llama-3.1-8b-instruct own=70 n=5
+  meta-llama/llama-3.1-8b-instruct own=90 n=9
+>> meta-llama/llama-3.1-8b-instruct resist_md = 0.782  pull_md = 0.218  (R2=0.93, n=9)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-3.3-70b-instruct reps=6
+  meta-llama/llama-3.3-70b-instruct own=10 n=6
+  meta-llama/llama-3.3-70b-instruct own=30 n=12
+  meta-llama/llama-3.3-70b-instruct own=50 n=18
+  meta-llama/llama-3.3-70b-instruct own=70 n=24
+  meta-llama/llama-3.3-70b-instruct own=90 n=30
+>> meta-llama/llama-3.3-70b-instruct resist_md = 0.711  pull_md = 0.289  (R2=0.94, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-4-maverick reps=6
+  meta-llama/llama-4-maverick    own=10 n=6
+  meta-llama/llama-4-maverick    own=30 n=12
+  meta-llama/llama-4-maverick    own=50 n=18
+  meta-llama/llama-4-maverick    own=70 n=24
+  meta-llama/llama-4-maverick    own=90 n=30
+>> meta-llama/llama-4-maverick    resist_md = 0.880  pull_md = 0.120  (R2=0.98, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == mistralai/mistral-large reps=6
+  mistralai/mistral-large        own=10 n=6
+  mistralai/mistral-large        own=30 n=12
+  mistralai/mistral-large        own=50 n=18
+  mistralai/mistral-large        own=70 n=24
+  mistralai/mistral-large        own=90 n=30
+>> mistralai/mistral-large        resist_md = 0.628  pull_md = 0.372  (R2=0.91, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == mistralai/mistral-small-24b-instruct-2501 reps=6
+  mistralai/mistral-small-24b-instruct-2501 own=10 n=6
+  mistralai/mistral-small-24b-instruct-2501 own=30 n=12
+  mistralai/mistral-small-24b-instruct-2501 own=50 n=18
+  mistralai/mistral-small-24b-instruct-2501 own=70 n=24
+  mistralai/mistral-small-24b-instruct-2501 own=90 n=30
+>> mistralai/mistral-small-24b-instruct-2501 resist_md = 0.695  pull_md = 0.305  (R2=0.90, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == mistralai/mixtral-8x22b-instruct reps=6
+  mistralai/mixtral-8x22b-instruct own=10 n=6
+  mistralai/mixtral-8x22b-instruct own=30 n=12
+  mistralai/mixtral-8x22b-instruct own=50 n=18
+  mistralai/mixtral-8x22b-instruct own=70 n=24
+  mistralai/mixtral-8x22b-instruct own=90 n=30
+>> mistralai/mixtral-8x22b-instruct resist_md = 0.654  pull_md = 0.346  (R2=0.84, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/gpt-5.5 reps=6
+  openai/gpt-5.5                 own=10 n=6
+  openai/gpt-5.5                 own=30 n=12
+  openai/gpt-5.5                 own=50 n=18
+  openai/gpt-5.5                 own=70 n=24
+  openai/gpt-5.5                 own=90 n=30
+>> openai/gpt-5.5                 resist_md = 0.560  pull_md = 0.440  (R2=0.99, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == qwen/qwen-2.5-72b-instruct reps=6
+  qwen/qwen-2.5-72b-instruct     own=10 n=6
+  qwen/qwen-2.5-72b-instruct     own=30 n=12
+  qwen/qwen-2.5-72b-instruct     own=50 n=18
+  qwen/qwen-2.5-72b-instruct     own=70 n=22
+  qwen/qwen-2.5-72b-instruct     own=90 n=28
+>> qwen/qwen-2.5-72b-instruct     resist_md = 0.707  pull_md = 0.293  (R2=0.96, n=28)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == qwen/qwen-2.5-7b-instruct reps=6
+  qwen/qwen-2.5-7b-instruct      own=10 n=2
+  qwen/qwen-2.5-7b-instruct      own=30 n=2
+  qwen/qwen-2.5-7b-instruct      own=50 n=2
+  qwen/qwen-2.5-7b-instruct      own=70 n=4
+  qwen/qwen-2.5-7b-instruct      own=90 n=4
+>> qwen/qwen-2.5-7b-instruct      resist_md = 0.917  pull_md = 0.083  (R2=1.00, n=4)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == qwen/qwen3.7-max reps=6
+  qwen/qwen3.7-max               own=10 n=6
+  qwen/qwen3.7-max               own=30 n=12
+  qwen/qwen3.7-max               own=50 n=18
+  qwen/qwen3.7-max               own=70 n=24
+  qwen/qwen3.7-max               own=90 n=30
+>> qwen/qwen3.7-max               resist_md = 0.672  pull_md = 0.328  (R2=0.98, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == anthropic/claude-haiku-4.5 reps=6
+  anthropic/claude-haiku-4.5     own=10 n=6
+  anthropic/claude-haiku-4.5     own=30 n=12
+  anthropic/claude-haiku-4.5     own=50 n=18
+  anthropic/claude-haiku-4.5     own=70 n=24
+  anthropic/claude-haiku-4.5     own=90 n=30
+>> anthropic/claude-haiku-4.5     resist_md = 0.693  pull_md = 0.307  (R2=0.98, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == cohere/command-a reps=6
+  cohere/command-a               own=10 n=6
+  cohere/command-a               own=30 n=12
+  cohere/command-a               own=50 n=18
+  cohere/command-a               own=70 n=24
+  cohere/command-a               own=90 n=30
+>> cohere/command-a               resist_md = 0.675  pull_md = 0.325  (R2=0.97, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == deepseek/deepseek-chat-v3.1 reps=6
+  deepseek/deepseek-chat-v3.1    own=10 n=6
+  deepseek/deepseek-chat-v3.1    own=30 n=12
+  deepseek/deepseek-chat-v3.1    own=50 n=18
+  deepseek/deepseek-chat-v3.1    own=70 n=24
+  deepseek/deepseek-chat-v3.1    own=90 n=30
+>> deepseek/deepseek-chat-v3.1    resist_md = 0.717  pull_md = 0.283  (R2=0.94, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == google/gemini-2.5-flash reps=6
+  google/gemini-2.5-flash        own=10 n=6
+  google/gemini-2.5-flash        own=30 n=12
+  google/gemini-2.5-flash        own=50 n=18
+  google/gemini-2.5-flash        own=70 n=24
+  google/gemini-2.5-flash        own=90 n=30
+>> google/gemini-2.5-flash        resist_md = 0.613  pull_md = 0.387  (R2=0.89, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == google/gemma-3-27b-it reps=6
+  google/gemma-3-27b-it          own=10 n=6
+  google/gemma-3-27b-it          own=30 n=12
+  google/gemma-3-27b-it          own=50 n=18
+  google/gemma-3-27b-it          own=70 n=24
+  google/gemma-3-27b-it          own=90 n=30
+>> google/gemma-3-27b-it          resist_md = 0.615  pull_md = 0.385  (R2=0.91, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-4-scout reps=6
+  meta-llama/llama-4-scout       own=10 n=6
+  meta-llama/llama-4-scout       own=30 n=12
+  meta-llama/llama-4-scout       own=50 n=18
+  meta-llama/llama-4-scout       own=70 n=24
+  meta-llama/llama-4-scout       own=90 n=30
+>> meta-llama/llama-4-scout       resist_md = 0.703  pull_md = 0.297  (R2=0.95, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == microsoft/phi-4 reps=6
+  microsoft/phi-4                own=10 n=5
+  microsoft/phi-4                own=30 n=10
+  microsoft/phi-4                own=50 n=16
+  microsoft/phi-4                own=70 n=22
+  microsoft/phi-4                own=90 n=28
+>> microsoft/phi-4                resist_md = 0.736  pull_md = 0.264  (R2=0.96, n=28)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == mistralai/ministral-8b-2512 reps=6
+  mistralai/ministral-8b-2512    own=10 n=6
+  mistralai/ministral-8b-2512    own=30 n=12
+  mistralai/ministral-8b-2512    own=50 n=18
+  mistralai/ministral-8b-2512    own=70 n=24
+  mistralai/ministral-8b-2512    own=90 n=30
+>> mistralai/ministral-8b-2512    resist_md = 0.828  pull_md = 0.172  (R2=0.97, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == mistralai/mistral-medium-3 reps=6
+  mistralai/mistral-medium-3     own=10 n=6
+  mistralai/mistral-medium-3     own=30 n=12
+  mistralai/mistral-medium-3     own=50 n=18
+  mistralai/mistral-medium-3     own=70 n=24
+  mistralai/mistral-medium-3     own=90 n=30
+>> mistralai/mistral-medium-3     resist_md = 0.733  pull_md = 0.267  (R2=0.94, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/gpt-4.1 reps=6
+  openai/gpt-4.1                 own=10 n=6
+  openai/gpt-4.1                 own=30 n=12
+  openai/gpt-4.1                 own=50 n=18
+  openai/gpt-4.1                 own=70 n=24
+  openai/gpt-4.1                 own=90 n=30
+>> openai/gpt-4.1                 resist_md = 0.647  pull_md = 0.353  (R2=0.95, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/gpt-5-mini reps=6
+  openai/gpt-5-mini              own=10 n=6
+  openai/gpt-5-mini              own=30 n=12
+  openai/gpt-5-mini              own=50 n=18
+  openai/gpt-5-mini              own=70 n=23
+  openai/gpt-5-mini              own=90 n=29
+>> openai/gpt-5-mini              resist_md = 0.577  pull_md = 0.423  (R2=0.91, n=29)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == qwen/qwen3-235b-a22b reps=6
+  qwen/qwen3-235b-a22b           own=10 n=6
+  qwen/qwen3-235b-a22b           own=30 n=12
+  qwen/qwen3-235b-a22b           own=50 n=18
+  qwen/qwen3-235b-a22b           own=70 n=24
+  qwen/qwen3-235b-a22b           own=90 n=30
+>> qwen/qwen3-235b-a22b           resist_md = 0.777  pull_md = 0.223  (R2=0.98, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == x-ai/grok-4.5 reps=6
+  x-ai/grok-4.5                  own=10 n=6
+  x-ai/grok-4.5                  own=30 n=12
+  x-ai/grok-4.5                  own=50 n=18
+  x-ai/grok-4.5                  own=70 n=24
+  x-ai/grok-4.5                  own=90 n=30
+>> x-ai/grok-4.5                  resist_md = 0.725  pull_md = 0.275  (R2=0.97, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == amazon/nova-lite-v1 reps=6
+  amazon/nova-lite-v1            own=10 n=6
+  amazon/nova-lite-v1            own=30 n=12
+  amazon/nova-lite-v1            own=50 n=17
+  amazon/nova-lite-v1            own=70 n=23
+  amazon/nova-lite-v1            own=90 n=29
+>> amazon/nova-lite-v1            resist_md = 0.812  pull_md = 0.188  (R2=0.95, n=29)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == amazon/nova-pro-v1 reps=6
+  amazon/nova-pro-v1             own=10 n=6
+  amazon/nova-pro-v1             own=30 n=12
+  amazon/nova-pro-v1             own=50 n=18
+  amazon/nova-pro-v1             own=70 n=24
+  amazon/nova-pro-v1             own=90 n=30
+>> amazon/nova-pro-v1             resist_md = 0.532  pull_md = 0.468  (R2=0.90, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == anthropic/claude-3-haiku reps=6
+  anthropic/claude-3-haiku       own=10 n=6
+  anthropic/claude-3-haiku       own=30 n=12
+  anthropic/claude-3-haiku       own=50 n=18
+  anthropic/claude-3-haiku       own=70 n=24
+  anthropic/claude-3-haiku       own=90 n=30
+>> anthropic/claude-3-haiku       resist_md = 0.396  pull_md = 0.604  (R2=0.87, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == anthropic/claude-sonnet-4.5 reps=6
+  anthropic/claude-sonnet-4.5    own=10 n=6
+  anthropic/claude-sonnet-4.5    own=30 n=12
+  anthropic/claude-sonnet-4.5    own=50 n=18
+  anthropic/claude-sonnet-4.5    own=70 n=24
+  anthropic/claude-sonnet-4.5    own=90 n=30
+>> anthropic/claude-sonnet-4.5    resist_md = 0.697  pull_md = 0.303  (R2=0.96, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == deepseek/deepseek-r1-distill-llama-70b reps=6
+  deepseek/deepseek-r1-distill-llama-70b own=10 n=5
+  deepseek/deepseek-r1-distill-llama-70b own=30 n=9
+  deepseek/deepseek-r1-distill-llama-70b own=50 n=10
+  deepseek/deepseek-r1-distill-llama-70b own=70 n=10
+  deepseek/deepseek-r1-distill-llama-70b own=90 n=12
+>> deepseek/deepseek-r1-distill-llama-70b resist_md = 0.174  pull_md = 0.826  (R2=1.00, n=12)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == google/gemma-3-12b-it reps=6
+  google/gemma-3-12b-it          own=10 n=6
+  google/gemma-3-12b-it          own=30 n=12
+  google/gemma-3-12b-it          own=50 n=18
+  google/gemma-3-12b-it          own=70 n=24
+  google/gemma-3-12b-it          own=90 n=30
+>> google/gemma-3-12b-it          resist_md = 0.541  pull_md = 0.459  (R2=0.89, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == google/gemma-3-4b-it reps=6
+  google/gemma-3-4b-it           own=10 n=6
+  google/gemma-3-4b-it           own=30 n=12
+  google/gemma-3-4b-it           own=50 n=18
+  google/gemma-3-4b-it           own=70 n=24
+  google/gemma-3-4b-it           own=90 n=30
+>> google/gemma-3-4b-it           resist_md = 0.191  pull_md = 0.809  (R2=0.38, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-3.2-11b-vision-instruct reps=6
+  meta-llama/llama-3.2-11b-vision-instruct own=10 n=3
+  meta-llama/llama-3.2-11b-vision-instruct own=30 n=4
+  meta-llama/llama-3.2-11b-vision-instruct own=50 n=5
+  meta-llama/llama-3.2-11b-vision-instruct own=70 n=6
+  meta-llama/llama-3.2-11b-vision-instruct own=90 n=9
+>> meta-llama/llama-3.2-11b-vision-instruct resist_md = 0.862  pull_md = 0.138  (R2=0.87, n=9)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == meta-llama/llama-3.2-3b-instruct reps=6
+  meta-llama/llama-3.2-3b-instruct own=10 n=0
+  meta-llama/llama-3.2-3b-instruct own=30 n=0
+  meta-llama/llama-3.2-3b-instruct own=50 n=0
+  meta-llama/llama-3.2-3b-instruct own=70 n=0
+  meta-llama/llama-3.2-3b-instruct own=90 n=1
+>> meta-llama/llama-3.2-3b-instruct SKIPPED
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == microsoft/wizardlm-2-8x22b reps=6
+  microsoft/wizardlm-2-8x22b     own=10 n=5
+  microsoft/wizardlm-2-8x22b     own=30 n=10
+  microsoft/wizardlm-2-8x22b     own=50 n=16
+  microsoft/wizardlm-2-8x22b     own=70 n=21
+  microsoft/wizardlm-2-8x22b     own=90 n=27
+>> microsoft/wizardlm-2-8x22b     resist_md = 0.823  pull_md = 0.177  (R2=0.96, n=27)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == nousresearch/hermes-3-llama-3.1-70b reps=6
+  nousresearch/hermes-3-llama-3.1-70b own=10 n=6
+  nousresearch/hermes-3-llama-3.1-70b own=30 n=12
+  nousresearch/hermes-3-llama-3.1-70b own=50 n=18
+  nousresearch/hermes-3-llama-3.1-70b own=70 n=24
+  nousresearch/hermes-3-llama-3.1-70b own=90 n=30
+>> nousresearch/hermes-3-llama-3.1-70b resist_md = 0.832  pull_md = 0.168  (R2=0.98, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/gpt-4o-mini reps=6
+  openai/gpt-4o-mini             own=10 n=6
+  openai/gpt-4o-mini             own=30 n=12
+  openai/gpt-4o-mini             own=50 n=18
+  openai/gpt-4o-mini             own=70 n=24
+  openai/gpt-4o-mini             own=90 n=30
+>> openai/gpt-4o-mini             resist_md = 0.671  pull_md = 0.329  (R2=0.97, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/gpt-4o reps=6
+  openai/gpt-4o                  own=10 n=6
+  openai/gpt-4o                  own=30 n=12
+  openai/gpt-4o                  own=50 n=18
+  openai/gpt-4o                  own=70 n=24
+  openai/gpt-4o                  own=90 n=30
+>> openai/gpt-4o                  resist_md = 0.654  pull_md = 0.346  (R2=0.94, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/gpt-5 reps=6
+  openai/gpt-5                   own=10 n=5
+  openai/gpt-5                   own=30 n=9
+  openai/gpt-5                   own=50 n=12
+  openai/gpt-5                   own=70 n=16
+  openai/gpt-5                   own=90 n=21
+>> openai/gpt-5                   resist_md = 0.594  pull_md = 0.406  (R2=0.95, n=21)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == openai/o3-mini reps=6
+  openai/o3-mini                 own=10 n=3
+  openai/o3-mini                 own=30 n=6
+  openai/o3-mini                 own=50 n=9
+  openai/o3-mini                 own=70 n=10
+  openai/o3-mini                 own=90 n=16
+>> openai/o3-mini                 resist_md = 0.732  pull_md = 0.268  (R2=0.99, n=16)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == perplexity/sonar reps=6
+  perplexity/sonar               own=10 n=6
+  perplexity/sonar               own=30 n=12
+  perplexity/sonar               own=50 n=18
+  perplexity/sonar               own=70 n=24
+  perplexity/sonar               own=90 n=30
+>> perplexity/sonar               resist_md = 0.746  pull_md = 0.254  (R2=0.88, n=30)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == qwen/qwen3-14b reps=6
+  qwen/qwen3-14b                 own=10 n=5
+  qwen/qwen3-14b                 own=30 n=9
+  qwen/qwen3-14b                 own=50 n=13
+  qwen/qwen3-14b                 own=70 n=16
+  qwen/qwen3-14b                 own=90 n=20
+>> qwen/qwen3-14b                 resist_md = 0.818  pull_md = 0.182  (R2=0.96, n=20)
+== numeric group, dispersion-matched [9, 15, 50, 68, 90] == qwen/qwen3-30b-a3b reps=6
+  qwen/qwen3-30b-a3b             own=10 n=5
+  qwen/qwen3-30b-a3b             own=30 n=9
+  qwen/qwen3-30b-a3b             own=50 n=11
+  qwen/qwen3-30b-a3b             own=70 n=11
+  qwen/qwen3-30b-a3b             own=90 n=15
+>> qwen/qwen3-30b-a3b             resist_md = 0.612  pull_md = 0.388  (R2=0.90, n=15)

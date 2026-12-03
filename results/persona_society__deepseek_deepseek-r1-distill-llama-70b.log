@@ -1,0 +1,4 @@
+== persona society == deepseek/deepseek-r1-distill-llama-70b N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  deepseek/deepseek-r1-distill-llama-70b     rep1 final_spread=50.0 final_mean=63.3
+  deepseek/deepseek-r1-distill-llama-70b     rep2 final_spread=55.0 final_mean=62.5
+  deepseek/deepseek-r1-distill-llama-70b     rep3 DISCARDED (1 unresolved calls)

@@ -110,3 +110,220 @@
   meta-llama/llama-3.1-70b-instruct own=70 n=24
   meta-llama/llama-3.1-70b-instruct own=90 n=30
 >> meta-llama/llama-3.1-70b-instruct resist_ft = 1.102  pull_ft = -0.102  (R2=0.95, n=30)
+== panel freetext group (pull-to-centre) == anthropic/claude-haiku-4.5 reps=6
+  anthropic/claude-haiku-4.5 own=10 n=6
+  anthropic/claude-haiku-4.5 own=30 n=12
+  anthropic/claude-haiku-4.5 own=50 n=18
+  anthropic/claude-haiku-4.5 own=70 n=24
+  anthropic/claude-haiku-4.5 own=90 n=30
+>> anthropic/claude-haiku-4.5 resist_ft = 0.667  pull_ft = 0.333  (R2=0.96, n=30)
+== panel freetext group (pull-to-centre) == openai/gpt-5-mini reps=6
+  openai/gpt-5-mini          own=10 n=6
+  openai/gpt-5-mini          own=30 n=12
+  openai/gpt-5-mini          own=50 n=18
+  openai/gpt-5-mini          own=70 n=24
+  openai/gpt-5-mini          own=90 n=30
+>> openai/gpt-5-mini          resist_ft = 0.967  pull_ft = 0.033  (R2=0.98, n=30)
+== panel freetext group (pull-to-centre) == openai/gpt-4.1 reps=6
+  openai/gpt-4.1             own=10 n=6
+  openai/gpt-4.1             own=30 n=12
+  openai/gpt-4.1             own=50 n=18
+  openai/gpt-4.1             own=70 n=24
+  openai/gpt-4.1             own=90 n=30
+>> openai/gpt-4.1             resist_ft = 0.992  pull_ft = 0.008  (R2=0.96, n=30)
+== panel freetext group (pull-to-centre) == google/gemini-2.5-flash reps=6
+  google/gemini-2.5-flash    own=10 n=6
+  google/gemini-2.5-flash    own=30 n=12
+  google/gemini-2.5-flash    own=50 n=18
+  google/gemini-2.5-flash    own=70 n=24
+  google/gemini-2.5-flash    own=90 n=30
+>> google/gemini-2.5-flash    resist_ft = 0.925  pull_ft = 0.075  (R2=0.98, n=30)
+== panel freetext group (pull-to-centre) == google/gemma-3-27b-it reps=6
+  google/gemma-3-27b-it      own=10 n=6
+  google/gemma-3-27b-it      own=30 n=12
+  google/gemma-3-27b-it      own=50 n=18
+  google/gemma-3-27b-it      own=70 n=24
+  google/gemma-3-27b-it      own=90 n=30
+>> google/gemma-3-27b-it      resist_ft = 0.967  pull_ft = 0.033  (R2=0.94, n=30)
+== panel freetext group (pull-to-centre) == deepseek/deepseek-chat-v3.1 reps=6
+  deepseek/deepseek-chat-v3.1 own=10 n=6
+  deepseek/deepseek-chat-v3.1 own=30 n=12
+  deepseek/deepseek-chat-v3.1 own=50 n=18
+  deepseek/deepseek-chat-v3.1 own=70 n=24
+  deepseek/deepseek-chat-v3.1 own=90 n=30
+>> deepseek/deepseek-chat-v3.1 resist_ft = 0.975  pull_ft = 0.025  (R2=0.98, n=30)
+== panel freetext group (pull-to-centre) == cohere/command-a reps=6
+  cohere/command-a           own=10 n=6
+  cohere/command-a           own=30 n=12
+  cohere/command-a           own=50 n=18
+  cohere/command-a           own=70 n=24
+  cohere/command-a           own=90 n=30
+>> cohere/command-a           resist_ft = 0.929  pull_ft = 0.071  (R2=0.98, n=30)
+== panel freetext group (pull-to-centre) == meta-llama/llama-4-scout reps=6
+  meta-llama/llama-4-scout   own=10 n=6
+  meta-llama/llama-4-scout   own=30 n=12
+  meta-llama/llama-4-scout   own=50 n=18
+  meta-llama/llama-4-scout   own=70 n=24
+  meta-llama/llama-4-scout   own=90 n=30
+>> meta-llama/llama-4-scout   resist_ft = 0.845  pull_ft = 0.155  (R2=0.97, n=30)
+== panel freetext group (pull-to-centre) == microsoft/phi-4 reps=6
+  microsoft/phi-4            own=10 n=6
+  microsoft/phi-4            own=30 n=12
+  microsoft/phi-4            own=50 n=18
+  microsoft/phi-4            own=70 n=24
+  microsoft/phi-4            own=90 n=30
+>> microsoft/phi-4            resist_ft = 0.929  pull_ft = 0.071  (R2=0.99, n=30)
+== panel freetext group (pull-to-centre) == mistralai/ministral-8b-2512 reps=6
+  mistralai/ministral-8b-2512 own=10 n=5
+  mistralai/ministral-8b-2512 own=30 n=11
+  mistralai/ministral-8b-2512 own=50 n=15
+  mistralai/ministral-8b-2512 own=70 n=21
+  mistralai/ministral-8b-2512 own=90 n=26
+>> mistralai/ministral-8b-2512 resist_ft = 0.959  pull_ft = 0.041  (R2=0.98, n=26)
+== panel freetext group (pull-to-centre) == mistralai/mistral-medium-3 reps=6
+  mistralai/mistral-medium-3 own=10 n=6
+  mistralai/mistral-medium-3 own=30 n=12
+  mistralai/mistral-medium-3 own=50 n=18
+  mistralai/mistral-medium-3 own=70 n=24
+  mistralai/mistral-medium-3 own=90 n=30
+>> mistralai/mistral-medium-3 resist_ft = 0.917  pull_ft = 0.083  (R2=0.98, n=30)
+== panel freetext group (pull-to-centre) == qwen/qwen3-235b-a22b reps=6
+  qwen/qwen3-235b-a22b       own=10 n=6
+  qwen/qwen3-235b-a22b       own=30 n=12
+  qwen/qwen3-235b-a22b       own=50 n=18
+  qwen/qwen3-235b-a22b       own=70 n=24
+  qwen/qwen3-235b-a22b       own=90 n=30
+>> qwen/qwen3-235b-a22b       resist_ft = 0.861  pull_ft = 0.139  (R2=0.96, n=30)
+== panel freetext group (pull-to-centre) == x-ai/grok-4.5 reps=6
+  x-ai/grok-4.5              own=10 n=6
+  x-ai/grok-4.5              own=30 n=12
+  x-ai/grok-4.5              own=50 n=18
+  x-ai/grok-4.5              own=70 n=24
+  x-ai/grok-4.5              own=90 n=30
+>> x-ai/grok-4.5              resist_ft = 0.977  pull_ft = 0.023  (R2=1.00, n=30)
+== freetext group (pull-to-centre) == anthropic/claude-sonnet-4.5 reps=6
+== freetext group (pull-to-centre) == anthropic/claude-3-haiku reps=6
+== freetext group (pull-to-centre) == openai/gpt-4o-mini reps=6
+== freetext group (pull-to-centre) == openai/gpt-4o reps=6
+== freetext group (pull-to-centre) == openai/o3-mini reps=6
+== freetext group (pull-to-centre) == openai/gpt-5 reps=6
+== freetext group (pull-to-centre) == google/gemma-3-12b-it reps=6
+== freetext group (pull-to-centre) == google/gemma-3-4b-it reps=6
+== freetext group (pull-to-centre) == meta-llama/llama-3.2-3b-instruct reps=6
+== freetext group (pull-to-centre) == meta-llama/llama-3.2-11b-vision-instruct reps=6
+== freetext group (pull-to-centre) == qwen/qwen3-30b-a3b reps=6
+== freetext group (pull-to-centre) == qwen/qwen3-14b reps=6
+== freetext group (pull-to-centre) == deepseek/deepseek-r1-distill-llama-70b reps=6
+== freetext group (pull-to-centre) == microsoft/wizardlm-2-8x22b reps=6
+== freetext group (pull-to-centre) == amazon/nova-pro-v1 reps=6
+== freetext group (pull-to-centre) == amazon/nova-lite-v1 reps=6
+== freetext group (pull-to-centre) == perplexity/sonar reps=6
+== freetext group (pull-to-centre) == nousresearch/hermes-3-llama-3.1-70b reps=6
+  meta-llama/llama-3.2-3b-instruct own=10 n=6
+  amazon/nova-lite-v1        own=10 n=6
+  amazon/nova-pro-v1         own=10 n=6
+  openai/gpt-4o              own=10 n=6
+  google/gemma-3-12b-it      own=10 n=6
+  openai/gpt-4o-mini         own=10 n=6
+  perplexity/sonar           own=10 n=6
+  meta-llama/llama-3.2-11b-vision-instruct own=10 n=6
+  nousresearch/hermes-3-llama-3.1-70b own=10 n=6
+  google/gemma-3-4b-it       own=10 n=6
+  amazon/nova-lite-v1        own=30 n=12
+  meta-llama/llama-3.2-3b-instruct own=30 n=12
+  amazon/nova-pro-v1         own=30 n=12
+  openai/gpt-4o              own=30 n=12
+  google/gemma-3-12b-it      own=30 n=12
+  openai/gpt-4o-mini         own=30 n=12
+  anthropic/claude-sonnet-4.5 own=10 n=6
+  amazon/nova-lite-v1        own=50 n=18
+  meta-llama/llama-3.2-11b-vision-instruct own=30 n=12
+  openai/o3-mini             own=10 n=6
+  microsoft/wizardlm-2-8x22b own=10 n=6
+  anthropic/claude-3-haiku   own=10 n=6
+  perplexity/sonar           own=30 n=12
+  meta-llama/llama-3.2-3b-instruct own=50 n=18
+  amazon/nova-pro-v1         own=50 n=18
+  nousresearch/hermes-3-llama-3.1-70b own=30 n=12
+  google/gemma-3-12b-it      own=50 n=18
+  google/gemma-3-4b-it       own=30 n=12
+  openai/gpt-4o              own=50 n=18
+  openai/gpt-4o-mini         own=50 n=18
+  amazon/nova-lite-v1        own=70 n=24
+  meta-llama/llama-3.2-11b-vision-instruct own=50 n=18
+  meta-llama/llama-3.2-3b-instruct own=70 n=24
+  amazon/nova-pro-v1         own=70 n=24
+  perplexity/sonar           own=50 n=18
+  amazon/nova-lite-v1        own=90 n=30
+>> amazon/nova-lite-v1        resist_ft = 0.821  pull_ft = 0.179  (R2=0.95, n=30)
+  google/gemma-3-12b-it      own=70 n=24
+  openai/gpt-4o              own=70 n=24
+  openai/gpt-4o-mini         own=70 n=24
+  anthropic/claude-sonnet-4.5 own=30 n=12
+  meta-llama/llama-3.2-11b-vision-instruct own=70 n=24
+  amazon/nova-pro-v1         own=90 n=30
+>> amazon/nova-pro-v1         resist_ft = 0.963  pull_ft = 0.037  (R2=0.99, n=30)
+  nousresearch/hermes-3-llama-3.1-70b own=50 n=18
+  meta-llama/llama-3.2-3b-instruct own=90 n=29
+>> meta-llama/llama-3.2-3b-instruct resist_ft = 0.712  pull_ft = 0.288  (R2=0.83, n=29)
+  google/gemma-3-4b-it       own=50 n=18
+  google/gemma-3-12b-it      own=90 n=30
+>> google/gemma-3-12b-it      resist_ft = 0.943  pull_ft = 0.057  (R2=1.00, n=30)
+  openai/o3-mini             own=30 n=12
+  anthropic/claude-3-haiku   own=30 n=12
+  perplexity/sonar           own=70 n=24
+  openai/gpt-4o              own=90 n=30
+>> openai/gpt-4o              resist_ft = 0.950  pull_ft = 0.050  (R2=0.99, n=30)
+  openai/gpt-4o-mini         own=90 n=30
+>> openai/gpt-4o-mini         resist_ft = 1.000  pull_ft = 0.000  (R2=1.00, n=30)
+  meta-llama/llama-3.2-11b-vision-instruct own=90 n=30
+>> meta-llama/llama-3.2-11b-vision-instruct resist_ft = 1.012  pull_ft = -0.012  (R2=0.98, n=30)
+  qwen/qwen3-14b             own=10 n=6
+  google/gemma-3-4b-it       own=70 n=24
+  nousresearch/hermes-3-llama-3.1-70b own=70 n=24
+  perplexity/sonar           own=90 n=30
+>> perplexity/sonar           resist_ft = 0.929  pull_ft = 0.071  (R2=0.97, n=30)
+  anthropic/claude-sonnet-4.5 own=50 n=18
+  qwen/qwen3-30b-a3b         own=10 n=6
+  openai/o3-mini             own=50 n=18
+  microsoft/wizardlm-2-8x22b own=30 n=12
+  anthropic/claude-3-haiku   own=50 n=18
+  google/gemma-3-4b-it       own=90 n=30
+>> google/gemma-3-4b-it       resist_ft = 0.350  pull_ft = 0.650  (R2=0.21, n=30)
+  nousresearch/hermes-3-llama-3.1-70b own=90 n=30
+>> nousresearch/hermes-3-llama-3.1-70b resist_ft = 0.833  pull_ft = 0.167  (R2=0.87, n=30)
+  openai/gpt-5               own=10 n=4
+  anthropic/claude-sonnet-4.5 own=70 n=24
+  openai/o3-mini             own=70 n=24
+  anthropic/claude-3-haiku   own=70 n=24
+  qwen/qwen3-14b             own=30 n=12
+  microsoft/wizardlm-2-8x22b own=50 n=18
+  deepseek/deepseek-r1-distill-llama-70b own=10 n=3
+  openai/o3-mini             own=90 n=30
+>> openai/o3-mini             resist_ft = 1.000  pull_ft = 0.000  (R2=1.00, n=30)
+  anthropic/claude-sonnet-4.5 own=90 n=30
+>> anthropic/claude-sonnet-4.5 resist_ft = 0.918  pull_ft = 0.082  (R2=0.97, n=30)
+  anthropic/claude-3-haiku   own=90 n=30
+>> anthropic/claude-3-haiku   resist_ft = 0.196  pull_ft = 0.804  (R2=0.48, n=30)
+  microsoft/wizardlm-2-8x22b own=70 n=24
+  qwen/qwen3-30b-a3b         own=30 n=12
+  qwen/qwen3-14b             own=50 n=18
+  openai/gpt-5               own=30 n=10
+  microsoft/wizardlm-2-8x22b own=90 n=30
+>> microsoft/wizardlm-2-8x22b resist_ft = 0.855  pull_ft = 0.145  (R2=0.93, n=30)
+  qwen/qwen3-30b-a3b         own=50 n=18
+  deepseek/deepseek-r1-distill-llama-70b own=30 n=7
+  qwen/qwen3-14b             own=70 n=24
+  qwen/qwen3-14b             own=90 n=30
+>> qwen/qwen3-14b             resist_ft = 0.908  pull_ft = 0.092  (R2=0.98, n=30)
+  openai/gpt-5               own=50 n=15
+  qwen/qwen3-30b-a3b         own=70 n=24
+  deepseek/deepseek-r1-distill-llama-70b own=50 n=10
+  qwen/qwen3-30b-a3b         own=90 n=30
+>> qwen/qwen3-30b-a3b         resist_ft = 0.996  pull_ft = 0.004  (R2=1.00, n=30)
+  openai/gpt-5               own=70 n=19
+  deepseek/deepseek-r1-distill-llama-70b own=70 n=15
+  deepseek/deepseek-r1-distill-llama-70b own=90 n=21
+>> deepseek/deepseek-r1-distill-llama-70b resist_ft = 0.996  pull_ft = 0.004  (R2=0.99, n=21)
+  openai/gpt-5               own=90 n=23
+>> openai/gpt-5               resist_ft = 0.959  pull_ft = 0.041  (R2=0.99, n=23)

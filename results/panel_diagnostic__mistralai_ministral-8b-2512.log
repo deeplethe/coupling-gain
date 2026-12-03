@@ -1,0 +1,11 @@
+== panel diagnostic == mistralai/ministral-8b-2512 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  mistralai/ministral-8b-2512    init=20 rep1 init_mean=20.0 final_mean=41.7 spread=10.0 bias=+21.7
+  mistralai/ministral-8b-2512    init=20 rep2 init_mean=20.0 final_mean=35.0 spread=20.0 bias=+15.0
+  mistralai/ministral-8b-2512    init=20 rep3 init_mean=20.0 final_mean=45.7 spread=12.0 bias=+25.7
+  mistralai/ministral-8b-2512    init=50 rep1 init_mean=50.0 final_mean=59.0 spread=20.0 bias=+9.0
+  mistralai/ministral-8b-2512    init=50 rep2 init_mean=50.0 final_mean=74.2 spread=15.0 bias=+24.2
+  mistralai/ministral-8b-2512    init=50 rep3 init_mean=50.0 final_mean=67.5 spread=10.0 bias=+17.5
+  mistralai/ministral-8b-2512    init=80 rep1 init_mean=80.0 final_mean=97.0 spread=4.0 bias=+17.0
+  mistralai/ministral-8b-2512    init=80 rep2 init_mean=80.0 final_mean=95.5 spread=14.0 bias=+15.5
+  mistralai/ministral-8b-2512    init=80 rep3 init_mean=80.0 final_mean=98.2 spread=1.0 bias=+18.2
+>> mistralai/ministral-8b-2512    slope=0.94 bias=+18.2 (R2=0.96, n=9) -> ARTIFACT

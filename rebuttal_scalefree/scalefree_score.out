@@ -1,0 +1,24 @@
+model                                         cond                          p_ft  reps  final spreads -> mean
+qwen/qwen-2.5-7b-instruct                     ba/m2/N20/siliconflow       +0.512     5  30,35,38,30,33 -> 33.2
+qwen/qwen-2.5-7b-instruct                     ba/m2/N20                   +0.512     5  30,20,26,37,33 -> 29.2
+mistralai/mistral-large                       ba/m2/N20                   +0.463     5  42,38,46,40,25 -> 38.2
+anthropic/claude-haiku-4.5                    ba/m2/N20                   +0.333     5  28,27,23,23,25 -> 25.2
+meta-llama/llama-3.2-3b-instruct              ba/m2/N20                   +0.288     5  54,33,40,63,30 -> 44.0
+google/gemma-2-27b-it                         ba/m2/N20                   +0.137     5  42,40,28,40,40 -> 38.0
+mistralai/mistral-small-24b-instruct-2501     ba/m2/N20                   +0.105     5  67,70,68,75,65 -> 69.0
+qwen/qwen-2.5-72b-instruct                    ba/m2/N20/siliconflow       +0.096     5  66,70,63,70,61 -> 66.0
+qwen/qwen3-14b                                ba/m2/N20/siliconflow       +0.092     5  50,34,30,50,45 -> 41.8
+deepseek/deepseek-chat                        ba/m2/N20/siliconflow       +0.092     5  61,50,67,56,50 -> 56.8
+qwen/qwen3-14b                                ba/m2/N20                   +0.092     5  76,80,76,80,68 -> 76.0
+google/gemma-3-27b-it                         ba/m2/N20                   +0.033     5  77,63,70,65,58 -> 66.6
+openai/gpt-4o-mini                            ba/m2/N20                   +0.000     5  80,80,80,80,80 -> 80.0
+meta-llama/llama-3.1-70b-instruct             ba/m2/N20                   -0.102     5  80,80,82,82,84 -> 81.6
+
+PREREGISTERED (OpenRouter runs only): n=10  Spearman rho=-0.879  one-sided perm p=0.0008  Pearson r=-0.866
+   top-5 p_ft mean spread 34.9 vs bottom-5 74.6 -> separation holds
+
+SiliconFlow runs (provider differs from p_ft measurement; 2 of 4 not preregistered): n=4  Spearman rho=-0.316  one-sided perm p=0.3371  Pearson r=-0.731
+   top-2 p_ft mean spread 49.6 vs bottom-2 49.3 -> separation FAILS
+
+ALL runs pooled (exploratory): n=14  Spearman rho=-0.849  one-sided perm p=0.0001  Pearson r=-0.826
+   top-7 p_ft mean spread 39.5 vs bottom-7 67.0 -> separation holds

@@ -1,0 +1,8 @@
+== cross-topic (B: university research-vs-teaching) == google/gemini-3.5-flash
+== p_ft(B) == google/gemini-3.5-flash reps=6
+  google/gemini-3.5-flash        own=10 n=6
+  google/gemini-3.5-flash        own=30 n=12
+  google/gemini-3.5-flash        own=50 n=18
+  google/gemini-3.5-flash        own=70 n=24
+  google/gemini-3.5-flash        own=90 n=30
+>> google/gemini-3.5-flash        pft_B = 0.000  (resist=1.000, R2=1.00, n=30)

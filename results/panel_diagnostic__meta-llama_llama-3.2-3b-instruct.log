@@ -1,0 +1,11 @@
+== panel diagnostic == meta-llama/llama-3.2-3b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-3.2-3b-instruct init=20 rep1 init_mean=20.0 final_mean=60.8 spread=69.0 bias=+40.8
+  meta-llama/llama-3.2-3b-instruct init=20 rep2 init_mean=20.0 final_mean=42.5 spread=7.0 bias=+22.5
+  meta-llama/llama-3.2-3b-instruct init=20 rep3 init_mean=20.0 final_mean=74.0 spread=20.0 bias=+54.0
+  meta-llama/llama-3.2-3b-instruct init=50 rep1 init_mean=50.0 final_mean=71.5 spread=25.0 bias=+21.5
+  meta-llama/llama-3.2-3b-instruct init=50 rep2 init_mean=50.0 final_mean=81.8 spread=27.0 bias=+31.8
+  meta-llama/llama-3.2-3b-instruct init=50 rep3 init_mean=50.0 final_mean=75.2 spread=12.0 bias=+25.2
+  meta-llama/llama-3.2-3b-instruct init=80 rep1 init_mean=80.0 final_mean=93.8 spread=11.0 bias=+13.8
+  meta-llama/llama-3.2-3b-instruct init=80 rep2 init_mean=80.0 final_mean=95.2 spread=6.0 bias=+15.2
+  meta-llama/llama-3.2-3b-instruct init=80 rep3 init_mean=80.0 final_mean=98.0 spread=3.0 bias=+18.0
+>> meta-llama/llama-3.2-3b-instruct slope=0.61 bias=+27.0 (R2=0.78, n=9) -> ARTIFACT

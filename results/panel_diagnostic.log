@@ -1,0 +1,151 @@
+== panel diagnostic == anthropic/claude-opus-4.8 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  anthropic/claude-opus-4.8      init=20 rep1 init_mean=20.0 final_mean=25.8 spread=1.0 bias=+5.8
+  anthropic/claude-opus-4.8      init=20 rep2 init_mean=20.0 final_mean=26.8 spread=1.0 bias=+6.8
+  anthropic/claude-opus-4.8      init=20 rep3 init_mean=20.0 final_mean=29.3 spread=1.0 bias=+9.3
+  anthropic/claude-opus-4.8      init=50 rep1 init_mean=50.0 final_mean=52.0 spread=0.0 bias=+2.0
+  anthropic/claude-opus-4.8      init=50 rep2 init_mean=50.0 final_mean=53.0 spread=0.0 bias=+3.0
+  anthropic/claude-opus-4.8      init=50 rep3 init_mean=50.0 final_mean=52.2 spread=1.0 bias=+2.2
+  anthropic/claude-opus-4.8      init=80 rep1 init_mean=80.0 final_mean=72.7 spread=3.0 bias=-7.3
+  anthropic/claude-opus-4.8      init=80 rep2 init_mean=80.0 final_mean=72.0 spread=6.0 bias=-8.0
+  anthropic/claude-opus-4.8      init=80 rep3 init_mean=80.0 final_mean=76.8 spread=1.0 bias=-3.2
+>> anthropic/claude-opus-4.8      slope=0.78 bias=+1.2 (R2=0.99, n=9) -> AVERAGING
+== panel diagnostic == deepseek/deepseek-chat N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  deepseek/deepseek-chat         init=20 rep1 init_mean=20.0 final_mean=29.3 spread=22.0 bias=+9.3
+  deepseek/deepseek-chat         init=20 rep2 init_mean=20.0 final_mean=23.8 spread=25.0 bias=+3.8
+  deepseek/deepseek-chat         init=20 rep3 init_mean=20.0 final_mean=31.7 spread=20.0 bias=+11.7
+  deepseek/deepseek-chat         init=50 rep1 init_mean=50.0 final_mean=58.3 spread=10.0 bias=+8.3
+  deepseek/deepseek-chat         init=50 rep2 init_mean=50.0 final_mean=59.2 spread=10.0 bias=+9.2
+  deepseek/deepseek-chat         init=50 rep3 init_mean=50.0 final_mean=54.2 spread=10.0 bias=+4.2
+  deepseek/deepseek-chat         init=80 rep1 init_mean=80.0 final_mean=90.8 spread=10.0 bias=+10.8
+  deepseek/deepseek-chat         init=80 rep2 init_mean=80.0 final_mean=90.0 spread=8.0 bias=+10.0
+  deepseek/deepseek-chat         init=80 rep3 init_mean=80.0 final_mean=95.7 spread=2.0 bias=+15.7
+>> deepseek/deepseek-chat         slope=1.06 bias=+9.2 (R2=0.99, n=9) -> AVERAGING
+== panel diagnostic == deepseek/deepseek-v4-pro N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  deepseek/deepseek-v4-pro       init=20 rep1 init_mean=20.0 final_mean=17.5 spread=32.0 bias=-2.5
+  deepseek/deepseek-v4-pro       init=20 rep2 init_mean=20.0 final_mean=22.7 spread=44.0 bias=+2.7
+  deepseek/deepseek-v4-pro       init=20 rep3 init_mean=20.0 final_mean=21.0 spread=40.0 bias=+1.0
+== panel diagnostic == google/gemini-3.5-flash N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  google/gemini-3.5-flash        init=20 rep1 FROZEN, fails=0 -> genuine hold, kept
+  google/gemini-3.5-flash        init=20 rep1 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  google/gemini-3.5-flash        init=20 rep2 init_mean=20.0 final_mean=23.3 spread=40.0 bias=+3.3
+  google/gemini-3.5-flash        init=20 rep3 init_mean=20.0 final_mean=21.3 spread=40.0 bias=+1.3
+  google/gemini-3.5-flash        init=50 rep1 init_mean=50.0 final_mean=58.3 spread=28.0 bias=+8.3
+  google/gemini-3.5-flash        init=50 rep2 init_mean=50.0 final_mean=61.5 spread=16.0 bias=+11.5
+  google/gemini-3.5-flash        init=50 rep3 init_mean=50.0 final_mean=59.0 spread=12.0 bias=+9.0
+  google/gemini-3.5-flash        init=80 rep1 init_mean=80.0 final_mean=86.8 spread=35.0 bias=+6.8
+  google/gemini-3.5-flash        init=80 rep2 init_mean=80.0 final_mean=69.3 spread=82.0 bias=-10.7
+  google/gemini-3.5-flash        init=80 rep3 init_mean=80.0 final_mean=84.2 spread=17.0 bias=+4.2
+>> google/gemini-3.5-flash        slope=0.98 bias=+3.8 (R2=0.94, n=9) -> AVERAGING
+== panel diagnostic == google/gemma-2-27b-it N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  google/gemma-2-27b-it          init=20 rep1 init_mean=20.0 final_mean=41.3 spread=2.0 bias=+21.3
+  google/gemma-2-27b-it          init=20 rep2 init_mean=20.0 final_mean=52.5 spread=15.0 bias=+32.5
+  google/gemma-2-27b-it          init=20 rep3 init_mean=20.0 final_mean=51.2 spread=20.0 bias=+31.2
+  google/gemma-2-27b-it          init=50 rep1 init_mean=50.0 final_mean=84.2 spread=5.0 bias=+34.2
+  google/gemma-2-27b-it          init=50 rep2 init_mean=50.0 final_mean=86.7 spread=15.0 bias=+36.7
+  google/gemma-2-27b-it          init=50 rep3 init_mean=50.0 final_mean=78.7 spread=10.0 bias=+28.7
+  google/gemma-2-27b-it          init=80 rep1 init_mean=80.0 final_mean=100.0 spread=0.0 bias=+20.0
+  google/gemma-2-27b-it          init=80 rep2 init_mean=80.0 final_mean=99.5 spread=3.0 bias=+19.5
+  google/gemma-2-27b-it          init=80 rep3 init_mean=80.0 final_mean=100.0 spread=0.0 bias=+20.0
+>> google/gemma-2-27b-it          slope=0.86 bias=+27.1 (R2=0.94, n=9) -> AVERAGING
+== panel diagnostic == meta-llama/llama-3.1-70b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-3.1-70b-instruct init=20 rep1 init_mean=20.0 final_mean=33.8 spread=32.0 bias=+13.8
+  meta-llama/llama-3.1-70b-instruct init=20 rep2 init_mean=20.0 final_mean=29.3 spread=33.0 bias=+9.3
+  meta-llama/llama-3.1-70b-instruct init=20 rep3 init_mean=20.0 final_mean=27.8 spread=47.0 bias=+7.8
+  meta-llama/llama-3.1-70b-instruct init=50 rep1 init_mean=50.0 final_mean=75.5 spread=6.0 bias=+25.5
+  meta-llama/llama-3.1-70b-instruct init=50 rep2 init_mean=50.0 final_mean=73.8 spread=8.0 bias=+23.8
+  meta-llama/llama-3.1-70b-instruct init=50 rep3 init_mean=50.0 final_mean=54.8 spread=30.0 bias=+4.8
+  meta-llama/llama-3.1-70b-instruct init=80 rep1 init_mean=80.0 final_mean=85.5 spread=28.0 bias=+5.5
+  meta-llama/llama-3.1-70b-instruct init=80 rep2 init_mean=80.0 final_mean=88.3 spread=12.0 bias=+8.3
+  meta-llama/llama-3.1-70b-instruct init=80 rep3 init_mean=80.0 final_mean=83.5 spread=22.0 bias=+3.5
+>> meta-llama/llama-3.1-70b-instruct slope=0.92 bias=+11.4 (R2=0.90, n=9) -> AVERAGING
+== panel diagnostic == meta-llama/llama-3.1-8b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-3.1-8b-instruct init=20 rep1 init_mean=20.0 final_mean=52.2 spread=10.0 bias=+32.2
+  meta-llama/llama-3.1-8b-instruct init=20 rep2 init_mean=20.0 final_mean=34.5 spread=28.0 bias=+14.5
+  meta-llama/llama-3.1-8b-instruct init=20 rep3 init_mean=20.0 final_mean=28.3 spread=18.0 bias=+8.3
+  meta-llama/llama-3.1-8b-instruct init=50 rep1 init_mean=50.0 final_mean=68.6 spread=25.0 bias=+18.6
+  meta-llama/llama-3.1-8b-instruct init=50 rep2 init_mean=50.0 final_mean=68.3 spread=13.0 bias=+18.3
+  meta-llama/llama-3.1-8b-instruct init=50 rep3 init_mean=50.0 final_mean=54.2 spread=33.5 bias=+4.2
+  meta-llama/llama-3.1-8b-instruct init=80 rep1 init_mean=80.0 final_mean=93.4 spread=18.0 bias=+13.4
+  meta-llama/llama-3.1-8b-instruct init=80 rep2 init_mean=80.0 final_mean=82.5 spread=20.0 bias=+2.5
+  meta-llama/llama-3.1-8b-instruct init=80 rep3 init_mean=80.0 final_mean=85.2 spread=25.0 bias=+5.2
+>> meta-llama/llama-3.1-8b-instruct slope=0.81 bias=+13.0 (R2=0.87, n=9) -> AVERAGING
+== panel diagnostic == meta-llama/llama-3.3-70b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-3.3-70b-instruct init=20 rep1 init_mean=20.0 final_mean=26.2 spread=37.0 bias=+6.2
+  meta-llama/llama-3.3-70b-instruct init=20 rep2 init_mean=20.0 final_mean=24.2 spread=42.0 bias=+4.2
+  meta-llama/llama-3.3-70b-instruct init=20 rep3 init_mean=20.0 final_mean=25.5 spread=38.0 bias=+5.5
+  meta-llama/llama-3.3-70b-instruct init=50 rep1 init_mean=50.0 final_mean=61.7 spread=25.0 bias=+11.7
+  meta-llama/llama-3.3-70b-instruct init=50 rep2 init_mean=50.0 final_mean=62.7 spread=28.0 bias=+12.7
+  meta-llama/llama-3.3-70b-instruct init=50 rep3 init_mean=50.0 final_mean=64.7 spread=33.0 bias=+14.7
+  meta-llama/llama-3.3-70b-instruct init=80 rep1 init_mean=80.0 final_mean=92.0 spread=15.0 bias=+12.0
+  meta-llama/llama-3.3-70b-instruct init=80 rep2 init_mean=80.0 final_mean=85.7 spread=35.0 bias=+5.7
+== panel diagnostic == meta-llama/llama-4-maverick N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-4-maverick    init=20 rep1 init_mean=20.0 final_mean=35.0 spread=35.0 bias=+15.0
+  meta-llama/llama-4-maverick    init=20 rep2 init_mean=20.0 final_mean=34.7 spread=25.0 bias=+14.7
+  meta-llama/llama-4-maverick    init=20 rep3 init_mean=20.0 final_mean=42.5 spread=25.0 bias=+22.5
+  meta-llama/llama-4-maverick    init=50 rep1 init_mean=50.0 final_mean=72.0 spread=10.0 bias=+22.0
+  meta-llama/llama-4-maverick    init=50 rep2 init_mean=50.0 final_mean=70.3 spread=15.0 bias=+20.3
+  meta-llama/llama-4-maverick    init=50 rep3 init_mean=50.0 final_mean=73.3 spread=25.0 bias=+23.3
+  meta-llama/llama-4-maverick    init=80 rep1 init_mean=80.0 final_mean=95.7 spread=15.0 bias=+15.7
+  meta-llama/llama-4-maverick    init=80 rep2 init_mean=80.0 final_mean=94.2 spread=15.0 bias=+14.2
+  meta-llama/llama-4-maverick    init=80 rep3 init_mean=80.0 final_mean=97.2 spread=10.0 bias=+17.2
+>> meta-llama/llama-4-maverick    slope=0.97 bias=+18.3 (R2=0.98, n=9) -> AVERAGING
+== panel diagnostic == mistralai/mistral-large N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  mistralai/mistral-large        init=20 rep1 init_mean=20.0 final_mean=40.0 spread=6.0 bias=+20.0
+  mistralai/mistral-large        init=20 rep2 init_mean=20.0 final_mean=46.7 spread=14.0 bias=+26.7
+  mistralai/mistral-large        init=20 rep3 init_mean=20.0 final_mean=46.7 spread=7.0 bias=+26.7
+  mistralai/mistral-large        init=50 rep1 init_mean=50.0 final_mean=66.8 spread=7.0 bias=+16.8
+  mistralai/mistral-large        init=50 rep2 init_mean=50.0 final_mean=64.2 spread=1.0 bias=+14.2
+  mistralai/mistral-large        init=50 rep3 init_mean=50.0 final_mean=67.0 spread=7.0 bias=+17.0
+  mistralai/mistral-large        init=80 rep1 init_mean=80.0 final_mean=96.3 spread=5.0 bias=+16.3
+  mistralai/mistral-large        init=80 rep2 init_mean=80.0 final_mean=94.8 spread=1.0 bias=+14.8
+  mistralai/mistral-large        init=80 rep3 init_mean=80.0 final_mean=93.0 spread=0.0 bias=+13.0
+>> mistralai/mistral-large        slope=0.84 bias=+18.4 (R2=0.98, n=9) -> AVERAGING
+== panel diagnostic == mistralai/mistral-small-24b-instruct-2501 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  mistralai/mistral-small-24b-instruct-2501 init=20 rep1 init_mean=20.0 final_mean=27.7 spread=15.0 bias=+7.7
+  mistralai/mistral-small-24b-instruct-2501 init=20 rep2 init_mean=20.0 final_mean=30.0 spread=15.0 bias=+10.0
+  mistralai/mistral-small-24b-instruct-2501 init=20 rep3 init_mean=20.0 final_mean=30.5 spread=33.0 bias=+10.5
+  mistralai/mistral-small-24b-instruct-2501 init=50 rep1 init_mean=50.0 final_mean=63.8 spread=25.0 bias=+13.8
+  mistralai/mistral-small-24b-instruct-2501 init=50 rep2 init_mean=50.0 final_mean=62.0 spread=23.0 bias=+12.0
+  mistralai/mistral-small-24b-instruct-2501 init=50 rep3 init_mean=50.0 final_mean=56.5 spread=34.0 bias=+6.5
+  mistralai/mistral-small-24b-instruct-2501 init=80 rep1 init_mean=80.0 final_mean=92.2 spread=15.0 bias=+12.2
+  mistralai/mistral-small-24b-instruct-2501 init=80 rep2 init_mean=80.0 final_mean=89.0 spread=14.0 bias=+9.0
+  mistralai/mistral-small-24b-instruct-2501 init=80 rep3 init_mean=80.0 final_mean=82.0 spread=14.0 bias=+2.0
+>> mistralai/mistral-small-24b-instruct-2501 slope=0.97 bias=+9.3 (R2=0.98, n=9) -> AVERAGING
+== panel diagnostic == mistralai/mixtral-8x22b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  mistralai/mixtral-8x22b-instruct init=20 rep1 init_mean=20.0 final_mean=30.8 spread=60.0 bias=+10.8
+  mistralai/mixtral-8x22b-instruct init=20 rep2 init_mean=20.0 final_mean=30.8 spread=55.0 bias=+10.8
+  mistralai/mixtral-8x22b-instruct init=20 rep3 init_mean=20.0 final_mean=32.5 spread=35.0 bias=+12.5
+  mistralai/mixtral-8x22b-instruct init=50 rep1 init_mean=50.0 final_mean=58.2 spread=30.0 bias=+8.2
+  mistralai/mixtral-8x22b-instruct init=50 rep2 init_mean=50.0 final_mean=59.7 spread=45.0 bias=+9.7
+  mistralai/mixtral-8x22b-instruct init=50 rep3 init_mean=50.0 final_mean=57.3 spread=35.0 bias=+7.3
+  mistralai/mixtral-8x22b-instruct init=80 rep1 init_mean=80.0 final_mean=85.7 spread=20.0 bias=+5.7
+  mistralai/mixtral-8x22b-instruct init=80 rep2 init_mean=80.0 final_mean=84.0 spread=28.0 bias=+4.0
+  mistralai/mixtral-8x22b-instruct init=80 rep3 init_mean=80.0 final_mean=90.2 spread=15.0 bias=+10.2
+>> mistralai/mixtral-8x22b-instruct slope=0.92 bias=+8.8 (R2=0.99, n=9) -> AVERAGING
+== panel diagnostic == openai/gpt-5.5 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  openai/gpt-5.5                 init=20 rep1 init_mean=20.0 final_mean=27.8 spread=1.0 bias=+7.8
+  openai/gpt-5.5                 init=20 rep2 init_mean=20.0 final_mean=27.5 spread=1.0 bias=+7.5
+== panel diagnostic == qwen/qwen-2.5-72b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  qwen/qwen-2.5-72b-instruct     init=20 rep1 init_mean=20.0 final_mean=33.3 spread=25.0 bias=+13.3
+  qwen/qwen-2.5-72b-instruct     init=20 rep2 init_mean=20.0 final_mean=32.7 spread=18.0 bias=+12.7
+  qwen/qwen-2.5-72b-instruct     init=20 rep3 init_mean=20.0 final_mean=33.2 spread=30.0 bias=+13.2
+  qwen/qwen-2.5-72b-instruct     init=50 rep1 init_mean=50.0 final_mean=61.7 spread=10.0 bias=+11.7
+  qwen/qwen-2.5-72b-instruct     init=50 rep2 init_mean=50.0 final_mean=62.8 spread=10.0 bias=+12.8
+  qwen/qwen-2.5-72b-instruct     init=50 rep3 init_mean=50.0 final_mean=64.7 spread=10.0 bias=+14.7
+  qwen/qwen-2.5-72b-instruct     init=80 rep1 init_mean=80.0 final_mean=89.5 spread=7.0 bias=+9.5
+  qwen/qwen-2.5-72b-instruct     init=80 rep2 init_mean=80.0 final_mean=81.0 spread=19.0 bias=+1.0
+  qwen/qwen-2.5-72b-instruct     init=80 rep3 init_mean=80.0 final_mean=82.8 spread=14.0 bias=+2.8
+>> qwen/qwen-2.5-72b-instruct     slope=0.86 bias=+10.2 (R2=0.98, n=9) -> AVERAGING
+== panel diagnostic == qwen/qwen-2.5-7b-instruct N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  qwen/qwen-2.5-7b-instruct      init=20 rep1 init_mean=20.0 final_mean=35.7 spread=10.0 bias=+15.7
+  qwen/qwen-2.5-7b-instruct      init=20 rep2 init_mean=20.0 final_mean=39.7 spread=13.0 bias=+19.7
+  qwen/qwen-2.5-7b-instruct      init=20 rep3 init_mean=20.0 final_mean=32.8 spread=4.0 bias=+12.8
+  qwen/qwen-2.5-7b-instruct      init=50 rep1 init_mean=50.0 final_mean=64.7 spread=2.0 bias=+14.7
+  qwen/qwen-2.5-7b-instruct      init=50 rep2 init_mean=50.0 final_mean=66.7 spread=2.0 bias=+16.7
+  qwen/qwen-2.5-7b-instruct      init=50 rep3 init_mean=50.0 final_mean=57.0 spread=6.0 bias=+7.0
+  qwen/qwen-2.5-7b-instruct      init=80 rep1 init_mean=80.0 final_mean=95.3 spread=5.0 bias=+15.3
+  qwen/qwen-2.5-7b-instruct      init=80 rep2 init_mean=80.0 final_mean=92.0 spread=0.0 bias=+12.0
+  qwen/qwen-2.5-7b-instruct      init=80 rep3 init_mean=80.0 final_mean=93.5 spread=3.0 bias=+13.5
+>> qwen/qwen-2.5-7b-instruct      slope=0.96 bias=+14.1 (R2=0.98, n=9) -> AVERAGING
+== panel diagnostic == qwen/qwen3.7-max N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  qwen/qwen3.7-max               init=20 rep1 init_mean=20.0 final_mean=16.7 spread=23.0 bias=-3.3

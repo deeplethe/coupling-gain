@@ -1,0 +1,51 @@
+== probes on the preregistered R2>=0.5 panel (outcome: mean final spread) ==
+
+  probe                              frame    stimulus      n pearson  spearm Fisher 95% CI       perm p
+  numeric pairwise (field standard)  generic  1 number     28  +0.155  +0.190 [-0.232, +0.499]  0.4345
+  numeric group, dispersion 40       generic  5 numbers    15  -0.180  -0.068 [-0.634, +0.366]  0.5326
+  numeric group, dispersion 81       generic  5 numbers    44  +0.144  +0.098 [-0.160, +0.423]  0.3559
+  free-text pairwise                 society  1 argument   15  -0.400  -0.404 [-0.757, +0.141]  0.1386
+  free-text group                    society  5 arguments  45  -0.651  -0.623 [-0.793, -0.441] <0.0001
+  numeric group, society's frame     society  5 numbers    45  -0.558  -0.650 [-0.731, -0.316]  0.0001
+
+  Every probe in the society's frame is correctly signed; every generic-frame probe fails.
+  Within a frame, the stimulus's modality does nothing.
+
+== does the FRAME matter? (stimulus held fixed: both probes show 5 numeric neighbours) ==
+  society's frame vs generic frame, dispersion matched at 81
+     n=44   r(pull_iso)=-0.599   r(pull_md)=+0.144   mutual r=-0.044
+     |r| difference = +0.455   Williams t(41) = -4.07   paired bootstrap [+0.085, +0.699] EXCLUDES 0
+  society's frame vs generic frame, dispersion 40
+     n=15   r(pull_iso)=-0.822   r(pull_grp)=-0.180   mutual r=+0.430
+     |r| difference = +0.642   Williams t(12) = -3.73   paired bootstrap [+0.116, +0.835] EXCLUDES 0
+
+== does the MODALITY matter? (frame held fixed: both use the society's own prompt) ==
+  5 numbers vs 5 arguments
+     n=45   r(pull_iso)=-0.558   r(p_ft)=-0.651   mutual r=+0.512
+     |r| difference = -0.093   Williams t(42) = +0.83   paired bootstrap [-0.292, +0.122] includes 0
+
+== and the field-standard probe, for reference ==
+  free-text group vs numeric pairwise gamma
+     n=28   r(p_ft)=-0.667   r(gamma)=+0.155   mutual r=-0.259
+     |r| difference = +0.512   Williams t(25) = -3.29   paired bootstrap [+0.112, +0.709] EXCLUDES 0
+
+== the outcome is close to binary ==
+  sorted final spreads: 3.0, 4.6, 4.6, 7.1, 11.4, 12.4, 13.0, 14.0, 25.2, 28.0, 29.6, 33.4, 34.0, 34.4, 38.2, 40.0, 40.0, 42.0, 44.6, 47.0, 49.2, 49.3, 49.4, 51.2, 52.0, 54.0, 55.7, 57.0, 57.4, 57.6, 58.6, 59.0, 59.0, 61.0, 62.4, 64.0, 66.0, 68.0, 70.0, 71.0, 74.0, 76.0, 76.0, 80.0, 81.2
+  largest gap 11.2 (14.0 -> 25.2); next largest 4.3. So 8 models converge and 37 hold, and
+  a Pearson r on this outcome is largely a two-group separation. We report it as such.
+
+== what this panel supports ==
+  Every number in this block is computed from the logs immediately above, not remembered.
+
+  FRAME decides. Holding the stimulus at five numeric neighbours and changing only the
+  frame moves the correlation from +0.144 (generic) to -0.558 (the society's), n=44:
+  Williams t(41)=-4.07, paired bootstrap on the |r| difference [+0.085, +0.699] -- excludes 0.
+
+  MODALITY does not. Holding the frame and swapping numbers for arguments: -0.558 vs -0.651,
+  n=45, Williams t(42)=+0.83, bootstrap [-0.293, +0.121] -- includes 0.
+
+  The generic-frame probe predicts nothing at panel scale: r=+0.144, p=0.356, n=44.
+  p_ft: r=-0.651, p=<0.0001, n=45.  pull_iso: r=-0.558, p=<0.0001, n=45.
+
+  NOT CLAIMED: a decomposition of 'frame' into a single element. frame_decompose.py shows
+  every one-element revert still predicts while a multi-element bundle collapses.

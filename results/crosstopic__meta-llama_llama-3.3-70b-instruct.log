@@ -1,0 +1,6 @@
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-3.3-70b-instruct
+== p_ft(B) == meta-llama/llama-3.3-70b-instruct reps=6
+  meta-llama/llama-3.3-70b-instruct own=10 n=6
+  meta-llama/llama-3.3-70b-instruct own=30 n=12
+  meta-llama/llama-3.3-70b-instruct own=50 n=18
+  meta-llama/llama-3.3-70b-instruct own=70 n=24

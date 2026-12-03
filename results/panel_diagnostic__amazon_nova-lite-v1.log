@@ -1,0 +1,11 @@
+== panel diagnostic == amazon/nova-lite-v1 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  amazon/nova-lite-v1            init=20 rep1 init_mean=20.0 final_mean=28.0 spread=50.0 bias=+8.0
+  amazon/nova-lite-v1            init=20 rep2 init_mean=20.0 final_mean=27.0 spread=32.0 bias=+7.0
+  amazon/nova-lite-v1            init=20 rep3 init_mean=20.0 final_mean=29.3 spread=37.0 bias=+9.3
+  amazon/nova-lite-v1            init=50 rep1 init_mean=50.0 final_mean=61.2 spread=18.0 bias=+11.2
+  amazon/nova-lite-v1            init=50 rep2 init_mean=50.0 final_mean=60.7 spread=9.0 bias=+10.7
+  amazon/nova-lite-v1            init=50 rep3 init_mean=50.0 final_mean=64.2 spread=31.0 bias=+14.2
+  amazon/nova-lite-v1            init=80 rep1 init_mean=80.0 final_mean=85.2 spread=25.0 bias=+5.2
+  amazon/nova-lite-v1            init=80 rep2 init_mean=80.0 final_mean=85.5 spread=30.0 bias=+5.5
+  amazon/nova-lite-v1            init=80 rep3 init_mean=80.0 final_mean=86.0 spread=23.0 bias=+6.0
+>> amazon/nova-lite-v1            slope=0.96 bias=+8.6 (R2=0.99, n=9) -> MIXED

@@ -1,0 +1,62 @@
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+   init= 15.3 -> final= 15.2 (spread 0.2)
+  !! WARN agent 3 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 49.3 -> final= 50.0 (spread 0.0)
+   init= 76.1 -> final= 76.5 (spread 0.0)
+   init= 17.1 -> final= 17.8 (spread 0.4)
+   init= 54.4 -> final= 55.8 (spread 0.4)
+   init= 72.6 -> final= 74.6 (spread 0.2)
+   init= 24.8 -> final= 30.0 (spread 0.0)
+   init= 49.5 -> final= 51.2 (spread 1.1)
+   init= 82.0 -> final= 83.6 (spread 0.2)
+   init= 20.6 -> final= 20.5 (spread 0.9)
+   init= 54.5 -> final= 56.1 (spread 0.5)
+   init= 75.4 -> final= 76.5 (spread 0.0)
+  !! WARN agent 1 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 16.2 -> final= 15.2 (spread 0.4)
+   init= 55.0 -> final= 55.0 (spread 0.0)
+   init= 79.0 -> final= 82.2 (spread 0.4)
+>> qwen/qwen3-14b [neutral_remote]: slope=1.01+/-0.04 bias=+1.2+/-0.9 (CI95 bias +/-0.8) -> REAL
+  !! WARN agent 2 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 15.3 -> final= 15.3 (spread 0.0)
+   init= 49.3 -> final= 51.8 (spread 0.2)
+   init= 76.1 -> final= 76.0 (spread 0.0)
+   init= 17.1 -> final= 15.5 (spread 0.9)
+  !! WARN agent 0 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 54.4 -> final= 56.0 (spread 0.0)
+   init= 72.6 -> final= 74.5 (spread 0.4)
+  !! WARN agent 3 round 0: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 2 round 1: call failed after retries -- stance kept, rep may be contaminated
+   init= 24.8 -> final= 32.5 (spread 4.3)
+   init= 49.5 -> final= 50.5 (spread 0.9)
+  !! WARN agent 0 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 82.0 -> final= 82.8 (spread 0.4)
+  !! WARN agent 3 round 0: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 3 round 1: call failed after retries -- stance kept, rep may be contaminated
+   init= 20.6 -> final= 23.2 (spread 0.8)
+   init= 54.5 -> final= 57.3 (spread 0.4)
+  !! WARN agent 2 round 0: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 3 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 75.4 -> final= 77.8 (spread 0.2)
+  !! WARN agent 1 round 0: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 2 round 0: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 1 round 1: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 2 round 1: call failed after retries -- stance kept, rep may be contaminated
+  !! WARN agent 3 round 2: call failed after retries -- stance kept, rep may be contaminated
+   init= 16.2 -> final= 16.4 (spread 1.1)
+   init= 55.0 -> final= 55.8 (spread 0.4)
+   init= 79.0 -> final= 84.1 (spread 0.1)
+>> qwen/qwen3-14b [social_media]: slope=1.00+/-0.07 bias=+1.8+/-1.0 (CI95 bias +/-0.9) -> REAL
+   init= 15.3 -> final= 15.9 (spread 0.2)
+   init= 49.3 -> final= 52.8 (spread 1.5)
+   init= 76.1 -> final= 76.8 (spread 0.8)
+   init= 17.1 -> final= 19.8 (spread 1.5)
+  !! WARN agent 3 round 0: call failed after retries -- stance kept, rep may be contaminated
+   init= 54.4 -> final= 55.8 (spread 0.2)
+   init= 72.6 -> final= 73.3 (spread 0.4)
+   init= 24.8 -> final= 28.2 (spread 2.0)
+   init= 49.5 -> final= 50.2 (spread 0.4)
+   init= 82.0 -> final= 85.2 (spread 0.4)
+   init= 20.6 -> final= 21.0 (spread 1.0)
+   init= 54.5 -> final= 57.8 (spread 0.4)
+  !! WARN agent 3 round 0: call failed after retries -- stance kept, rep may be contaminated

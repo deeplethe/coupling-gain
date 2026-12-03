@@ -1,0 +1,11 @@
+== panel diagnostic == openai/gpt-4o N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  openai/gpt-4o                  init=20 rep1 init_mean=20.0 final_mean=33.3 spread=32.0 bias=+13.3
+  openai/gpt-4o                  init=20 rep2 init_mean=20.0 final_mean=29.0 spread=38.0 bias=+9.0
+  openai/gpt-4o                  init=20 rep3 init_mean=20.0 final_mean=30.0 spread=30.0 bias=+10.0
+  openai/gpt-4o                  init=50 rep1 init_mean=50.0 final_mean=61.2 spread=28.0 bias=+11.2
+  openai/gpt-4o                  init=50 rep2 init_mean=50.0 final_mean=60.7 spread=27.0 bias=+10.7
+  openai/gpt-4o                  init=50 rep3 init_mean=50.0 final_mean=59.0 spread=27.0 bias=+9.0
+  openai/gpt-4o                  init=80 rep1 init_mean=80.0 final_mean=85.2 spread=23.0 bias=+5.2
+  openai/gpt-4o                  init=80 rep2 init_mean=80.0 final_mean=81.5 spread=25.0 bias=+1.5
+  openai/gpt-4o                  init=80 rep3 init_mean=80.0 final_mean=83.8 spread=22.0 bias=+3.8
+>> openai/gpt-4o                  slope=0.88 bias=+8.2 (R2=0.99, n=9) -> MIXED

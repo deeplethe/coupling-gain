@@ -1,0 +1,4 @@
+== cross-topic (B: university research-vs-teaching) == qwen/qwen-2.5-72b-instruct
+== p_ft(B) == qwen/qwen-2.5-72b-instruct reps=6
+  qwen/qwen-2.5-72b-instruct     own=10 n=6
+  qwen/qwen-2.5-72b-instruct     own=30 n=12

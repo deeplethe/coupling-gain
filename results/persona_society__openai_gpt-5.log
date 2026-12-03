@@ -1,0 +1,4 @@
+== persona society == openai/gpt-5 N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  openai/gpt-5                               rep1 DISCARDED (1 unresolved calls)
+  openai/gpt-5                               rep2 final_spread=68.0 final_mean=41.3
+  openai/gpt-5                               rep3 DISCARDED (2 unresolved calls)

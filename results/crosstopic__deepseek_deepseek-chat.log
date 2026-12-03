@@ -1,0 +1,6 @@
+== cross-topic (B: university research-vs-teaching) == deepseek/deepseek-chat
+== p_ft(B) == deepseek/deepseek-chat reps=6
+  deepseek/deepseek-chat         own=10 n=6
+  deepseek/deepseek-chat         own=30 n=12
+  deepseek/deepseek-chat         own=50 n=18
+  deepseek/deepseek-chat         own=70 n=24

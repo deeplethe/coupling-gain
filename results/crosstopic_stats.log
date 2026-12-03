@@ -1,0 +1,20 @@
+== cross-topic transfer: does p_ft measured on transit forecast UNIVERSITY societies? ==
+   topic A = city transit budget; topic B = university research vs teaching.
+   Same 0-100 scale, same town-hall, same N=6, T=4, same initialisation. Semantically
+   unrelated. If p_ft were the one-step contraction rate of the topic-A map, it could not
+   forecast a different map's limit.
+
+>> p_ft(A) -> spread(B)   full panel         n=16  rho=-0.663  pearson=-0.634  perm p=0.0058  Fisher95=[-0.872,-0.249]
+>> p_ft(A) -> spread(B)   open-weight only   n=11  rho=-0.624  pearson=-0.624  perm p=0.0428  Fisher95=[-0.891,-0.039]
+
+>> within-topic baseline: p_ft(B) -> spread(B)   n=16  rho=-0.756  perm p=0.0010
+   this is the near-tautological version. Cross-topic approaching it is the finding.
+
+>> is the coupling itself stable across topics? p_ft(A) vs p_ft(B)   n=16  r=+0.730
+
+== the hygiene rule, and what it is worth ==
+   This log keeps 2 frozen-but-zero-failure runs as genuine holds, matching the rule the
+   headline societies use. An earlier version of crosstopic.py discarded frozen trajectories
+   on sight, which dropped Mixtral-8x22B -- the panel's acknowledged outlier, high p_ft yet
+   holds -- and reported rho=-0.81 / -0.88 instead. Same data, two rules, and only one of
+   them was the rule we described. The numbers above use the described one.

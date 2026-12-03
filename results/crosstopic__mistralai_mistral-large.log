@@ -1,0 +1,5 @@
+== cross-topic (B: university research-vs-teaching) == mistralai/mistral-large
+== p_ft(B) == mistralai/mistral-large reps=6
+  mistralai/mistral-large        own=10 n=6
+  mistralai/mistral-large        own=30 n=12
+  mistralai/mistral-large        own=50 n=18

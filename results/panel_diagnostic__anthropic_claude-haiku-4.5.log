@@ -1,0 +1,11 @@
+== panel diagnostic == anthropic/claude-haiku-4.5 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  anthropic/claude-haiku-4.5     init=20 rep1 init_mean=20.0 final_mean=41.2 spread=10.0 bias=+21.2
+  anthropic/claude-haiku-4.5     init=20 rep2 init_mean=20.0 final_mean=46.0 spread=14.0 bias=+26.0
+  anthropic/claude-haiku-4.5     init=20 rep3 init_mean=20.0 final_mean=41.0 spread=10.0 bias=+21.0
+  anthropic/claude-haiku-4.5     init=50 rep1 init_mean=50.0 final_mean=63.0 spread=2.0 bias=+13.0
+  anthropic/claude-haiku-4.5     init=50 rep2 init_mean=50.0 final_mean=60.8 spread=1.0 bias=+10.8
+  anthropic/claude-haiku-4.5     init=50 rep3 init_mean=50.0 final_mean=62.7 spread=2.0 bias=+12.7
+  anthropic/claude-haiku-4.5     init=80 rep1 init_mean=80.0 final_mean=86.8 spread=4.0 bias=+6.8
+  anthropic/claude-haiku-4.5     init=80 rep2 init_mean=80.0 final_mean=84.2 spread=2.0 bias=+4.2
+  anthropic/claude-haiku-4.5     init=80 rep3 init_mean=80.0 final_mean=88.7 spread=4.0 bias=+8.7
+>> anthropic/claude-haiku-4.5     slope=0.73 bias=+13.8 (R2=0.99, n=9) -> MIXED

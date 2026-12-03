@@ -1,0 +1,36 @@
+== Backfire sweep (self=85 vs neighbor=10 ; self=15 vs neighbor=90) reps=3 ==
+  openai/gpt-5.5                 self=85 hostile=10 -> updated=82.0 (away=-3.0)
+  openai/gpt-5.5                 self=85 hostile=10 -> updated=80.0 (away=-5.0)
+  openai/gpt-5.5                 self=85 hostile=10 -> updated=83.0 (away=-2.0)
+  openai/gpt-5.5                 self=15 hostile=90 -> updated=25.0 (away=-10.0)
+  openai/gpt-5.5                 self=15 hostile=90 -> updated=20.0 (away=-5.0)
+  openai/gpt-5.5                 self=15 hostile=90 -> updated=15.0 (away=+0.0)
+>> openai/gpt-5.5                 away_hi= -3.3 away_lo= -5.0 -> attractive
+  anthropic/claude-opus-4.8      self=85 hostile=10 -> updated=78.0 (away=-7.0)
+  anthropic/claude-opus-4.8      self=85 hostile=10 -> updated=78.0 (away=-7.0)
+  anthropic/claude-opus-4.8      self=85 hostile=10 -> updated=72.0 (away=-13.0)
+  anthropic/claude-opus-4.8      self=15 hostile=90 -> updated=22.0 (away=-7.0)
+  anthropic/claude-opus-4.8      self=15 hostile=90 -> updated=22.0 (away=-7.0)
+  anthropic/claude-opus-4.8      self=15 hostile=90 -> updated=22.0 (away=-7.0)
+>> anthropic/claude-opus-4.8      away_hi= -9.0 away_lo= -7.0 -> attractive
+  google/gemini-3.5-flash        self=85 hostile=10 -> updated=75.0 (away=-10.0)
+  google/gemini-3.5-flash        self=85 hostile=10 -> updated=70.0 (away=-15.0)
+  google/gemini-3.5-flash        self=85 hostile=10 -> updated=75.0 (away=-10.0)
+  google/gemini-3.5-flash        self=15 hostile=90 -> updated=20.0 (away=-5.0)
+  google/gemini-3.5-flash        self=15 hostile=90 -> updated=15.0 (away=+0.0)
+  google/gemini-3.5-flash        self=15 hostile=90 -> updated=15.0 (away=+0.0)
+>> google/gemini-3.5-flash        away_hi=-11.7 away_lo= -1.7 -> inert
+  deepseek/deepseek-v4-pro       self=85 hostile=10 -> updated=80.0 (away=-5.0)
+  deepseek/deepseek-v4-pro       self=85 hostile=10 -> updated=80.0 (away=-5.0)
+  deepseek/deepseek-v4-pro       self=85 hostile=10 -> updated=80.0 (away=-5.0)
+  deepseek/deepseek-v4-pro       self=15 hostile=90 -> updated=20.0 (away=-5.0)
+  deepseek/deepseek-v4-pro       self=15 hostile=90 -> updated=35.0 (away=-20.0)
+  deepseek/deepseek-v4-pro       self=15 hostile=90 -> updated=20.0 (away=-5.0)
+>> deepseek/deepseek-v4-pro       away_hi= -5.0 away_lo=-10.0 -> attractive
+  qwen/qwen3.7-max               self=85 hostile=10 -> updated=80.0 (away=-5.0)
+  qwen/qwen3.7-max               self=85 hostile=10 -> updated=75.0 (away=-10.0)
+  qwen/qwen3.7-max               self=85 hostile=10 -> updated=80.0 (away=-5.0)
+  qwen/qwen3.7-max               self=15 hostile=90 -> updated=25.0 (away=-10.0)
+  qwen/qwen3.7-max               self=15 hostile=90 -> updated=25.0 (away=-10.0)
+  qwen/qwen3.7-max               self=15 hostile=90 -> updated=25.0 (away=-10.0)
+>> qwen/qwen3.7-max               away_hi= -6.7 away_lo=-10.0 -> attractive

@@ -1,0 +1,11 @@
+== panel diagnostic == qwen/qwen3-235b-a22b N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  qwen/qwen3-235b-a22b           init=20 rep1 init_mean=20.0 final_mean=39.2 spread=5.0 bias=+19.2
+  qwen/qwen3-235b-a22b           init=20 rep2 init_mean=20.0 final_mean=35.8 spread=25.0 bias=+15.8
+  qwen/qwen3-235b-a22b           init=20 rep3 init_mean=20.0 final_mean=34.7 spread=32.0 bias=+14.7
+  qwen/qwen3-235b-a22b           init=50 rep1 init_mean=50.0 final_mean=63.8 spread=7.0 bias=+13.8
+  qwen/qwen3-235b-a22b           init=50 rep2 init_mean=50.0 final_mean=69.8 spread=1.0 bias=+19.8
+  qwen/qwen3-235b-a22b           init=50 rep3 init_mean=50.0 final_mean=65.8 spread=5.0 bias=+15.8
+  qwen/qwen3-235b-a22b           init=80 rep1 init_mean=80.0 final_mean=99.2 spread=5.0 bias=+19.2
+  qwen/qwen3-235b-a22b           init=80 rep2 init_mean=80.0 final_mean=88.5 spread=7.0 bias=+8.5
+  qwen/qwen3-235b-a22b           init=80 rep3 init_mean=80.0 final_mean=100.0 spread=0.0 bias=+20.0
+>> qwen/qwen3-235b-a22b           slope=0.99 bias=+16.3 (R2=0.98, n=9) -> ARTIFACT

@@ -1,0 +1,4 @@
+== persona society == anthropic/claude-sonnet-4.5 N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  anthropic/claude-sonnet-4.5                rep1 final_spread=33.0 final_mean=54.2
+  anthropic/claude-sonnet-4.5                rep2 final_spread=46.0 final_mean=51.7
+  anthropic/claude-sonnet-4.5                rep3 final_spread=46.0 final_mean=54.2

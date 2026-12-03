@@ -1,0 +1,18 @@
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+   init= 15.3 -> final= 15.4 (spread 0.2)
+   init= 49.3 -> final= 51.2 (spread 0.8)
+   init= 76.1 -> final= 76.4 (spread 0.2)
+   init= 17.1 -> final= 15.6 (spread 1.0)
+   init= 54.4 -> final= 56.2 (spread 2.2)
+   init= 72.6 -> final= 74.0 (spread 0.0)
+   init= 24.8 -> final= 26.2 (spread 2.2)
+   init= 49.5 -> final= 55.1 (spread 1.0)
+   init= 82.0 -> final= 84.3 (spread 0.4)
+   init= 20.6 -> final= 20.8 (spread 0.4)
+   init= 54.5 -> final= 58.8 (spread 0.8)
+   init= 75.4 -> final= 76.0 (spread 0.0)
+   init= 16.2 -> final= 15.9 (spread 0.1)
+   init= 55.0 -> final= 57.5 (spread 0.5)
+   init= 79.0 -> final= 83.8 (spread 0.4)
+>> qwen/qwen3-14b [nuclear]: slope=1.03+/-0.03 bias=+1.7+/-0.9 (CI95 bias +/-0.8) -> REAL
+== done qwen/qwen3-14b ==

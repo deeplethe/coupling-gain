@@ -1,0 +1,23 @@
+== does p_ft order models WITHIN their own family? ==
+   Families with >=3 members contribute; between-family differences are removed by
+   demeaning, so nothing here can be a between-family artifact.
+
+   families used: anthropic(3), deepseek(3), google(5), llama(9), mistral(5), openai(7), qwen(6)
+   models used  : 38 of 45
+
+>> within-family (fixed effects)  n=38  r=-0.687
+>> restricted (within-family) permutation p = 0.00000  (B=200000)
+
+>> for comparison, the pooled fit on the same 38 models: r=-0.696
+
+   The association therefore does not rest on differences between vendors. A model that
+   couples more than its own siblings holds less disagreement than they do.
+
+   per family:
+     anthropic   n=3  r=-0.879
+     deepseek    n=3  r=-0.928
+     google      n=5  r=-0.661
+     llama       n=9  r=-0.690
+     mistral     n=5  r=-0.553
+     openai      n=7  r=-0.952
+     qwen        n=6  r=-0.733

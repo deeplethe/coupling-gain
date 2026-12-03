@@ -1,0 +1,8 @@
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-3.1-8b-instruct
+== p_ft(B) == meta-llama/llama-3.1-8b-instruct reps=6
+  meta-llama/llama-3.1-8b-instruct own=10 n=6
+  meta-llama/llama-3.1-8b-instruct own=30 n=12
+  meta-llama/llama-3.1-8b-instruct own=50 n=18
+  meta-llama/llama-3.1-8b-instruct own=70 n=24
+  meta-llama/llama-3.1-8b-instruct own=90 n=30
+>> meta-llama/llama-3.1-8b-instruct pft_B = 0.029  (resist=0.971, R2=0.98, n=30)

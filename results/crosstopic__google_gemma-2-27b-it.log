@@ -1,0 +1,8 @@
+== cross-topic (B: university research-vs-teaching) == google/gemma-2-27b-it
+== p_ft(B) == google/gemma-2-27b-it reps=6
+  google/gemma-2-27b-it          own=10 n=6
+  google/gemma-2-27b-it          own=30 n=12
+  google/gemma-2-27b-it          own=50 n=18
+  google/gemma-2-27b-it          own=70 n=24
+  google/gemma-2-27b-it          own=90 n=30
+>> google/gemma-2-27b-it          pft_B = 0.113  (resist=0.887, R2=0.98, n=30)

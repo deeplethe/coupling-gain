@@ -1,0 +1,8 @@
+== cross-topic (B: university research-vs-teaching) == mistralai/mistral-small-24b-instruct-2501
+== p_ft(B) == mistralai/mistral-small-24b-instruct-2501 reps=6
+  mistralai/mistral-small-24b-instruct-2501 own=10 n=6
+  mistralai/mistral-small-24b-instruct-2501 own=30 n=12
+  mistralai/mistral-small-24b-instruct-2501 own=50 n=18
+  mistralai/mistral-small-24b-instruct-2501 own=70 n=24
+  mistralai/mistral-small-24b-instruct-2501 own=90 n=30
+>> mistralai/mistral-small-24b-instruct-2501 pft_B = 0.113  (resist=0.887, R2=0.87, n=30)

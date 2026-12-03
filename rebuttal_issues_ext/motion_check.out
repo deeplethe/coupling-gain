@@ -1,0 +1,8 @@
+runs: 72 cells x 15; initial means reproduced from seeds (mismatches: 0)
+initial within-society spread (sd): median 5.7, range 1.9-15.5
+debatable REAL     cells 38: final/initial spread median 0.30; runs that contracted 516/570; cells with median ratio <1: 38/38
+debatable MIXED    cells  9: final/initial spread median 0.54; runs that contracted 106/135; cells with median ratio <1: 9/9
+debatable ARTIFACT cells  1: final/initial spread median 0.27; runs that contracted 13/15; cells with median ratio <1: 1/1
+settled   REAL     cells  9: final/initial spread median 0.59; runs that contracted 101/135; cells with median ratio <1: 8/9
+settled   MIXED    cells  8: final/initial spread median 0.99; runs that contracted 60/120; cells with median ratio <1: 5/8
+settled   ARTIFACT cells  7: final/initial spread median 0.55; runs that contracted 74/105; cells with median ratio <1: 6/7

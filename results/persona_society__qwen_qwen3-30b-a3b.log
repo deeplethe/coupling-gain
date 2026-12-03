@@ -1,0 +1,7 @@
+== persona society == qwen/qwen3-30b-a3b N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  qwen/qwen3-30b-a3b                         rep1 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b                         rep1 final_spread=80.0 final_mean=50.0
+  qwen/qwen3-30b-a3b                         rep2 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b                         rep2 final_spread=80.0 final_mean=50.0
+  qwen/qwen3-30b-a3b                         rep3 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b                         rep3 final_spread=80.0 final_mean=50.0

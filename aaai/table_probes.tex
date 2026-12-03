@@ -1,0 +1,23 @@
+\begin{table}[t]\centering\small
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{lccccc}
+\toprule
+& \multicolumn{3}{c}{generic frame} & \multicolumn{2}{c}{the society's frame}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+& pairwise & group & wide & $p_{\mathrm{ft}}$ & numeric\\
+& \emph{1 num.} & \emph{5 num.} & \emph{5 num.} & \emph{5 arg.} & \emph{5 num.}\\
+\midrule
+\multicolumn{6}{l}{\emph{the whole panel}}\\
+$r$ vs.\ spread & $+0.15$ & $-0.18$ & $+0.14$ & $-0.65$ & $-0.56$\\
+perm.\ $p$ & $0.435$ & $0.533$ & $0.356$ & $\mathbf{<0.001}$ & $\mathbf{<0.001}$\\
+$n$ & $28$ & $15$ & $44$ & $45$ & $45$\\
+\midrule
+\multicolumn{6}{l}{\emph{round 2's 18 models ($p_{\mathrm{ft}}$ published first)}}\\
+$r$ vs.\ spread & --- & --- & $+0.18$ & $-0.61$ & $-0.48$\\
+perm.\ $p$ & --- & --- & $0.510$ & $\mathbf{0.0135}$ & $0.065$\\
+$n$ & --- & --- & $15$ & $16$ & $16$\\
+\bottomrule
+\end{tabular}
+\caption{Association with final opinion spread: Pearson $r$ between a probe and each model's mean final spread, its two-sided permutation $p$, and $n$, the number of models that have both that probe and a society. Second header row: the stimulus, where \emph{num.} means the neighbours state bare numeric stances, \emph{arg.} that they give free-text arguments, and 1 or 5 is how many neighbours there are. The wide/numeric columns fix the stimulus and change only the frame. Only society-frame probes are significant on the full panel. In the bottom block only $p_{\mathrm{ft}}$ was registered before those societies ran; the other probes were measured on the same models afterwards, so their cells are not prospective. All cells apply the preregistered $p_{\mathrm{ft}}$ $R^2{\ge}0.5$ gate, which is not neutral across columns (see text), and are generated from released logs by \texttt{emit\_table.py}.}
+\label{tab:probes}
+\end{table}

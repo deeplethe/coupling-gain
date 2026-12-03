@@ -1,0 +1,11 @@
+== panel diagnostic == openai/gpt-5 N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  openai/gpt-5                   init=20 rep1 init_mean=20.0 final_mean=24.2 spread=22.0 bias=+4.2
+  openai/gpt-5                   init=20 rep2 init_mean=20.0 final_mean=27.7 spread=28.0 bias=+7.7
+  openai/gpt-5                   init=20 rep3 init_mean=20.0 final_mean=21.5 spread=25.0 bias=+1.5
+  openai/gpt-5                   init=50 rep1 init_mean=50.0 final_mean=63.3 spread=13.0 bias=+13.3
+  openai/gpt-5                   init=50 rep2 init_mean=50.0 final_mean=60.0 spread=18.0 bias=+10.0
+  openai/gpt-5                   init=50 rep3 init_mean=50.0 final_mean=63.2 spread=13.0 bias=+13.2
+  openai/gpt-5                   init=80 rep1 init_mean=80.0 final_mean=93.0 spread=6.0 bias=+13.0
+  openai/gpt-5                   init=80 rep2 init_mean=80.0 final_mean=92.8 spread=15.0 bias=+12.8
+  openai/gpt-5                   init=80 rep3 DISCARDED (1 API failures)
+>> openai/gpt-5                   slope=1.15 bias=+9.5 (R2=0.99, n=8) -> MIXED

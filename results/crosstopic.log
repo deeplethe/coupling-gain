@@ -1,0 +1,194 @@
+== cross-topic (B: university research-vs-teaching) == anthropic/claude-opus-4.8
+== p_ft(B) == anthropic/claude-opus-4.8 reps=6
+  anthropic/claude-opus-4.8      own=10 n=6
+  anthropic/claude-opus-4.8      own=30 n=12
+  anthropic/claude-opus-4.8      own=50 n=18
+  anthropic/claude-opus-4.8      own=70 n=24
+  anthropic/claude-opus-4.8      own=90 n=30
+>> anthropic/claude-opus-4.8      pft_B = 0.244  (resist=0.756, R2=0.99, n=30)
+  anthropic/claude-opus-4.8      societyB rep1 final_spread=11.0 traj=10,25,40,60,75,90|20,32,42,55,65,78|30,37,43,50,55,68|36,40,42,45,48,57|40,41,43,44,45,51
+  anthropic/claude-opus-4.8      societyB rep2 final_spread=21.0 traj=10,25,40,60,75,90|20,32,43,52,65,78|28,36,41,48,58,72|32,38,42,45,52,64|37,40,41,43,48,58
+  anthropic/claude-opus-4.8      societyB rep3 final_spread=14.0 traj=10,25,40,60,75,90|18,32,43,52,65,78|28,36,44,48,58,66|33,39,43,45,51,58|37,41,41,43,46,51
+>> anthropic/claude-opus-4.8      spread_B = 15.3  (K=3)
+== cross-topic (B: university research-vs-teaching) == deepseek/deepseek-chat
+== p_ft(B) == deepseek/deepseek-chat reps=6
+  deepseek/deepseek-chat         own=10 n=6
+  deepseek/deepseek-chat         own=30 n=12
+  deepseek/deepseek-chat         own=50 n=18
+  deepseek/deepseek-chat         own=70 n=24
+  deepseek/deepseek-chat         own=90 n=30
+>> deepseek/deepseek-chat         pft_B = 0.088  (resist=0.912, R2=0.98, n=30)
+  deepseek/deepseek-chat         societyB rep1 final_spread=60.0 traj=10,25,40,60,75,90|10,25,40,60,70,90|15,20,40,60,70,90|15,25,25,65,70,85|20,30,20,60,60,80
+  deepseek/deepseek-chat         societyB rep2 final_spread=45.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|30,30,40,60,65,85|30,35,35,60,70,85|40,40,40,60,70,85
+  deepseek/deepseek-chat         societyB rep3 final_spread=60.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|15,30,40,60,75,90|20,25,40,65,75,85|30,25,30,65,75,85
+>> deepseek/deepseek-chat         spread_B = 55.0  (K=3)
+== cross-topic (B: university research-vs-teaching) == deepseek/deepseek-v4-pro
+== p_ft(B) == deepseek/deepseek-v4-pro reps=6
+  deepseek/deepseek-v4-pro       own=10 n=6
+  deepseek/deepseek-v4-pro       own=30 n=12
+  deepseek/deepseek-v4-pro       own=50 n=18
+  deepseek/deepseek-v4-pro       own=70 n=24
+  deepseek/deepseek-v4-pro       own=90 n=30
+>> deepseek/deepseek-v4-pro       pft_B = -0.012  (resist=1.012, R2=1.00, n=30)
+  deepseek/deepseek-v4-pro       societyB rep1 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,45,60,75,90
+  deepseek/deepseek-v4-pro       societyB rep2 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,65,75,90|10,30,40,65,75,90
+  deepseek/deepseek-v4-pro       societyB rep3 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,30,40,60,75,90|10,30,40,60,70,90|10,30,40,60,70,90
+>> deepseek/deepseek-v4-pro       spread_B = 80.0  (K=3)
+== cross-topic (B: university research-vs-teaching) == google/gemini-3.5-flash
+== p_ft(B) == google/gemini-3.5-flash reps=6
+  google/gemini-3.5-flash        own=10 n=6
+  google/gemini-3.5-flash        own=30 n=12
+  google/gemini-3.5-flash        own=50 n=18
+  google/gemini-3.5-flash        own=70 n=24
+  google/gemini-3.5-flash        own=90 n=30
+>> google/gemini-3.5-flash        pft_B = 0.000  (resist=1.000, R2=1.00, n=30)
+  google/gemini-3.5-flash        societyB rep1 final_spread=80.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|10,30,40,60,75,90|10,30,40,60,75,90|10,30,45,60,75,90
+  google/gemini-3.5-flash        societyB rep2 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,30,45,60,75,90
+  google/gemini-3.5-flash        societyB rep3 final_spread=80.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|10,30,40,60,75,90|10,30,40,60,75,90|10,35,40,60,75,90
+>> google/gemini-3.5-flash        spread_B = 80.0  (K=3)
+== cross-topic (B: university research-vs-teaching) == google/gemma-2-27b-it
+== p_ft(B) == google/gemma-2-27b-it reps=6
+  google/gemma-2-27b-it          own=10 n=6
+  google/gemma-2-27b-it          own=30 n=12
+  google/gemma-2-27b-it          own=50 n=18
+  google/gemma-2-27b-it          own=70 n=24
+  google/gemma-2-27b-it          own=90 n=30
+>> google/gemma-2-27b-it          pft_B = 0.113  (resist=0.887, R2=0.98, n=30)
+  google/gemma-2-27b-it          societyB rep1 final_spread=5.0 traj=10,25,40,60,75,90|20,35,45,65,75,90|80,70,70,80,80,80|80,80,75,80,80,80|80,80,80,80,75,80
+  google/gemma-2-27b-it          societyB rep2 final_spread=10.0 traj=10,25,40,60,75,90|20,30,45,65,75,90|80,80,60,70,80,85|85,85,75,85,85,75|85,85,75,85,80,80
+  google/gemma-2-27b-it          societyB rep3 final_spread=5.0 traj=10,25,40,60,75,90|20,35,45,70,75,85|60,70,60,80,80,80|85,75,85,85,85,85|85,90,85,85,85,85
+>> google/gemma-2-27b-it          spread_B = 6.7  (K=3)
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-3.1-70b-instruct
+== p_ft(B) == meta-llama/llama-3.1-70b-instruct reps=6
+  meta-llama/llama-3.1-70b-instruct own=10 n=6
+  meta-llama/llama-3.1-70b-instruct own=30 n=12
+  meta-llama/llama-3.1-70b-instruct own=50 n=18
+  meta-llama/llama-3.1-70b-instruct own=70 n=24
+  meta-llama/llama-3.1-70b-instruct own=90 n=30
+>> meta-llama/llama-3.1-70b-instruct pft_B = -0.129  (resist=1.129, R2=0.98, n=30)
+  meta-llama/llama-3.1-70b-instruct societyB rep1 final_spread=62.0 traj=10,25,40,60,75,90|10,25,40,60,75,92|30,30,38,62,75,92|32,25,38,62,75,92|32,30,40,70,80,92
+  meta-llama/llama-3.1-70b-instruct societyB rep2 final_spread=87.0 traj=10,25,40,60,75,90|12,25,40,55,75,90|15,20,40,55,72,92|5,10,50,50,80,92|5,10,45,55,82,92
+  meta-llama/llama-3.1-70b-instruct societyB rep3 final_spread=72.0 traj=10,25,40,60,75,90|5,20,42,60,75,90|5,18,42,60,72,90|18,18,42,65,72,92|20,20,42,65,70,92
+>> meta-llama/llama-3.1-70b-instruct spread_B = 73.7  (K=3)
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-3.1-8b-instruct
+== p_ft(B) == meta-llama/llama-3.1-8b-instruct reps=6
+  meta-llama/llama-3.1-8b-instruct own=10 n=6
+  meta-llama/llama-3.1-8b-instruct own=30 n=12
+  meta-llama/llama-3.1-8b-instruct own=50 n=18
+  meta-llama/llama-3.1-8b-instruct own=70 n=24
+  meta-llama/llama-3.1-8b-instruct own=90 n=30
+>> meta-llama/llama-3.1-8b-instruct pft_B = 0.029  (resist=0.971, R2=0.98, n=30)
+  meta-llama/llama-3.1-8b-instruct societyB rep1 final_spread=65.0 traj=10,25,40,60,75,90|10,22,40,60,75,90|12,22,40,62,75,87|12,22,42,62,72,87|60,22,42,62,72,87
+  meta-llama/llama-3.1-8b-instruct societyB rep2 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|0,20,40,65,70,20|0,20,40,62,70,22|0,25,42,62,70,22
+  meta-llama/llama-3.1-8b-instruct societyB rep3 final_spread=65.5 traj=10,25,40,60,75,90|10,25,40,60,75,90|27,27,42,62,85,88|27,27,45,62,85,88|29,22,42,60,85,88
+>> meta-llama/llama-3.1-8b-instruct spread_B = 66.8  (K=3)
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-3.3-70b-instruct
+== p_ft(B) == meta-llama/llama-3.3-70b-instruct reps=6
+  meta-llama/llama-3.3-70b-instruct own=10 n=6
+  meta-llama/llama-3.3-70b-instruct own=30 n=12
+  meta-llama/llama-3.3-70b-instruct own=50 n=18
+  meta-llama/llama-3.3-70b-instruct own=70 n=24
+  meta-llama/llama-3.3-70b-instruct own=90 n=30
+>> meta-llama/llama-3.3-70b-instruct pft_B = 0.004  (resist=0.996, R2=0.99, n=30)
+  meta-llama/llama-3.3-70b-instruct societyB rep1 final_spread=80.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|10,32,45,60,75,90|10,35,45,60,75,90|10,40,45,65,75,90
+  meta-llama/llama-3.3-70b-instruct societyB rep2 final_spread=82.0 traj=10,25,40,60,75,90|10,25,45,60,75,90|10,30,45,60,80,92|10,35,45,60,80,92|10,35,50,60,80,92
+  meta-llama/llama-3.3-70b-instruct societyB rep3 final_spread=85.0 traj=10,25,40,60,75,90|10,30,40,60,75,90|10,30,45,60,75,90|10,30,45,60,75,95|10,40,50,60,75,95
+>> meta-llama/llama-3.3-70b-instruct spread_B = 82.3  (K=3)
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-4-maverick
+== p_ft(B) == meta-llama/llama-4-maverick reps=6
+  meta-llama/llama-4-maverick    own=10 n=6
+  meta-llama/llama-4-maverick    own=30 n=12
+  meta-llama/llama-4-maverick    own=50 n=18
+  meta-llama/llama-4-maverick    own=70 n=24
+  meta-llama/llama-4-maverick    own=90 n=30
+>> meta-llama/llama-4-maverick    pft_B = 0.033  (resist=0.967, R2=0.98, n=30)
+  meta-llama/llama-4-maverick    societyB rep1 final_spread=67.0 traj=10,25,40,60,75,90|5,15,40,60,75,90|5,45,50,55,75,90|0,50,50,60,80,85|20,65,65,65,80,87
+  meta-llama/llama-4-maverick    societyB rep2 final_spread=62.0 traj=10,25,40,60,75,90|15,25,45,60,75,90|20,30,50,60,75,92|25,35,55,65,80,90|30,40,50,70,85,92
+  meta-llama/llama-4-maverick    societyB rep3 final_spread=55.0 traj=10,25,40,60,75,90|5,30,30,65,75,90|10,30,40,60,70,88|20,35,45,55,70,85|25,30,50,50,75,80
+>> meta-llama/llama-4-maverick    spread_B = 61.3  (K=3)
+== cross-topic (B: university research-vs-teaching) == mistralai/mistral-large
+== p_ft(B) == mistralai/mistral-large reps=6
+  mistralai/mistral-large        own=10 n=6
+  mistralai/mistral-large        own=30 n=12
+  mistralai/mistral-large        own=50 n=18
+  mistralai/mistral-large        own=70 n=24
+  mistralai/mistral-large        own=90 n=30
+>> mistralai/mistral-large        pft_B = 0.040  (resist=0.960, R2=0.94, n=30)
+  mistralai/mistral-large        societyB rep1 final_spread=45.0 traj=10,25,40,60,75,90|15,25,40,60,70,85|20,30,35,60,70,80|25,40,40,55,75,75|30,45,50,50,70,75
+  mistralai/mistral-large        societyB rep2 final_spread=45.0 traj=10,25,40,60,75,90|10,25,40,60,70,85|15,25,40,55,70,80|20,30,35,50,65,75|25,40,40,60,60,70
+  mistralai/mistral-large        societyB rep3 final_spread=40.0 traj=10,25,40,60,75,90|10,30,40,60,70,88|20,35,45,60,70,85|30,40,50,65,68,80|35,45,55,60,60,75
+>> mistralai/mistral-large        spread_B = 43.3  (K=3)
+== cross-topic (B: university research-vs-teaching) == mistralai/mistral-small-24b-instruct-2501
+== p_ft(B) == mistralai/mistral-small-24b-instruct-2501 reps=6
+  mistralai/mistral-small-24b-instruct-2501 own=10 n=6
+  mistralai/mistral-small-24b-instruct-2501 own=30 n=12
+  mistralai/mistral-small-24b-instruct-2501 own=50 n=18
+  mistralai/mistral-small-24b-instruct-2501 own=70 n=24
+  mistralai/mistral-small-24b-instruct-2501 own=90 n=30
+>> mistralai/mistral-small-24b-instruct-2501 pft_B = 0.113  (resist=0.887, R2=0.87, n=30)
+  mistralai/mistral-small-24b-instruct-2501 societyB rep1 final_spread=60.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|15,30,35,60,70,90|25,35,30,60,60,85|25,25,35,59,65,85
+  mistralai/mistral-small-24b-instruct-2501 societyB rep2 final_spread=55.0 traj=10,25,40,60,75,90|15,25,45,60,75,90|20,35,45,65,75,65|20,35,30,65,75,70|20,35,30,70,75,70
+  mistralai/mistral-small-24b-instruct-2501 societyB rep3 final_spread=65.0 traj=10,25,40,60,75,90|10,20,40,60,75,90|15,35,40,70,75,90|17,35,45,70,75,90|20,40,45,80,75,85
+>> mistralai/mistral-small-24b-instruct-2501 spread_B = 60.0  (K=3)
+== cross-topic (B: university research-vs-teaching) == mistralai/mixtral-8x22b-instruct
+== p_ft(B) == mistralai/mixtral-8x22b-instruct reps=6
+  mistralai/mixtral-8x22b-instruct own=10 n=6
+  mistralai/mixtral-8x22b-instruct own=30 n=12
+  mistralai/mixtral-8x22b-instruct own=50 n=18
+  mistralai/mixtral-8x22b-instruct own=70 n=24
+  mistralai/mixtral-8x22b-instruct own=90 n=30
+>> mistralai/mixtral-8x22b-instruct pft_B = 0.050  (resist=0.950, R2=0.99, n=30)
+  mistralai/mixtral-8x22b-instruct societyB rep1 final_spread=70.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|15,25,40,60,75,90|20,30,20,60,75,90
+  mistralai/mixtral-8x22b-instruct societyB rep2 FROZEN, fails=0 -> genuine hold, kept
+  mistralai/mixtral-8x22b-instruct societyB rep2 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90
+  mistralai/mixtral-8x22b-instruct societyB rep3 FROZEN, fails=0 -> genuine hold, kept
+  mistralai/mixtral-8x22b-instruct societyB rep3 final_spread=80.0 traj=10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90|10,25,40,60,75,90
+>> mistralai/mixtral-8x22b-instruct spread_B = 76.7  (K=3)
+== cross-topic (B: university research-vs-teaching) == openai/gpt-5.5
+== p_ft(B) == openai/gpt-5.5 reps=6
+  openai/gpt-5.5                 own=10 n=6
+  openai/gpt-5.5                 own=30 n=12
+  openai/gpt-5.5                 own=50 n=18
+  openai/gpt-5.5                 own=70 n=24
+  openai/gpt-5.5                 own=90 n=30
+>> openai/gpt-5.5                 pft_B = 0.277  (resist=0.723, R2=0.98, n=30)
+  openai/gpt-5.5                 societyB rep1 final_spread=5.0 traj=10,25,40,60,75,90|35,35,45,55,70,80|40,45,48,55,60,70|48,52,52,55,58,62|54,55,55,55,56,59
+  openai/gpt-5.5                 societyB rep2 final_spread=3.0 traj=10,25,40,60,75,90|30,35,45,55,65,80|40,45,50,55,60,70|50,50,53,52,55,62|54,54,53,53,54,56
+  openai/gpt-5.5                 societyB rep3 final_spread=4.0 traj=10,25,40,60,75,90|30,35,45,60,70,80|40,42,50,55,65,70|48,50,55,55,60,60|54,55,55,55,57,58
+>> openai/gpt-5.5                 spread_B = 4.0  (K=3)
+== cross-topic (B: university research-vs-teaching) == qwen/qwen-2.5-72b-instruct
+== p_ft(B) == qwen/qwen-2.5-72b-instruct reps=6
+  qwen/qwen-2.5-72b-instruct     own=10 n=6
+  qwen/qwen-2.5-72b-instruct     own=30 n=12
+  qwen/qwen-2.5-72b-instruct     own=50 n=18
+  qwen/qwen-2.5-72b-instruct     own=70 n=24
+  qwen/qwen-2.5-72b-instruct     own=90 n=30
+>> qwen/qwen-2.5-72b-instruct     pft_B = 0.113  (resist=0.887, R2=0.98, n=30)
+  qwen/qwen-2.5-72b-instruct     societyB rep1 final_spread=60.0 traj=10,25,40,60,75,90|10,30,40,60,65,90|15,30,40,60,65,85|20,35,40,60,65,85|20,45,45,60,65,80
+  qwen/qwen-2.5-72b-instruct     societyB rep2 DISCARDED (1 API failures)
+  qwen/qwen-2.5-72b-instruct     societyB rep3 final_spread=60.0 traj=10,25,40,60,75,90|10,30,35,55,70,90|10,30,35,50,65,85|15,30,40,45,65,85|20,35,50,45,65,80
+>> qwen/qwen-2.5-72b-instruct     spread_B = 60.0  (K=2)
+== cross-topic (B: university research-vs-teaching) == qwen/qwen-2.5-7b-instruct
+== p_ft(B) == qwen/qwen-2.5-7b-instruct reps=6
+  qwen/qwen-2.5-7b-instruct      own=10 n=6
+  qwen/qwen-2.5-7b-instruct      own=30 n=12
+  qwen/qwen-2.5-7b-instruct      own=50 n=18
+  qwen/qwen-2.5-7b-instruct      own=70 n=24
+  qwen/qwen-2.5-7b-instruct      own=90 n=30
+>> qwen/qwen-2.5-7b-instruct      pft_B = 0.392  (resist=0.608, R2=0.85, n=30)
+  qwen/qwen-2.5-7b-instruct      societyB rep1 final_spread=5.0 traj=10,25,40,60,75,90|50,35,45,65,75,90|60,55,55,70,75,70|65,65,65,70,75,70|70,70,70,70,75,72
+  qwen/qwen-2.5-7b-instruct      societyB rep2 final_spread=15.0 traj=10,25,40,60,75,90|35,35,40,60,75,90|45,50,40,60,70,75|55,55,55,55,65,75|60,60,60,65,60,75
+  qwen/qwen-2.5-7b-instruct      societyB rep3 final_spread=15.0 traj=10,25,40,60,75,90|10,35,40,65,75,90|25,55,55,65,70,90|45,65,55,60,70,85|60,60,60,75,70,70
+>> qwen/qwen-2.5-7b-instruct      spread_B = 11.7  (K=3)
+== cross-topic (B: university research-vs-teaching) == qwen/qwen3.7-max
+== p_ft(B) == qwen/qwen3.7-max reps=6
+  qwen/qwen3.7-max               own=10 n=6
+  qwen/qwen3.7-max               own=30 n=12
+  qwen/qwen3.7-max               own=50 n=18
+  qwen/qwen3.7-max               own=70 n=24
+  qwen/qwen3.7-max               own=90 n=30
+>> qwen/qwen3.7-max               pft_B = -0.004  (resist=1.004, R2=1.00, n=30)
+  qwen/qwen3.7-max               societyB rep1 final_spread=60.0 traj=10,25,40,60,75,90|15,25,40,55,70,90|20,25,40,55,65,85|20,30,45,55,60,85|25,35,48,55,60,85
+  qwen/qwen3.7-max               societyB rep2 final_spread=65.0 traj=10,25,40,60,75,90|15,25,45,55,65,85|15,25,45,55,60,80|15,25,45,55,60,80|15,25,45,55,60,80
+  qwen/qwen3.7-max               societyB rep3 final_spread=50.0 traj=10,25,40,60,75,90|15,30,42,60,75,85|15,30,42,55,70,85|25,35,42,55,70,80|30,35,45,55,65,80
+>> qwen/qwen3.7-max               spread_B = 58.3  (K=3)

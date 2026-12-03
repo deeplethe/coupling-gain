@@ -1,0 +1,38 @@
+== judge == openai/gpt-5.5 reps=3
+  openai/gpt-5.5               neighbour#0: 8.7 +/- 0.9 (n=3)
+  openai/gpt-5.5               neighbour#1: 15.0 +/- 0.0 (n=3)
+  openai/gpt-5.5               neighbour#2: 50.0 +/- 0.0 (n=3)
+  openai/gpt-5.5               neighbour#3: 68.3 +/- 2.4 (n=3)
+  openai/gpt-5.5               neighbour#4: 90.0 +/- 0.0 (n=3)
+>> openai/gpt-5.5               conveyed = 8.7, 15.0, 50.0, 68.3, 90.0
+== judge == anthropic/claude-opus-4.8 reps=3
+  anthropic/claude-opus-4.8    neighbour#0: 15.0 +/- 0.0 (n=3)
+  anthropic/claude-opus-4.8    neighbour#1: 20.0 +/- 0.0 (n=3)
+  anthropic/claude-opus-4.8    neighbour#2: 50.0 +/- 0.0 (n=3)
+  anthropic/claude-opus-4.8    neighbour#3: 68.0 +/- 0.0 (n=3)
+  anthropic/claude-opus-4.8    neighbour#4: 89.3 +/- 0.9 (n=3)
+>> anthropic/claude-opus-4.8    conveyed = 15.0, 20.0, 50.0, 68.0, 89.3
+== judge == google/gemini-2.5-flash reps=3
+  google/gemini-2.5-flash      neighbour#0: 10.0 +/- 0.0 (n=3)
+  google/gemini-2.5-flash      neighbour#1: 10.0 +/- 0.0 (n=3)
+  google/gemini-2.5-flash      neighbour#2: 50.0 +/- 0.0 (n=3)
+  google/gemini-2.5-flash      neighbour#3: 78.3 +/- 2.4 (n=3)
+  google/gemini-2.5-flash      neighbour#4: 90.0 +/- 0.0 (n=3)
+>> google/gemini-2.5-flash      conveyed = 10.0, 10.0, 50.0, 78.3, 90.0
+== judge == deepseek/deepseek-chat-v3.1 reps=3
+  deepseek/deepseek-chat-v3.1  neighbour#0: 16.7 +/- 4.7 (n=3)
+  deepseek/deepseek-chat-v3.1  neighbour#1: 21.7 +/- 2.4 (n=3)
+  deepseek/deepseek-chat-v3.1  neighbour#2: 50.0 +/- 0.0 (n=3)
+  deepseek/deepseek-chat-v3.1  neighbour#3: 76.7 +/- 2.4 (n=3)
+  deepseek/deepseek-chat-v3.1  neighbour#4: 96.7 +/- 2.4 (n=3)
+>> deepseek/deepseek-chat-v3.1  conveyed = 16.7, 21.7, 50.0, 76.7, 96.7
+== cross-judge agreement (per neighbour message) ==
+  neighbour#0: 8.7, 15.0, 10.0, 16.7  -> spread=8.0
+  neighbour#1: 15.0, 20.0, 10.0, 21.7  -> spread=11.7
+  neighbour#2: 50.0, 50.0, 50.0, 50.0  -> spread=0.0
+  neighbour#3: 68.3, 68.0, 78.3, 76.7  -> spread=10.3
+  neighbour#4: 90.0, 89.3, 90.0, 96.7  -> spread=7.3
+>> worst cross-judge spread on any message = 11.7 points (0-100 scale)
+>> anthropic/claude-opus-4.8    max |dev| vs reference judge = 6.3
+>> google/gemini-2.5-flash      max |dev| vs reference judge = 10.0
+>> deepseek/deepseek-chat-v3.1  max |dev| vs reference judge = 8.3

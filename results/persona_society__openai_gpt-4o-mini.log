@@ -1,0 +1,4 @@
+== persona society == openai/gpt-4o-mini N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  openai/gpt-4o-mini                         rep1 final_spread=80.0 final_mean=52.5
+  openai/gpt-4o-mini                         rep2 final_spread=80.0 final_mean=51.7
+  openai/gpt-4o-mini                         rep3 final_spread=80.0 final_mean=53.3

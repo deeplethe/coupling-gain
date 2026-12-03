@@ -1,0 +1,61 @@
+== is the relation a model-family artifact? ==
+  45 models in 12 families (R2>=0.5)
+  llama:9, openai:7, qwen:6, google:5, mistral:5, anthropic:3, deepseek:3, amazon:2, microsoft:2, cohere:1, perplexity:1, xai:1
+
+>> full panel                  n=45  r=-0.651  p=0.0000
+
+-- leave-one-family-out: does any single family carry it? --
+   drop llama       ( 9 models)  n=36  r=-0.642
+   drop openai      ( 7 models)  n=38  r=-0.620
+   drop qwen        ( 6 models)  n=39  r=-0.645
+   drop google      ( 5 models)  n=40  r=-0.668
+   drop mistral     ( 5 models)  n=40  r=-0.682
+   drop anthropic   ( 3 models)  n=42  r=-0.606
+   drop deepseek    ( 3 models)  n=42  r=-0.644
+   drop amazon      ( 2 models)  n=43  r=-0.674
+   drop microsoft   ( 2 models)  n=43  r=-0.666
+   drop cohere      ( 1 models)  n=44  r=-0.656
+   drop perplexity  ( 1 models)  n=44  r=-0.650
+   drop xai         ( 1 models)  n=44  r=-0.651
+   weakest: dropping anthropic leaves r=-0.606 -- the relation does not rest on one family.
+
+-- family means: one point per family, every within-family df thrown away --
+   n=12 families  r=-0.680  p=0.0170
+   this is the effective-n version: it is the number to quote if a reviewer objects that
+   45 models are not 45 independent draws.
+
+-- leave-one-family-out applied to the FAMILY-MEAN statistic (a stricter question) --
+   drop cohere      n=11 families  r=-0.759  p=0.0047
+   drop mistral     n=11 families  r=-0.733  p=0.0234
+   drop qwen        n=11 families  r=-0.726  p=0.0160
+   drop google      n=11 families  r=-0.703  p=0.0164
+   drop amazon      n=11 families  r=-0.701  p=0.0168
+   drop xai         n=11 families  r=-0.693  p=0.0206
+   drop microsoft   n=11 families  r=-0.679  p=0.0214
+   drop llama       n=11 families  r=-0.677  p=0.0220
+   drop perplexity  n=11 families  r=-0.675  p=0.0234
+   drop openai      n=11 families  r=-0.660  p=0.0266
+   drop deepseek    n=11 families  r=-0.647  p=0.0316
+   drop anthropic   n=11 families  r=-0.335  p=0.3149
+   family-mean LOFO weakest=-0.335 (drop anthropic, p=0.315) rest=-0.647..-0.759
+   The family-mean fit is carried by one point: dropping anthropic leaves r=-0.335, while every
+   other drop stays between -0.647 and -0.759. That is why the bootstrap below, not this
+   twelve-point correlation, is what we rely on for family dependence.
+
+-- family bootstrap: resample FAMILIES, not models --
+   95% CI [-0.782, -0.484]
+   draws containing no anthropic at all: 35%
+   models-only bootstrap for comparison: [-0.762, -0.488] -- the SAME width, so this
+   interval does not price in family dependence and must not be offered as if it did.
+
+-- intervals that do reflect twelve effective points --
+   Fisher 95% on the family-mean r:  [-0.902, -0.173]
+   family-MEAN bootstrap 95%:        [-0.908, -0.046]
+   Both exclude zero and both are about three times wider than the pooled interval. These
+   are the honest effective-n statements.
+
+-- leave-TWO-families-out on the family means --
+   weakest r=-0.225 (drop anthropic + deepseek)
+
+-- an alternative lineage grouping: a Mixtral finetune shipped by another vendor --
+   n=12 families  r=-0.576  p=0.0505 -- the effective-n fit sits on the significance boundary

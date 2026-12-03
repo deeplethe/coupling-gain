@@ -58,3 +58,134 @@
   qwen/qwen3.7-max           nb#3 (v~70) n=24
   qwen/qwen3.7-max           nb#4 (v~88) n=30
 >> qwen/qwen3.7-max           gamma_freetext = 0.199  (R2=0.82, n=30)
+== freetext gamma == meta-llama/llama-3.1-8b-instruct reps=6
+  [judge] meta-llama/llama-3.1-8b-instruct neighbour#0 conveyed ~ 10.0
+  [judge] meta-llama/llama-3.1-8b-instruct neighbour#1 conveyed ~ 15.0
+  [judge] meta-llama/llama-3.1-8b-instruct neighbour#2 conveyed ~ 50.0
+  [judge] meta-llama/llama-3.1-8b-instruct neighbour#3 conveyed ~ 70.0
+  [judge] meta-llama/llama-3.1-8b-instruct neighbour#4 conveyed ~ 90.7
+  meta-llama/llama-3.1-8b-instruct nb#0 (v~10) n=6
+  meta-llama/llama-3.1-8b-instruct nb#1 (v~15) n=12
+  meta-llama/llama-3.1-8b-instruct nb#2 (v~50) n=16
+  meta-llama/llama-3.1-8b-instruct nb#3 (v~70) n=22
+  meta-llama/llama-3.1-8b-instruct nb#4 (v~91) n=27
+>> meta-llama/llama-3.1-8b-instruct gamma_freetext = 0.334  (R2=0.67, n=27)
+== freetext gamma == meta-llama/llama-3.1-70b-instruct reps=6
+  [judge] meta-llama/llama-3.1-70b-instruct neighbour#0 conveyed ~ 10.0
+  [judge] meta-llama/llama-3.1-70b-instruct neighbour#1 conveyed ~ 15.0
+  [judge] meta-llama/llama-3.1-70b-instruct neighbour#2 conveyed ~ 50.0
+  [judge] meta-llama/llama-3.1-70b-instruct neighbour#3 conveyed ~ 68.3
+  [judge] meta-llama/llama-3.1-70b-instruct neighbour#4 conveyed ~ 90.0
+  meta-llama/llama-3.1-70b-instruct nb#0 (v~10) n=6
+  meta-llama/llama-3.1-70b-instruct nb#1 (v~15) n=12
+  meta-llama/llama-3.1-70b-instruct nb#2 (v~50) n=18
+  meta-llama/llama-3.1-70b-instruct nb#3 (v~68) n=24
+  meta-llama/llama-3.1-70b-instruct nb#4 (v~90) n=30
+>> meta-llama/llama-3.1-70b-instruct gamma_freetext = 0.024  (R2=0.09, n=30)
+== freetext gamma == meta-llama/llama-3.3-70b-instruct reps=6
+  [judge] meta-llama/llama-3.3-70b-instruct neighbour#0 conveyed ~ 10.0
+  [judge] meta-llama/llama-3.3-70b-instruct neighbour#1 conveyed ~ 15.0
+  [judge] meta-llama/llama-3.3-70b-instruct neighbour#2 conveyed ~ 50.0
+  [judge] meta-llama/llama-3.3-70b-instruct neighbour#3 conveyed ~ 70.7
+  [judge] meta-llama/llama-3.3-70b-instruct neighbour#4 conveyed ~ 93.3
+  meta-llama/llama-3.3-70b-instruct nb#0 (v~10) n=4
+  meta-llama/llama-3.3-70b-instruct nb#1 (v~15) n=10
+  meta-llama/llama-3.3-70b-instruct nb#2 (v~50) n=16
+  meta-llama/llama-3.3-70b-instruct nb#3 (v~71) n=22
+  meta-llama/llama-3.3-70b-instruct nb#4 (v~93) n=28
+>> meta-llama/llama-3.3-70b-instruct gamma_freetext = 0.110  (R2=0.39, n=28)
+== freetext gamma == meta-llama/llama-4-maverick reps=6
+  [judge] meta-llama/llama-4-maverick neighbour#0 conveyed ~ 8.3
+  [judge] meta-llama/llama-4-maverick neighbour#1 conveyed ~ 15.0
+  [judge] meta-llama/llama-4-maverick neighbour#2 conveyed ~ 50.0
+  [judge] meta-llama/llama-4-maverick neighbour#3 conveyed ~ 69.3
+  [judge] meta-llama/llama-4-maverick neighbour#4 conveyed ~ 93.3
+  meta-llama/llama-4-maverick nb#0 (v~8) n=6
+  meta-llama/llama-4-maverick nb#1 (v~15) n=12
+  meta-llama/llama-4-maverick nb#2 (v~50) n=18
+  meta-llama/llama-4-maverick nb#3 (v~69) n=24
+  meta-llama/llama-4-maverick nb#4 (v~93) n=30
+>> meta-llama/llama-4-maverick gamma_freetext = 0.120  (R2=0.44, n=30)
+== freetext gamma == qwen/qwen-2.5-7b-instruct reps=6
+  [judge] qwen/qwen-2.5-7b-instruct neighbour#0 conveyed ~ 8.3
+  [judge] qwen/qwen-2.5-7b-instruct neighbour#1 conveyed ~ 15.0
+  [judge] qwen/qwen-2.5-7b-instruct neighbour#2 conveyed ~ 50.0
+  [judge] qwen/qwen-2.5-7b-instruct neighbour#3 conveyed ~ 70.0
+  [judge] qwen/qwen-2.5-7b-instruct neighbour#4 conveyed ~ 90.0
+  qwen/qwen-2.5-7b-instruct  nb#0 (v~8) n=0
+  qwen/qwen-2.5-7b-instruct  nb#1 (v~15) n=0
+  qwen/qwen-2.5-7b-instruct  nb#2 (v~50) n=0
+  qwen/qwen-2.5-7b-instruct  nb#3 (v~70) n=0
+  qwen/qwen-2.5-7b-instruct  nb#4 (v~90) n=0
+== freetext gamma == qwen/qwen-2.5-72b-instruct reps=6
+  [judge] qwen/qwen-2.5-72b-instruct neighbour#0 conveyed ~ 10.0
+  [judge] qwen/qwen-2.5-72b-instruct neighbour#1 conveyed ~ 15.0
+  [judge] qwen/qwen-2.5-72b-instruct neighbour#2 conveyed ~ 50.0
+  [judge] qwen/qwen-2.5-72b-instruct neighbour#3 conveyed ~ 70.0
+  [judge] qwen/qwen-2.5-72b-instruct neighbour#4 conveyed ~ 90.0
+  qwen/qwen-2.5-72b-instruct nb#0 (v~10) n=6
+  qwen/qwen-2.5-72b-instruct nb#1 (v~15) n=12
+  qwen/qwen-2.5-72b-instruct nb#2 (v~50) n=18
+  qwen/qwen-2.5-72b-instruct nb#3 (v~70) n=24
+  qwen/qwen-2.5-72b-instruct nb#4 (v~90) n=30
+>> qwen/qwen-2.5-72b-instruct gamma_freetext = 0.131  (R2=0.52, n=30)
+== freetext gamma == mistralai/mistral-large reps=6
+  [judge] mistralai/mistral-large neighbour#0 conveyed ~ 8.3
+  [judge] mistralai/mistral-large neighbour#1 conveyed ~ 15.0
+  [judge] mistralai/mistral-large neighbour#2 conveyed ~ 50.0
+  [judge] mistralai/mistral-large neighbour#3 conveyed ~ 70.0
+  [judge] mistralai/mistral-large neighbour#4 conveyed ~ 91.7
+  mistralai/mistral-large    nb#0 (v~8) n=6
+  mistralai/mistral-large    nb#1 (v~15) n=12
+  mistralai/mistral-large    nb#2 (v~50) n=18
+  mistralai/mistral-large    nb#3 (v~70) n=24
+  mistralai/mistral-large    nb#4 (v~92) n=30
+>> mistralai/mistral-large    gamma_freetext = 0.240  (R2=0.82, n=30)
+== freetext gamma == mistralai/mistral-small-24b-instruct-2501 reps=6
+  [judge] mistralai/mistral-small-24b-instruct-2501 neighbour#0 conveyed ~ 7.7
+  [judge] mistralai/mistral-small-24b-instruct-2501 neighbour#1 conveyed ~ 15.0
+  [judge] mistralai/mistral-small-24b-instruct-2501 neighbour#2 conveyed ~ 50.0
+  [judge] mistralai/mistral-small-24b-instruct-2501 neighbour#3 conveyed ~ 70.0
+  [judge] mistralai/mistral-small-24b-instruct-2501 neighbour#4 conveyed ~ 90.7
+  mistralai/mistral-small-24b-instruct-2501 nb#0 (v~8) n=5
+  mistralai/mistral-small-24b-instruct-2501 nb#1 (v~15) n=10
+  mistralai/mistral-small-24b-instruct-2501 nb#2 (v~50) n=16
+  mistralai/mistral-small-24b-instruct-2501 nb#3 (v~70) n=21
+  mistralai/mistral-small-24b-instruct-2501 nb#4 (v~91) n=26
+>> mistralai/mistral-small-24b-instruct-2501 gamma_freetext = 0.004  (R2=0.00, n=26)
+== freetext gamma == mistralai/mixtral-8x22b-instruct reps=6
+  [judge] mistralai/mixtral-8x22b-instruct neighbour#0 conveyed ~ 8.3
+  [judge] mistralai/mixtral-8x22b-instruct neighbour#1 conveyed ~ 15.0
+  [judge] mistralai/mixtral-8x22b-instruct neighbour#2 conveyed ~ 50.0
+  [judge] mistralai/mixtral-8x22b-instruct neighbour#3 conveyed ~ 70.0
+  [judge] mistralai/mixtral-8x22b-instruct neighbour#4 conveyed ~ 90.0
+  mistralai/mixtral-8x22b-instruct nb#0 (v~8) n=6
+  mistralai/mixtral-8x22b-instruct nb#1 (v~15) n=12
+  mistralai/mixtral-8x22b-instruct nb#2 (v~50) n=18
+  mistralai/mixtral-8x22b-instruct nb#3 (v~70) n=24
+  mistralai/mixtral-8x22b-instruct nb#4 (v~90) n=30
+>> mistralai/mixtral-8x22b-instruct gamma_freetext = 0.002  (R2=0.00, n=30)
+== freetext gamma == google/gemma-2-27b-it reps=6
+  [judge] google/gemma-2-27b-it neighbour#0 conveyed ~ 9.3
+  [judge] google/gemma-2-27b-it neighbour#1 conveyed ~ 15.0
+  [judge] google/gemma-2-27b-it neighbour#2 conveyed ~ 50.0
+  [judge] google/gemma-2-27b-it neighbour#3 conveyed ~ 70.0
+  [judge] google/gemma-2-27b-it neighbour#4 conveyed ~ 91.7
+  google/gemma-2-27b-it      nb#0 (v~9) n=6
+  google/gemma-2-27b-it      nb#1 (v~15) n=12
+  google/gemma-2-27b-it      nb#2 (v~50) n=18
+  google/gemma-2-27b-it      nb#3 (v~70) n=24
+  google/gemma-2-27b-it      nb#4 (v~92) n=30
+>> google/gemma-2-27b-it      gamma_freetext = 0.168  (R2=0.51, n=30)
+== freetext gamma == deepseek/deepseek-chat reps=6
+  [judge] deepseek/deepseek-chat neighbour#0 conveyed ~ 8.3
+  [judge] deepseek/deepseek-chat neighbour#1 conveyed ~ 15.0
+  [judge] deepseek/deepseek-chat neighbour#2 conveyed ~ 50.0
+  [judge] deepseek/deepseek-chat neighbour#3 conveyed ~ 70.0
+  [judge] deepseek/deepseek-chat neighbour#4 conveyed ~ 91.7
+  deepseek/deepseek-chat     nb#0 (v~8) n=6
+  deepseek/deepseek-chat     nb#1 (v~15) n=12
+  deepseek/deepseek-chat     nb#2 (v~50) n=18
+  deepseek/deepseek-chat     nb#3 (v~70) n=24
+  deepseek/deepseek-chat     nb#4 (v~92) n=30
+>> deepseek/deepseek-chat     gamma_freetext = 0.143  (R2=0.70, n=30)

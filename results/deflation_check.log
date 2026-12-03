@@ -1,0 +1,66 @@
+== is p_ft the society's own first round? ==
+  n=47 models with p_ft, a complete-graph society, and a logged trajectory
+
+>> r(round1 survival, final spread) = +0.603   perm p=0.0000
+   the society's own one-step rate does order its limit -- as a contraction account requires,
+   and as Banach would predict. That is the deflationary reading's premise, and it holds.
+
+>> r(p_ft, round1 survival)           = -0.403   perm p=0.0106
+   but p_ft is NOT that rate. A probe against a fixed, standardised group is not the quantity
+   produced when each agent meets its own evolving neighbours.
+
+>> partial r(p_ft, spread | round1)    = -0.591   perm p=0.0000
+   raw r(p_ft, spread) = -0.674, so controlling for the society's own first round leaves it
+   weaker (-0.674 -> -0.591). p_ft carries outcome information the one-step
+   dynamics do not, which is what an accounting identity could not do.
+
+
+== per model ==
+  model                                p_ft     round1   spread
+  gemma-3-4b-it                       0.650      0.812      2.0
+  claude-opus-4.8                     0.223      0.685      3.0
+  claude-haiku-4.5                    0.333      0.878      4.6
+  gpt-5.5                             0.215      0.625      4.6
+  claude-3-haiku                      0.804      0.775      5.6
+  hermes-3-llama-3.1-70b              0.167      0.938      7.1
+  mistral-large                       0.463      0.988     11.4
+  qwen3-235b-a22b                     0.139      0.900     12.4
+  gemma-2-27b-it                      0.137      0.825     13.0
+  qwen-2.5-7b-instruct                0.512      0.938     14.0
+  llama-3.2-3b-instruct               0.288      1.025     25.2
+  ministral-8b-2512                   0.041      0.988     28.0
+  phi-4                               0.071      1.000     29.6
+  command-a                           0.071      0.963     33.4
+  gemma-3-27b-it                      0.033      0.963     34.0
+  claude-sonnet-4.5                   0.082      0.875     34.4
+  llama-3.1-8b-instruct              -0.012      0.900     38.2
+  nova-pro-v1                         0.037      0.887     40.0
+  qwen-2.5-72b-instruct               0.096      0.988     40.0
+  deepseek-chat                       0.092      1.000     42.0
+  gemma-3-12b-it                      0.057      1.000     44.6
+  gpt-5                               0.041      0.825     47.0
+  grok-4.5                            0.023      0.880     49.2
+  llama-4-scout                       0.155      0.900     49.3
+  mistral-small-24b-instruct-2501     0.105      0.938     49.4
+  llama-4-maverick                    0.026      0.938     51.2
+  gpt-4o                              0.050      0.950     52.0
+  sonar                               0.071      1.000     54.0
+  llama-3.2-11b-vision-instruct      -0.012      1.000     55.7
+  wizardlm-2-8x22b                    0.145      0.925     57.0
+  mistral-medium-3                    0.083      0.887     57.4
+  gpt-4.1                             0.008      0.963     57.6
+  gemini-3.5-flash                    0.006      0.863     58.6
+  deepseek-chat-v3.1                  0.025      0.988     59.0
+  gpt-5-mini                          0.033      0.988     59.0
+  nova-lite-v1                        0.179      1.000     61.0
+  gemini-2.5-flash                    0.075      0.950     62.4
+  llama-3.1-70b-instruct             -0.102      1.000     64.0
+  mixtral-8x22b-instruct              0.196      1.000     66.0
+  qwen3-14b                           0.092      1.000     68.0
+  deepseek-r1-distill-llama-70b       0.004      1.000     70.0
+  qwen3.7-max                         0.000      0.963     71.0
+  llama-3.3-70b-instruct              0.015      1.000     74.0
+  deepseek-v4-pro                     0.013      1.000     76.0
+  gpt-4o-mini                         0.000      1.000     76.0
+  o3-mini                             0.000      1.000     80.0
+  qwen3-30b-a3b                       0.004      1.015     81.2

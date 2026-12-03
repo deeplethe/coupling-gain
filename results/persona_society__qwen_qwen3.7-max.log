@@ -1,0 +1,4 @@
+== persona society == qwen/qwen3.7-max N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  qwen/qwen3.7-max                           rep1 final_spread=70.0 final_mean=50.3
+  qwen/qwen3.7-max                           rep2 final_spread=80.0 final_mean=50.8
+  qwen/qwen3.7-max                           rep3 final_spread=80.0 final_mean=50.8

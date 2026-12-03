@@ -1,0 +1,37 @@
+== descriptive classification on the preregistered R2>=0.5 panel ==
+  sorted final spreads: 3.0, 4.6, 4.6, 7.1, 11.4, 12.4, 13.0, 14.0, 25.2, 28.0, 29.6, 33.4, 34.0, 34.4, 38.2, 40.0, 40.0, 42.0, 44.6, 47.0, 49.2, 49.3, 49.4, 51.2, 52.0, 54.0, 55.7, 57.0, 57.4, 57.6, 58.6, 59.0, 59.0, 61.0, 62.4, 64.0, 66.0, 68.0, 70.0, 71.0, 74.0, 76.0, 76.0, 80.0, 81.2
+  largest gap 11.2 (14.0 -> 25.2); next largest 4.3. Cut placed in the gap at 19.6.
+  => 8 CONVERGE, 37 HOLD. The cut is data-derived, so AUC is descriptive, not preregistered.
+
+  probe                              frame      n    AUC   exact p  converger / holder score ranges
+  numeric pairwise (field standard)  generic   28  0.447    0.7156  [0.124,0.444] / [0.061,0.429]  overlap
+  numeric group, dispersion 40       generic   15  0.841    0.0557  [0.338,0.486] / [0.063,0.442]  overlap
+  numeric group, dispersion 81       generic   44  0.470    0.8041  [0.083,0.440] / [0.120,0.826]  overlap
+  free-text pairwise                 society   15  0.818    0.0777  [0.151,0.351] / [0.002,0.334]  overlap
+  free-text group                    society   45  0.949   <0.0001  [0.137,0.512] / [-0.102,0.288]  overlap
+  numeric group, society's frame     society   45  0.863    0.0006  [0.042,0.235] / [-0.010,0.332]  overlap
+
+  AUC 0.5 = no information. An AUC near 1 means convergers score above holders, which is
+  the direction the theory predicts (more pull -> more contraction).
+
+== reading, including where it corrects us ==
+  The two society-frame GROUP probes clear p<0.05 (p_ft <0.0001, pull_iso 0.0006); no
+  generic-frame probe does. The field-standard probe sits at AUC 0.447 (p=0.716) -- chance.
+  NOTE, against an earlier draft of ours: at n=16 that probe scored AUC 0.295 and we called
+  it 'worse than a coin flip'. On the fuller panel it is 0.447 -- AT chance, not below it.
+  The 0.295 was an n=16 artifact and the sentence it bought is not available to us.
+
+  But the classifier view does not simply restate the correlation view, and where it
+  disagrees we defer to it. The dispersion-40 numeric group probe has r=-0.18 (p=0.53),
+  which reads as null, yet AUC=0.84 (p=0.056) -- it does rank convergers above holders,
+  just not linearly and not significantly. So 'every generic-frame probe carries no
+  signal' is too strong a sentence; the defensible one is that no generic-frame probe
+  reaches significance while both society-frame group probes do.
+
+  The cost of a leaning-binary outcome, stated plainly: with 8 convergers and 37 holders
+  the smallest attainable two-sided p is <0.00001 -- the ceiling for ANY probe on this panel,
+  however good. p_ft reaches <0.00001 against it (AUC 0.949).
+  At n=16 that ceiling was 0.0002 and the split was 5-vs-11 with a 24-point gap; the 13
+  pre-registered holdout models moved it to 8-vs-37 with a 11.2-point gap, so the objection
+  that this outcome is really a two-group toy is much weaker than it was -- though the
+  distribution is still lumpy and we do not pretend it is continuous.

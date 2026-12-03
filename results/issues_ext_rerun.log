@@ -1,0 +1,15 @@
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+>> qwen/qwen3-14b [neutral_remote]: slope=1.03+/-0.03 bias=+1.4+/-1.2 (CI95 bias +/-1.1) -> REAL
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+== issues CI == qwen/qwen3-14b K=5 N=4 rounds=3
+>> qwen/qwen3-14b [social_media]: slope=1.02+/-0.03 bias=+0.8+/-0.4 (CI95 bias +/-0.3) -> REAL
+>> qwen/qwen3-14b [nuclear]: slope=1.03+/-0.03 bias=+1.7+/-0.9 (CI95 bias +/-0.8) -> REAL
+== done qwen/qwen3-14b ==
+>> qwen/qwen3-14b [gmo_safe]: slope=1.03+/-0.02 bias=+1.1+/-0.3 (CI95 bias +/-0.2) -> REAL
+== done qwen/qwen3-14b ==
+>> qwen/qwen3-14b [vaccine_harm]: slope=0.91+/-0.17 bias=-2.8+/-4.8 (CI95 bias +/-4.2) -> REAL
+== done qwen/qwen3-14b ==
+>> qwen/qwen3-14b [flatearth]: slope=0.55+/-0.41 bias=-17.2+/-5.8 (CI95 bias +/-5.1) -> ARTIFACT
+== done qwen/qwen3-14b ==

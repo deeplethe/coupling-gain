@@ -1,0 +1,20 @@
+n=45 families=12
+REML (1|family)      pft b=-120.4 se=21.7 z=-5.54 p=3e-08 CI[-163,-78] conv=True llf=-184.84
+      RE cov:
+       Group
+      Group   0.01
+REML (1+pft|family)  pft b=-125.2 se=24.1 z=-5.20 p=2e-07 CI[-172,-78] conv=True llf=-184.62
+      RE cov:
+       Group     pft
+      Group   1.45    1.58
+      pft     1.58  488.29
+ML   (1|family)      pft b=-120.4 se=22.7 z=-5.31 p=1.1e-07 CI[-165,-76] conv=True llf=-190.66
+      RE cov:
+       Group
+      Group   0.15
+ML   (1+pft|family)  pft b=-127.1 se=24.1 z=-5.27 p=1.4e-07 CI[-174,-80] conv=True llf=-190.49
+      RE cov:
+       Group     pft
+      Group   0.25  -11.88
+      pft   -11.88  807.29
+joint (1+pft|family) n=43: pft b=-79.6 se=15.4 z=-5.18 p=2.2e-07 conv=True

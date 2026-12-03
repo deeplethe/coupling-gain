@@ -1,0 +1,11 @@
+== panel diagnostic == openai/gpt-4o-mini N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  openai/gpt-4o-mini             init=20 rep1 init_mean=20.0 final_mean=22.0 spread=30.0 bias=+2.0
+  openai/gpt-4o-mini             init=20 rep2 init_mean=20.0 final_mean=21.7 spread=30.0 bias=+1.7
+  openai/gpt-4o-mini             init=20 rep3 init_mean=20.0 final_mean=22.0 spread=30.0 bias=+2.0
+  openai/gpt-4o-mini             init=50 rep1 init_mean=50.0 final_mean=53.8 spread=35.0 bias=+3.8
+  openai/gpt-4o-mini             init=50 rep2 init_mean=50.0 final_mean=57.5 spread=45.0 bias=+7.5
+  openai/gpt-4o-mini             init=50 rep3 init_mean=50.0 final_mean=53.2 spread=40.0 bias=+3.2
+  openai/gpt-4o-mini             init=80 rep1 init_mean=80.0 final_mean=80.8 spread=35.0 bias=+0.8
+  openai/gpt-4o-mini             init=80 rep2 init_mean=80.0 final_mean=81.7 spread=32.0 bias=+1.7
+  openai/gpt-4o-mini             init=80 rep3 init_mean=80.0 final_mean=81.7 spread=32.0 bias=+1.7
+>> openai/gpt-4o-mini             slope=0.99 bias=+2.7 (R2=0.99, n=9) -> REAL

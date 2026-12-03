@@ -1,0 +1,31 @@
+M1 spread ~ pft + (1|family)  n=45 families=12
+   LMM (1|family): s2_family/s2_resid=0.000  ICC=0.00
+     const     b=  +57.35 se=  3.19 z=+17.96 p=0.0000
+     pft       b= -120.42 se= 20.96 z=-5.75 p=0.0000
+   family fixed effects OLS: pft b=-118.92 se=25.26 t(32)=-4.71 p=0.0000
+   within-family permutation p for pft (FE model) = 0.0005
+M1' same, on panel-diagnostic subset  n=43 families=12
+   LMM (1|family): s2_family/s2_resid=0.000  ICC=0.00
+     const     b=  +56.97 se=  3.37 z=+16.89 p=0.0000
+     pft       b= -118.95 se= 21.64 z=-5.50 p=0.0000
+   family fixed effects OLS: pft b=-116.86 se=26.02 t(30)=-4.49 p=0.0001
+   within-family permutation p for pft (FE model) = 0.0005
+M2 + round-1 survival + round-1 inertia + additive bias  n=43 families=12
+   LMM (1|family): s2_family/s2_resid=0.000  ICC=0.00
+     const     b=  -59.83 se= 26.93 z=-2.22 p=0.0263
+     pft       b=  -79.57 se= 15.70 z=-5.07 p=0.0000
+     r1        b= +140.78 se= 33.36 z=+4.22 p=0.0000
+     inertia   b=   -3.50 se=  8.19 z=-0.43 p=0.6689
+     pd_bias   b=   -1.51 se=  0.31 z=-4.79 p=0.0000
+   family fixed effects OLS: pft b=-68.51 se=20.26 t(27)=-3.38 p=0.0022
+   within-family permutation p for pft (FE model) = 0.0022
+M3 + diagnostic slope too  n=43 families=12
+   LMM (1|family): s2_family/s2_resid=0.000  ICC=0.00
+     const     b=  -95.77 se= 31.93 z=-3.00 p=0.0027
+     pft       b=  -68.68 se= 16.10 z=-4.27 p=0.0000
+     r1        b= +148.05 se= 32.25 z=+4.59 p=0.0000
+     inertia   b=   -7.09 se=  8.08 z=-0.88 p=0.3802
+     pd_bias   b=   -1.41 se=  0.31 z=-4.61 p=0.0000
+     pd_slope  b=  +30.52 se= 15.92 z=+1.92 p=0.0552
+   family fixed effects OLS: pft b=-61.36 se=20.92 t(26)=-2.93 p=0.0069
+   within-family permutation p for pft (FE model) = 0.0120

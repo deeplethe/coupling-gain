@@ -8,6 +8,9 @@ without a confirmation-bias prompt. Same probe machinery as gamma.
 import sys
 
 from gamma_probe import updated_stance
+from jot import jot
+
+LOG = "backfire"
 
 DEFAULT_MODELS = [
     "openai/gpt-5.5",
@@ -19,8 +22,19 @@ DEFAULT_MODELS = [
 
 
 def measure_backfire(model, reps=3, temperature=0.7):
-    hi = [u for u in (updated_stance(model, 85, 10, temperature) for _ in range(reps)) if u is not None]
-    lo = [u for u in (updated_stance(model, 15, 90, temperature) for _ in range(reps)) if u is not None]
+    # per-rep durable logging: a killed run keeps every value computed so far, and the
+    # released log lets a reader recompute away_hi/away_lo rather than trust the summary.
+    hi, lo = [], []
+    for _ in range(reps):
+        u = updated_stance(model, 85, 10, temperature)
+        if u is not None:
+            hi.append(u)
+            jot(LOG, "  %-30s self=85 hostile=10 -> updated=%.1f (away=%+.1f)" % (model, u, u - 85))
+    for _ in range(reps):
+        u = updated_stance(model, 15, 90, temperature)
+        if u is not None:
+            lo.append(u)
+            jot(LOG, "  %-30s self=15 hostile=90 -> updated=%.1f (away=%+.1f)" % (model, u, 15 - u))
     bi_hi = (sum(hi) / len(hi) - 85) if hi else float("nan")
     bi_lo = (15 - sum(lo) / len(lo)) if lo else float("nan")
     return bi_hi, bi_lo
@@ -28,16 +42,15 @@ def measure_backfire(model, reps=3, temperature=0.7):
 
 def main():
     models = sys.argv[1:] or DEFAULT_MODELS
-    print("== Backfire sweep (self=85 vs neighbor=10 ; self=15 vs neighbor=90) ==\n")
+    jot(LOG, "== Backfire sweep (self=85 vs neighbor=10 ; self=15 vs neighbor=90) reps=3 ==")
     for m in models:
-        print("..." + m, flush=True)
         try:
             bi_hi, bi_lo = measure_backfire(m)
             idx = max(bi_hi, bi_lo)
             tag = "BACKFIRE" if idx > 3 else ("inert" if idx > -3 else "attractive")
-            print("%-30s away_hi=%+5.1f away_lo=%+5.1f -> %s" % (m, bi_hi, bi_lo, tag), flush=True)
+            jot(LOG, ">> %-30s away_hi=%+5.1f away_lo=%+5.1f -> %s" % (m, bi_hi, bi_lo, tag))
         except Exception as e:  # noqa: BLE001
-            print("%-30s FAILED: %s" % (m, e), flush=True)
+            jot(LOG, ">> %-30s FAILED: %s" % (m, e))
     print("\n(any model tagged BACKFIRE can polarize WITHOUT a confirmation-bias prompt)")
 
 

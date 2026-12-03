@@ -1,0 +1,8 @@
+== cross-topic (B: university research-vs-teaching) == meta-llama/llama-4-maverick
+== p_ft(B) == meta-llama/llama-4-maverick reps=6
+  meta-llama/llama-4-maverick    own=10 n=6
+  meta-llama/llama-4-maverick    own=30 n=12
+  meta-llama/llama-4-maverick    own=50 n=18
+  meta-llama/llama-4-maverick    own=70 n=24
+  meta-llama/llama-4-maverick    own=90 n=30
+>> meta-llama/llama-4-maverick    pft_B = 0.033  (resist=0.967, R2=0.98, n=30)

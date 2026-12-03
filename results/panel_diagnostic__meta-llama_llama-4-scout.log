@@ -1,0 +1,11 @@
+== panel diagnostic == meta-llama/llama-4-scout N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  meta-llama/llama-4-scout       init=20 rep1 init_mean=20.0 final_mean=32.0 spread=40.0 bias=+12.0
+  meta-llama/llama-4-scout       init=20 rep2 init_mean=20.0 final_mean=32.0 spread=30.0 bias=+12.0
+  meta-llama/llama-4-scout       init=20 rep3 init_mean=20.0 final_mean=32.3 spread=38.0 bias=+12.3
+  meta-llama/llama-4-scout       init=50 rep1 init_mean=50.0 final_mean=59.3 spread=25.0 bias=+9.3
+  meta-llama/llama-4-scout       init=50 rep2 init_mean=50.0 final_mean=63.8 spread=22.0 bias=+13.8
+  meta-llama/llama-4-scout       init=50 rep3 init_mean=50.0 final_mean=61.3 spread=27.0 bias=+11.3
+  meta-llama/llama-4-scout       init=80 rep1 init_mean=80.0 final_mean=83.0 spread=30.0 bias=+3.0
+  meta-llama/llama-4-scout       init=80 rep2 init_mean=80.0 final_mean=85.5 spread=23.0 bias=+5.5
+  meta-llama/llama-4-scout       init=80 rep3 init_mean=80.0 final_mean=85.7 spread=32.0 bias=+5.7
+>> meta-llama/llama-4-scout       slope=0.88 bias=+9.4 (R2=0.99, n=9) -> MIXED

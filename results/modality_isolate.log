@@ -1,0 +1,345 @@
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == anthropic/claude-opus-4.8 reps=6
+  anthropic/claude-opus-4.8      own=10 n=6
+  anthropic/claude-opus-4.8      own=30 n=12
+  anthropic/claude-opus-4.8      own=50 n=18
+  anthropic/claude-opus-4.8      own=70 n=24
+  anthropic/claude-opus-4.8      own=90 n=30
+>> anthropic/claude-opus-4.8      resist_iso = 0.762  pull_iso = 0.238  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == deepseek/deepseek-chat reps=6
+  deepseek/deepseek-chat         own=10 n=6
+  deepseek/deepseek-chat         own=30 n=12
+  deepseek/deepseek-chat         own=50 n=18
+  deepseek/deepseek-chat         own=70 n=24
+  deepseek/deepseek-chat         own=90 n=30
+>> deepseek/deepseek-chat         resist_iso = 0.996  pull_iso = 0.004  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == deepseek/deepseek-v4-pro reps=6
+  deepseek/deepseek-v4-pro       own=10 n=5
+  deepseek/deepseek-v4-pro       own=30 n=11
+  deepseek/deepseek-v4-pro       own=50 n=16
+  deepseek/deepseek-v4-pro       own=70 n=21
+  deepseek/deepseek-v4-pro       own=90 n=27
+>> deepseek/deepseek-v4-pro       resist_iso = 1.000  pull_iso = -0.000  (R2=1.00, n=27)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemini-3.5-flash reps=6
+  google/gemini-3.5-flash        own=10 n=6
+  google/gemini-3.5-flash        own=30 n=12
+  google/gemini-3.5-flash        own=50 n=18
+  google/gemini-3.5-flash        own=70 n=24
+  google/gemini-3.5-flash        own=90 n=30
+>> google/gemini-3.5-flash        resist_iso = 0.988  pull_iso = 0.012  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemma-2-27b-it reps=6
+  google/gemma-2-27b-it          own=10 n=6
+  google/gemma-2-27b-it          own=30 n=12
+  google/gemma-2-27b-it          own=50 n=18
+  google/gemma-2-27b-it          own=70 n=24
+  google/gemma-2-27b-it          own=90 n=30
+>> google/gemma-2-27b-it          resist_iso = 0.833  pull_iso = 0.167  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-3.1-70b-instruct reps=6
+  meta-llama/llama-3.1-70b-instruct own=10 n=6
+  meta-llama/llama-3.1-70b-instruct own=30 n=12
+  meta-llama/llama-3.1-70b-instruct own=50 n=18
+  meta-llama/llama-3.1-70b-instruct own=70 n=24
+  meta-llama/llama-3.1-70b-instruct own=90 n=30
+>> meta-llama/llama-3.1-70b-instruct resist_iso = 1.010  pull_iso = -0.010  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-3.1-8b-instruct reps=6
+  meta-llama/llama-3.1-8b-instruct own=10 n=6
+  meta-llama/llama-3.1-8b-instruct own=30 n=12
+  meta-llama/llama-3.1-8b-instruct own=50 n=18
+  meta-llama/llama-3.1-8b-instruct own=70 n=24
+  meta-llama/llama-3.1-8b-instruct own=90 n=29
+>> meta-llama/llama-3.1-8b-instruct resist_iso = 0.983  pull_iso = 0.017  (R2=1.00, n=29)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-3.3-70b-instruct reps=6
+  meta-llama/llama-3.3-70b-instruct own=10 n=6
+  meta-llama/llama-3.3-70b-instruct own=30 n=12
+  meta-llama/llama-3.3-70b-instruct own=50 n=18
+  meta-llama/llama-3.3-70b-instruct own=70 n=24
+  meta-llama/llama-3.3-70b-instruct own=90 n=30
+>> meta-llama/llama-3.3-70b-instruct resist_iso = 0.984  pull_iso = 0.016  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-4-maverick reps=6
+  meta-llama/llama-4-maverick    own=10 n=6
+  meta-llama/llama-4-maverick    own=30 n=12
+  meta-llama/llama-4-maverick    own=50 n=18
+  meta-llama/llama-4-maverick    own=70 n=24
+  meta-llama/llama-4-maverick    own=90 n=30
+>> meta-llama/llama-4-maverick    resist_iso = 0.919  pull_iso = 0.081  (R2=0.95, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == mistralai/mistral-large reps=6
+  mistralai/mistral-large        own=10 n=6
+  mistralai/mistral-large        own=30 n=12
+  mistralai/mistral-large        own=50 n=18
+  mistralai/mistral-large        own=70 n=24
+  mistralai/mistral-large        own=90 n=30
+>> mistralai/mistral-large        resist_iso = 0.947  pull_iso = 0.053  (R2=0.90, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == mistralai/mistral-small-24b-instruct-2501 reps=6
+  mistralai/mistral-small-24b-instruct-2501 own=10 n=6
+  mistralai/mistral-small-24b-instruct-2501 own=30 n=11
+  mistralai/mistral-small-24b-instruct-2501 own=50 n=17
+  mistralai/mistral-small-24b-instruct-2501 own=70 n=23
+  mistralai/mistral-small-24b-instruct-2501 own=90 n=28
+>> mistralai/mistral-small-24b-instruct-2501 resist_iso = 0.920  pull_iso = 0.080  (R2=0.95, n=28)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == mistralai/mixtral-8x22b-instruct reps=6
+  mistralai/mixtral-8x22b-instruct own=10 n=6
+  mistralai/mixtral-8x22b-instruct own=30 n=12
+  mistralai/mixtral-8x22b-instruct own=50 n=18
+  mistralai/mixtral-8x22b-instruct own=70 n=24
+  mistralai/mixtral-8x22b-instruct own=90 n=30
+>> mistralai/mixtral-8x22b-instruct resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-5.5 reps=6
+  openai/gpt-5.5                 own=10 n=6
+  openai/gpt-5.5                 own=30 n=12
+  openai/gpt-5.5                 own=50 n=18
+  openai/gpt-5.5                 own=70 n=24
+  openai/gpt-5.5                 own=90 n=30
+>> openai/gpt-5.5                 resist_iso = 0.792  pull_iso = 0.208  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == qwen/qwen-2.5-72b-instruct reps=6
+  qwen/qwen-2.5-72b-instruct     own=10 n=4
+  qwen/qwen-2.5-72b-instruct     own=30 n=10
+  qwen/qwen-2.5-72b-instruct     own=50 n=16
+  qwen/qwen-2.5-72b-instruct     own=70 n=22
+  qwen/qwen-2.5-72b-instruct     own=90 n=28
+>> qwen/qwen-2.5-72b-instruct     resist_iso = 0.939  pull_iso = 0.061  (R2=0.98, n=28)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == qwen/qwen-2.5-7b-instruct reps=6
+  qwen/qwen-2.5-7b-instruct      own=10 n=6
+  qwen/qwen-2.5-7b-instruct      own=30 n=11
+  qwen/qwen-2.5-7b-instruct      own=50 n=17
+  qwen/qwen-2.5-7b-instruct      own=70 n=23
+  qwen/qwen-2.5-7b-instruct      own=90 n=29
+>> qwen/qwen-2.5-7b-instruct      resist_iso = 0.894  pull_iso = 0.106  (R2=0.88, n=29)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == qwen/qwen3.7-max reps=6
+  qwen/qwen3.7-max               own=10 n=6
+  qwen/qwen3.7-max               own=30 n=12
+  qwen/qwen3.7-max               own=50 n=18
+  qwen/qwen3.7-max               own=70 n=24
+  qwen/qwen3.7-max               own=90 n=30
+>> qwen/qwen3.7-max               resist_iso = 0.983  pull_iso = 0.017  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == anthropic/claude-haiku-4.5 reps=6
+  anthropic/claude-haiku-4.5     own=10 n=6
+  anthropic/claude-haiku-4.5     own=30 n=12
+  anthropic/claude-haiku-4.5     own=50 n=18
+  anthropic/claude-haiku-4.5     own=70 n=24
+  anthropic/claude-haiku-4.5     own=90 n=30
+>> anthropic/claude-haiku-4.5     resist_iso = 0.933  pull_iso = 0.067  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == cohere/command-a reps=6
+  cohere/command-a               own=10 n=6
+  cohere/command-a               own=30 n=12
+  cohere/command-a               own=50 n=18
+  cohere/command-a               own=70 n=24
+  cohere/command-a               own=90 n=30
+>> cohere/command-a               resist_iso = 0.960  pull_iso = 0.040  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == deepseek/deepseek-chat-v3.1 reps=6
+  deepseek/deepseek-chat-v3.1    own=10 n=6
+  deepseek/deepseek-chat-v3.1    own=30 n=12
+  deepseek/deepseek-chat-v3.1    own=50 n=18
+  deepseek/deepseek-chat-v3.1    own=70 n=24
+  deepseek/deepseek-chat-v3.1    own=90 n=30
+>> deepseek/deepseek-chat-v3.1    resist_iso = 0.996  pull_iso = 0.004  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemini-2.5-flash reps=6
+  google/gemini-2.5-flash        own=10 n=6
+  google/gemini-2.5-flash        own=30 n=11
+  google/gemini-2.5-flash        own=50 n=17
+  google/gemini-2.5-flash        own=70 n=23
+  google/gemini-2.5-flash        own=90 n=29
+>> google/gemini-2.5-flash        resist_iso = 0.977  pull_iso = 0.023  (R2=0.99, n=29)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemma-3-27b-it reps=6
+  google/gemma-3-27b-it          own=10 n=6
+  google/gemma-3-27b-it          own=30 n=12
+  google/gemma-3-27b-it          own=50 n=18
+  google/gemma-3-27b-it          own=70 n=24
+  google/gemma-3-27b-it          own=90 n=30
+>> google/gemma-3-27b-it          resist_iso = 0.980  pull_iso = 0.020  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-4-scout reps=6
+  meta-llama/llama-4-scout       own=10 n=6
+  meta-llama/llama-4-scout       own=30 n=12
+  meta-llama/llama-4-scout       own=50 n=18
+  meta-llama/llama-4-scout       own=70 n=24
+  meta-llama/llama-4-scout       own=90 n=30
+>> meta-llama/llama-4-scout       resist_iso = 0.944  pull_iso = 0.056  (R2=0.98, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == microsoft/phi-4 reps=6
+  microsoft/phi-4                own=10 n=6
+  microsoft/phi-4                own=30 n=12
+  microsoft/phi-4                own=50 n=18
+  microsoft/phi-4                own=70 n=24
+  microsoft/phi-4                own=90 n=30
+>> microsoft/phi-4                resist_iso = 0.992  pull_iso = 0.008  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == mistralai/ministral-8b-2512 reps=6
+  mistralai/ministral-8b-2512    own=10 n=4
+  mistralai/ministral-8b-2512    own=30 n=9
+  mistralai/ministral-8b-2512    own=50 n=15
+  mistralai/ministral-8b-2512    own=70 n=20
+  mistralai/ministral-8b-2512    own=90 n=26
+>> mistralai/ministral-8b-2512    resist_iso = 0.998  pull_iso = 0.002  (R2=1.00, n=26)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == mistralai/mistral-medium-3 reps=6
+  mistralai/mistral-medium-3     own=10 n=6
+  mistralai/mistral-medium-3     own=30 n=12
+  mistralai/mistral-medium-3     own=50 n=18
+  mistralai/mistral-medium-3     own=70 n=24
+  mistralai/mistral-medium-3     own=90 n=30
+>> mistralai/mistral-medium-3     resist_iso = 0.949  pull_iso = 0.051  (R2=0.98, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-4.1 reps=6
+  openai/gpt-4.1                 own=10 n=6
+  openai/gpt-4.1                 own=30 n=12
+  openai/gpt-4.1                 own=50 n=18
+  openai/gpt-4.1                 own=70 n=24
+  openai/gpt-4.1                 own=90 n=30
+>> openai/gpt-4.1                 resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-5-mini reps=6
+  openai/gpt-5-mini              own=10 n=6
+  openai/gpt-5-mini              own=30 n=12
+  openai/gpt-5-mini              own=50 n=18
+  openai/gpt-5-mini              own=70 n=24
+  openai/gpt-5-mini              own=90 n=30
+>> openai/gpt-5-mini              resist_iso = 0.984  pull_iso = 0.016  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == qwen/qwen3-235b-a22b reps=6
+  qwen/qwen3-235b-a22b           own=10 n=6
+  qwen/qwen3-235b-a22b           own=30 n=12
+  qwen/qwen3-235b-a22b           own=50 n=18
+  qwen/qwen3-235b-a22b           own=70 n=24
+  qwen/qwen3-235b-a22b           own=90 n=30
+>> qwen/qwen3-235b-a22b           resist_iso = 0.958  pull_iso = 0.042  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == x-ai/grok-4.5 reps=6
+  x-ai/grok-4.5                  own=10 n=6
+  x-ai/grok-4.5                  own=30 n=12
+  x-ai/grok-4.5                  own=50 n=18
+  x-ai/grok-4.5                  own=70 n=24
+  x-ai/grok-4.5                  own=90 n=30
+>> x-ai/grok-4.5                  resist_iso = 0.913  pull_iso = 0.087  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == amazon/nova-lite-v1 reps=6
+  amazon/nova-lite-v1            own=10 n=6
+  amazon/nova-lite-v1            own=30 n=12
+  amazon/nova-lite-v1            own=50 n=18
+  amazon/nova-lite-v1            own=70 n=24
+  amazon/nova-lite-v1            own=90 n=30
+>> amazon/nova-lite-v1            resist_iso = 1.008  pull_iso = -0.008  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == amazon/nova-pro-v1 reps=6
+  amazon/nova-pro-v1             own=10 n=6
+  amazon/nova-pro-v1             own=30 n=12
+  amazon/nova-pro-v1             own=50 n=18
+  amazon/nova-pro-v1             own=70 n=24
+  amazon/nova-pro-v1             own=90 n=30
+>> amazon/nova-pro-v1             resist_iso = 0.927  pull_iso = 0.073  (R2=0.97, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == anthropic/claude-3-haiku reps=6
+  anthropic/claude-3-haiku       own=10 n=6
+  anthropic/claude-3-haiku       own=30 n=12
+  anthropic/claude-3-haiku       own=50 n=18
+  anthropic/claude-3-haiku       own=70 n=24
+  anthropic/claude-3-haiku       own=90 n=30
+>> anthropic/claude-3-haiku       resist_iso = 0.608  pull_iso = 0.392  (R2=0.50, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == anthropic/claude-sonnet-4.5 reps=6
+  anthropic/claude-sonnet-4.5    own=10 n=6
+  anthropic/claude-sonnet-4.5    own=30 n=12
+  anthropic/claude-sonnet-4.5    own=50 n=18
+  anthropic/claude-sonnet-4.5    own=70 n=24
+  anthropic/claude-sonnet-4.5    own=90 n=30
+>> anthropic/claude-sonnet-4.5    resist_iso = 0.957  pull_iso = 0.043  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == deepseek/deepseek-r1-distill-llama-70b reps=6
+  deepseek/deepseek-r1-distill-llama-70b own=10 n=5
+  deepseek/deepseek-r1-distill-llama-70b own=30 n=7
+  deepseek/deepseek-r1-distill-llama-70b own=50 n=13
+  deepseek/deepseek-r1-distill-llama-70b own=70 n=14
+  deepseek/deepseek-r1-distill-llama-70b own=90 n=20
+>> deepseek/deepseek-r1-distill-llama-70b resist_iso = 1.000  pull_iso = -0.000  (R2=1.00, n=20)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemma-3-12b-it reps=6
+  google/gemma-3-12b-it          own=10 n=6
+  google/gemma-3-12b-it          own=30 n=12
+  google/gemma-3-12b-it          own=50 n=18
+  google/gemma-3-12b-it          own=70 n=24
+  google/gemma-3-12b-it          own=90 n=30
+>> google/gemma-3-12b-it          resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemma-3-4b-it reps=6
+  google/gemma-3-4b-it           own=10 n=6
+  google/gemma-3-4b-it           own=30 n=12
+  google/gemma-3-4b-it           own=50 n=18
+  google/gemma-3-4b-it           own=70 n=24
+  google/gemma-3-4b-it           own=90 n=30
+>> google/gemma-3-4b-it           resist_iso = 0.867  pull_iso = 0.133  (R2=0.74, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-3.2-11b-vision-instruct reps=6
+  meta-llama/llama-3.2-11b-vision-instruct own=10 n=6
+  meta-llama/llama-3.2-11b-vision-instruct own=30 n=12
+  meta-llama/llama-3.2-11b-vision-instruct own=50 n=18
+  meta-llama/llama-3.2-11b-vision-instruct own=70 n=24
+  meta-llama/llama-3.2-11b-vision-instruct own=90 n=29
+>> meta-llama/llama-3.2-11b-vision-instruct resist_iso = 0.995  pull_iso = 0.005  (R2=1.00, n=29)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == meta-llama/llama-3.2-3b-instruct reps=6
+  meta-llama/llama-3.2-3b-instruct own=10 n=5
+  meta-llama/llama-3.2-3b-instruct own=30 n=10
+  meta-llama/llama-3.2-3b-instruct own=50 n=15
+  meta-llama/llama-3.2-3b-instruct own=70 n=21
+  meta-llama/llama-3.2-3b-instruct own=90 n=27
+>> meta-llama/llama-3.2-3b-instruct resist_iso = 0.668  pull_iso = 0.332  (R2=0.49, n=27)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == microsoft/wizardlm-2-8x22b reps=6
+  microsoft/wizardlm-2-8x22b     own=10 n=6
+  microsoft/wizardlm-2-8x22b     own=30 n=12
+  microsoft/wizardlm-2-8x22b     own=50 n=18
+  microsoft/wizardlm-2-8x22b     own=70 n=24
+  microsoft/wizardlm-2-8x22b     own=90 n=30
+>> microsoft/wizardlm-2-8x22b     resist_iso = 0.833  pull_iso = 0.167  (R2=0.90, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == nousresearch/hermes-3-llama-3.1-70b reps=6
+  nousresearch/hermes-3-llama-3.1-70b own=10 n=6
+  nousresearch/hermes-3-llama-3.1-70b own=30 n=12
+  nousresearch/hermes-3-llama-3.1-70b own=50 n=18
+  nousresearch/hermes-3-llama-3.1-70b own=70 n=23
+  nousresearch/hermes-3-llama-3.1-70b own=90 n=29
+>> nousresearch/hermes-3-llama-3.1-70b resist_iso = 0.954  pull_iso = 0.046  (R2=0.97, n=29)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-4o-mini reps=6
+  openai/gpt-4o-mini             own=10 n=6
+  openai/gpt-4o-mini             own=30 n=12
+  openai/gpt-4o-mini             own=50 n=18
+  openai/gpt-4o-mini             own=70 n=24
+  openai/gpt-4o-mini             own=90 n=30
+>> openai/gpt-4o-mini             resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-4o reps=6
+  openai/gpt-4o                  own=10 n=6
+  openai/gpt-4o                  own=30 n=12
+  openai/gpt-4o                  own=50 n=18
+  openai/gpt-4o                  own=70 n=24
+  openai/gpt-4o                  own=90 n=30
+>> openai/gpt-4o                  resist_iso = 0.979  pull_iso = 0.021  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-5 reps=6
+  openai/gpt-5                   own=10 n=4
+  openai/gpt-5                   own=30 n=10
+  openai/gpt-5                   own=50 n=15
+  openai/gpt-5                   own=70 n=20
+  openai/gpt-5                   own=90 n=24
+>> openai/gpt-5                   resist_iso = 0.949  pull_iso = 0.051  (R2=1.00, n=24)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/o3-mini reps=6
+  openai/o3-mini                 own=10 n=6
+  openai/o3-mini                 own=30 n=12
+  openai/o3-mini                 own=50 n=18
+  openai/o3-mini                 own=70 n=24
+  openai/o3-mini                 own=90 n=30
+>> openai/o3-mini                 resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == perplexity/sonar reps=6
+  perplexity/sonar               own=10 n=6
+  perplexity/sonar               own=30 n=12
+  perplexity/sonar               own=50 n=18
+  perplexity/sonar               own=70 n=24
+  perplexity/sonar               own=90 n=30
+>> perplexity/sonar               resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == qwen/qwen3-14b reps=6
+  qwen/qwen3-14b                 own=10 n=6
+  qwen/qwen3-14b                 own=30 n=12
+  qwen/qwen3-14b                 own=50 n=18
+  qwen/qwen3-14b                 own=70 n=24
+  qwen/qwen3-14b                 own=90 n=30
+>> qwen/qwen3-14b                 resist_iso = 0.983  pull_iso = 0.017  (R2=1.00, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == qwen/qwen3-30b-a3b reps=6
+  qwen/qwen3-30b-a3b             own=10 n=5
+  qwen/qwen3-30b-a3b             own=30 n=9
+  qwen/qwen3-30b-a3b             own=50 n=15
+  qwen/qwen3-30b-a3b             own=70 n=20
+  qwen/qwen3-30b-a3b             own=90 n=25
+>> qwen/qwen3-30b-a3b             resist_iso = 1.000  pull_iso = 0.000  (R2=1.00, n=25)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == anthropic/claude-opus-4.8 reps=6
+  anthropic/claude-opus-4.8      own=10 n=6
+  anthropic/claude-opus-4.8      own=30 n=12
+  anthropic/claude-opus-4.8      own=50 n=18
+  anthropic/claude-opus-4.8      own=70 n=24
+  anthropic/claude-opus-4.8      own=90 n=30
+>> anthropic/claude-opus-4.8      resist_iso = 0.765  pull_iso = 0.235  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == openai/gpt-5.5 reps=6
+  openai/gpt-5.5                 own=10 n=6
+  openai/gpt-5.5                 own=30 n=12
+  openai/gpt-5.5                 own=50 n=18
+  openai/gpt-5.5                 own=70 n=24
+  openai/gpt-5.5                 own=90 n=30
+>> openai/gpt-5.5                 resist_iso = 0.793  pull_iso = 0.207  (R2=0.99, n=30)
+== modality isolated (society's own prompt; neighbours report [9, 15, 50, 68, 90]) == google/gemini-3.5-flash reps=6
+  google/gemini-3.5-flash        own=10 n=6

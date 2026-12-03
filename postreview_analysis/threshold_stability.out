@@ -1,0 +1,6 @@
+cells=24  baseline: {'REAL': 19, 'MIXED': 0, 'ARTIFACT': 5}
+threshold grid: 484 settings; identical labels in 90; substantive pattern (no debatable artifact, Gemini all REAL, Claude/GPT settled-fact ARTIFACT) holds in 484
+   flips in 340/484: deepseek-v4-pro vaccine_harm ((0.8, -6.5))
+   flips in 150/484: deepseek-v4-pro flatearth ((0.42, -18.4))
+REAL |bias| max 6.5 (next largest 1.5); ARTIFACT |bias| min 18.4
+wrote /dev/null

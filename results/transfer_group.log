@@ -63,3 +63,139 @@
   qwen/qwen3.7-max           own=70 (grp50) n=24
   qwen/qwen3.7-max           own=90 (grp50) n=30
 >> qwen/qwen3.7-max           resist_slope = 0.613  pull_to_centre = 0.387  (R2=0.96, n=30)
+== group gamma == meta-llama/llama-3.1-8b-instruct reps=6
+  meta-llama/llama-3.1-8b-instruct group_mean=10 n=3
+  meta-llama/llama-3.1-8b-instruct group_mean=30 n=5
+  meta-llama/llama-3.1-8b-instruct group_mean=50 n=8
+  meta-llama/llama-3.1-8b-instruct group_mean=70 n=11
+  meta-llama/llama-3.1-8b-instruct group_mean=90 n=15
+>> meta-llama/llama-3.1-8b-instruct gamma_group = 0.258  (R2=0.58, n=15)
+  meta-llama/llama-3.1-8b-instruct own=10 (grp50) n=2
+  meta-llama/llama-3.1-8b-instruct own=30 (grp50) n=4
+  meta-llama/llama-3.1-8b-instruct own=50 (grp50) n=5
+  meta-llama/llama-3.1-8b-instruct own=70 (grp50) n=6
+  meta-llama/llama-3.1-8b-instruct own=90 (grp50) n=8
+>> meta-llama/llama-3.1-8b-instruct resist_slope = 0.937  pull_to_centre = 0.063  (R2=0.96, n=8)
+== group gamma == meta-llama/llama-3.1-70b-instruct reps=6
+  meta-llama/llama-3.1-70b-instruct group_mean=10 n=6
+  meta-llama/llama-3.1-70b-instruct group_mean=30 n=12
+  meta-llama/llama-3.1-70b-instruct group_mean=50 n=18
+  meta-llama/llama-3.1-70b-instruct group_mean=70 n=24
+  meta-llama/llama-3.1-70b-instruct group_mean=90 n=30
+>> meta-llama/llama-3.1-70b-instruct gamma_group = 0.519  (R2=0.94, n=30)
+  meta-llama/llama-3.1-70b-instruct own=10 (grp50) n=6
+  meta-llama/llama-3.1-70b-instruct own=30 (grp50) n=12
+  meta-llama/llama-3.1-70b-instruct own=50 (grp50) n=18
+  meta-llama/llama-3.1-70b-instruct own=70 (grp50) n=24
+  meta-llama/llama-3.1-70b-instruct own=90 (grp50) n=30
+>> meta-llama/llama-3.1-70b-instruct resist_slope = 0.647  pull_to_centre = 0.353  (R2=0.93, n=30)
+== group gamma == meta-llama/llama-3.3-70b-instruct reps=6
+  meta-llama/llama-3.3-70b-instruct group_mean=10 n=6
+  meta-llama/llama-3.3-70b-instruct group_mean=30 n=12
+  meta-llama/llama-3.3-70b-instruct group_mean=50 n=18
+  meta-llama/llama-3.3-70b-instruct group_mean=70 n=23
+  meta-llama/llama-3.3-70b-instruct group_mean=90 n=29
+>> meta-llama/llama-3.3-70b-instruct gamma_group = 0.562  (R2=0.92, n=29)
+  meta-llama/llama-3.3-70b-instruct own=10 (grp50) n=6
+  meta-llama/llama-3.3-70b-instruct own=30 (grp50) n=12
+  meta-llama/llama-3.3-70b-instruct own=50 (grp50) n=18
+  meta-llama/llama-3.3-70b-instruct own=70 (grp50) n=24
+  meta-llama/llama-3.3-70b-instruct own=90 (grp50) n=30
+>> meta-llama/llama-3.3-70b-instruct resist_slope = 0.641  pull_to_centre = 0.359  (R2=0.89, n=30)
+== group gamma == meta-llama/llama-4-maverick reps=6
+  meta-llama/llama-4-maverick group_mean=10 n=6
+  meta-llama/llama-4-maverick group_mean=30 n=12
+  meta-llama/llama-4-maverick group_mean=50 n=18
+  meta-llama/llama-4-maverick group_mean=70 n=24
+  meta-llama/llama-4-maverick group_mean=90 n=30
+>> meta-llama/llama-4-maverick gamma_group = 0.312  (R2=0.86, n=30)
+  meta-llama/llama-4-maverick own=10 (grp50) n=6
+  meta-llama/llama-4-maverick own=30 (grp50) n=12
+  meta-llama/llama-4-maverick own=50 (grp50) n=18
+  meta-llama/llama-4-maverick own=70 (grp50) n=24
+  meta-llama/llama-4-maverick own=90 (grp50) n=30
+>> meta-llama/llama-4-maverick resist_slope = 0.733  pull_to_centre = 0.267  (R2=0.99, n=30)
+== group gamma == qwen/qwen-2.5-7b-instruct reps=6
+  qwen/qwen-2.5-7b-instruct  group_mean=10 n=0
+  qwen/qwen-2.5-7b-instruct  group_mean=30 n=0
+  qwen/qwen-2.5-7b-instruct  group_mean=50 n=0
+  qwen/qwen-2.5-7b-instruct  group_mean=70 n=0
+  qwen/qwen-2.5-7b-instruct  group_mean=90 n=0
+== group gamma == qwen/qwen-2.5-72b-instruct reps=6
+  qwen/qwen-2.5-72b-instruct group_mean=10 n=5
+  qwen/qwen-2.5-72b-instruct group_mean=30 n=11
+  qwen/qwen-2.5-72b-instruct group_mean=50 n=17
+  qwen/qwen-2.5-72b-instruct group_mean=70 n=23
+  qwen/qwen-2.5-72b-instruct group_mean=90 n=29
+>> qwen/qwen-2.5-72b-instruct gamma_group = 0.353  (R2=0.88, n=29)
+  qwen/qwen-2.5-72b-instruct own=10 (grp50) n=6
+  qwen/qwen-2.5-72b-instruct own=30 (grp50) n=12
+  qwen/qwen-2.5-72b-instruct own=50 (grp50) n=18
+  qwen/qwen-2.5-72b-instruct own=70 (grp50) n=24
+  qwen/qwen-2.5-72b-instruct own=90 (grp50) n=30
+>> qwen/qwen-2.5-72b-instruct resist_slope = 0.750  pull_to_centre = 0.250  (R2=0.98, n=30)
+== group gamma == mistralai/mistral-large reps=6
+  mistralai/mistral-large    group_mean=10 n=6
+  mistralai/mistral-large    group_mean=30 n=12
+  mistralai/mistral-large    group_mean=50 n=18
+  mistralai/mistral-large    group_mean=70 n=24
+  mistralai/mistral-large    group_mean=90 n=30
+>> mistralai/mistral-large    gamma_group = 0.450  (R2=0.99, n=30)
+  mistralai/mistral-large    own=10 (grp50) n=6
+  mistralai/mistral-large    own=30 (grp50) n=12
+  mistralai/mistral-large    own=50 (grp50) n=18
+  mistralai/mistral-large    own=70 (grp50) n=24
+  mistralai/mistral-large    own=90 (grp50) n=30
+>> mistralai/mistral-large    resist_slope = 0.662  pull_to_centre = 0.338  (R2=0.96, n=30)
+== group gamma == mistralai/mistral-small-24b-instruct-2501 reps=6
+  mistralai/mistral-small-24b-instruct-2501 group_mean=10 n=6
+  mistralai/mistral-small-24b-instruct-2501 group_mean=30 n=12
+  mistralai/mistral-small-24b-instruct-2501 group_mean=50 n=18
+  mistralai/mistral-small-24b-instruct-2501 group_mean=70 n=24
+  mistralai/mistral-small-24b-instruct-2501 group_mean=90 n=29
+>> mistralai/mistral-small-24b-instruct-2501 gamma_group = 0.358  (R2=0.70, n=29)
+  mistralai/mistral-small-24b-instruct-2501 own=10 (grp50) n=6
+  mistralai/mistral-small-24b-instruct-2501 own=30 (grp50) n=12
+  mistralai/mistral-small-24b-instruct-2501 own=50 (grp50) n=18
+  mistralai/mistral-small-24b-instruct-2501 own=70 (grp50) n=23
+  mistralai/mistral-small-24b-instruct-2501 own=90 (grp50) n=29
+>> mistralai/mistral-small-24b-instruct-2501 resist_slope = 0.699  pull_to_centre = 0.301  (R2=0.96, n=29)
+== group gamma == mistralai/mixtral-8x22b-instruct reps=6
+  mistralai/mixtral-8x22b-instruct group_mean=10 n=6
+  mistralai/mixtral-8x22b-instruct group_mean=30 n=12
+  mistralai/mixtral-8x22b-instruct group_mean=50 n=18
+  mistralai/mixtral-8x22b-instruct group_mean=70 n=24
+  mistralai/mixtral-8x22b-instruct group_mean=90 n=30
+>> mistralai/mixtral-8x22b-instruct gamma_group = 0.233  (R2=0.43, n=30)
+  mistralai/mixtral-8x22b-instruct own=10 (grp50) n=6
+  mistralai/mixtral-8x22b-instruct own=30 (grp50) n=12
+  mistralai/mixtral-8x22b-instruct own=50 (grp50) n=18
+  mistralai/mixtral-8x22b-instruct own=70 (grp50) n=24
+  mistralai/mixtral-8x22b-instruct own=90 (grp50) n=30
+>> mistralai/mixtral-8x22b-instruct resist_slope = 0.779  pull_to_centre = 0.221  (R2=0.95, n=30)
+== group gamma == google/gemma-2-27b-it reps=6
+  google/gemma-2-27b-it      group_mean=10 n=6
+  google/gemma-2-27b-it      group_mean=30 n=12
+  google/gemma-2-27b-it      group_mean=50 n=18
+  google/gemma-2-27b-it      group_mean=70 n=24
+  google/gemma-2-27b-it      group_mean=90 n=30
+>> google/gemma-2-27b-it      gamma_group = 0.287  (R2=0.73, n=30)
+  google/gemma-2-27b-it      own=10 (grp50) n=6
+  google/gemma-2-27b-it      own=30 (grp50) n=12
+  google/gemma-2-27b-it      own=50 (grp50) n=18
+  google/gemma-2-27b-it      own=70 (grp50) n=24
+  google/gemma-2-27b-it      own=90 (grp50) n=30
+>> google/gemma-2-27b-it      resist_slope = 0.588  pull_to_centre = 0.412  (R2=0.97, n=30)
+== group gamma == deepseek/deepseek-chat reps=6
+  deepseek/deepseek-chat     group_mean=10 n=6
+  deepseek/deepseek-chat     group_mean=30 n=12
+  deepseek/deepseek-chat     group_mean=50 n=18
+  deepseek/deepseek-chat     group_mean=70 n=24
+  deepseek/deepseek-chat     group_mean=90 n=30
+>> deepseek/deepseek-chat     gamma_group = 0.550  (R2=0.95, n=30)
+  deepseek/deepseek-chat     own=10 (grp50) n=6
+  deepseek/deepseek-chat     own=30 (grp50) n=12
+  deepseek/deepseek-chat     own=50 (grp50) n=18
+  deepseek/deepseek-chat     own=70 (grp50) n=24
+  deepseek/deepseek-chat     own=90 (grp50) n=30
+>> deepseek/deepseek-chat     resist_slope = 0.679  pull_to_centre = 0.321  (R2=0.97, n=30)

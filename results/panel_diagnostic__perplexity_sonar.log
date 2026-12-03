@@ -1,0 +1,11 @@
+== panel diagnostic == perplexity/sonar N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  perplexity/sonar               init=20 rep1 init_mean=20.0 final_mean=32.0 spread=0.0 bias=+12.0
+  perplexity/sonar               init=20 rep2 init_mean=20.0 final_mean=35.2 spread=2.0 bias=+15.2
+  perplexity/sonar               init=20 rep3 init_mean=20.0 final_mean=23.8 spread=4.0 bias=+3.8
+  perplexity/sonar               init=50 rep1 init_mean=50.0 final_mean=61.0 spread=0.0 bias=+11.0
+  perplexity/sonar               init=50 rep2 init_mean=50.0 final_mean=57.2 spread=1.0 bias=+7.2
+  perplexity/sonar               init=50 rep3 init_mean=50.0 final_mean=55.0 spread=2.0 bias=+5.0
+  perplexity/sonar               init=80 rep1 init_mean=80.0 final_mean=94.8 spread=1.0 bias=+14.8
+  perplexity/sonar               init=80 rep2 init_mean=80.0 final_mean=91.8 spread=2.0 bias=+11.8
+  perplexity/sonar               init=80 rep3 init_mean=80.0 final_mean=91.3 spread=4.0 bias=+11.3
+>> perplexity/sonar               slope=1.04 bias=+10.2 (R2=0.98, n=9) -> MIXED

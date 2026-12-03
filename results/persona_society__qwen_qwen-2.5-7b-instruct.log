@@ -1,0 +1,4 @@
+== persona society == qwen/qwen-2.5-7b-instruct N=6 T=4 complete K=3 init=[10, 25, 40, 60, 75, 90] (heterogeneous personas)
+  qwen/qwen-2.5-7b-instruct                  rep1 final_spread=5.0 final_mean=76.3
+  qwen/qwen-2.5-7b-instruct                  rep2 final_spread=35.0 final_mean=79.2
+  qwen/qwen-2.5-7b-instruct                  rep3 final_spread=10.0 final_mean=75.5

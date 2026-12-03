@@ -1,0 +1,20 @@
+== panel diagnostic == qwen/qwen3-30b-a3b N=6 T=4 complete inits=(20, 50, 80) K=3 spread=40
+  qwen/qwen3-30b-a3b             init=20 rep1 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=20 rep1 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=20 rep2 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=20 rep2 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=20 rep3 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=20 rep3 init_mean=20.0 final_mean=20.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=50 rep1 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=50 rep1 init_mean=50.0 final_mean=50.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=50 rep2 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=50 rep2 init_mean=50.0 final_mean=50.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=50 rep3 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=50 rep3 init_mean=50.0 final_mean=50.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=80 rep1 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=80 rep1 init_mean=80.0 final_mean=80.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=80 rep2 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=80 rep2 init_mean=80.0 final_mean=80.0 spread=40.0 bias=+0.0
+  qwen/qwen3-30b-a3b             init=80 rep3 FROZEN, fails=0 -> genuine hold, kept
+  qwen/qwen3-30b-a3b             init=80 rep3 init_mean=80.0 final_mean=80.0 spread=40.0 bias=+0.0
+>> qwen/qwen3-30b-a3b             slope=1.00 bias=+0.0 (R2=1.00, n=9) -> REAL
