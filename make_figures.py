@@ -47,8 +47,8 @@ def im(m):
 
 # Role 2, SEMANTICS: what does this mark mean? Verdicts and experimental conditions. Kept clear
 # of every identity hue so a reader cannot carry a model's colour into a verdict figure.
-REAL = "#3C5488"      # averaging / genuine / converged
-ARTIFACT = "#E64B35"  # prior attraction / confirmation bias / stays plural
+REAL = "#2E86AB"      # averaging / genuine / converged
+ARTIFACT = "#B23A48"  # prior attraction / confirmation bias / stays plural
 NEUTRAL = "#4A5568"   # the reference or baseline series
 ACCENT = "#8A7A5C"    # a third condition where one is needed
 
